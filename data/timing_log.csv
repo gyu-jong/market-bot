@@ -345,3 +345,4 @@ date,slot,lead_min,trigger,mode,start_delay_min,build_sec,done_at,late_min
 2026-11-29,1300,0,dispatch,sent,1,143,13:03:32,4
 2026-11-29,1400,0,dispatch,sent,1,156,14:03:55,4
 2026-11-29,1500,0,dispatch,sent,1,120,15:03:29,3
+2026-11-29,1630,0,dispatch,sent,1,126,16:33:18,3
