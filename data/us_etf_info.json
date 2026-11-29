@@ -7059,5 +7059,298 @@
   "tags": [
    "채권"
   ]
+ },
+ "AXTU": {
+  "name": "T-REX 2X Long AXTI Daily Target ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of AXTI on a daily basis. It is non-diversified.",
+  "kr": "레버리지 · T-REX 2X Long AXTI Daily Target ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANTU": {
+  "name": "Proshares Ultra Anthropic",
+  "kr": "레버리지 · Proshares Ultra Anthropic",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANTC": {
+  "name": "Defiance 2X ANT Long Daily ETF",
+  "kr": "레버리지 · Defiance 2X ANT Long Daily ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANUU": {
+  "name": "Leverage Shares 2X Long Anthropic Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% leveraged exposure to the price of the Underlying Security, on a daily basis, consistent wit",
+  "kr": "레버리지 · Leverage Shares 2X Long Anthropic Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BRZD": {
+  "name": "MicroSectors -3× Short Brazil Etns",
+  "cat": "Trading--Inverse Equity",
+  "fam": "BMO Capital Markets",
+  "sum": "The index is a total return index that tracks the performance of the iShares® MSCI Brazil ETF and is designed to provide exposure to the large- and mid-capitalization segments of the equity market in Brazil through a single fund-tracking vehicle.",
+  "kr": "인버스·해외/글로벌 · MicroSectors -3× Short Brazil Etns (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "인버스",
+   "해외/글로벌"
+  ]
+ },
+ "ANTY": {
+  "name": "ProShares UltraShort Anthropic",
+  "kr": "레버리지·인버스 · ProShares UltraShort Anthropic",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "ANTO": {
+  "name": "Direxion Daily Anthropic Bull 2X ETF",
+  "kr": "레버리지 · Direxion Daily Anthropic Bull 2X ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "AIL": {
+  "name": "GraniteShares 2x Long Anthropic Daily ETF",
+  "kr": "레버리지 · GraniteShares 2x Long Anthropic Daily ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANTT": {
+  "name": "Tradr 2X Long Anthropic Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of Anthropic. It is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long Anthropic Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CLAU": {
+  "name": "T-REX 2X Long Anthropic Daily Target ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of Anthropic on a daily basis. The Advisor will attempt to achieve its investment objective without regard to o",
+  "kr": "레버리지 · T-REX 2X Long Anthropic Daily Target ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BRZU": {
+  "name": "Direxion Daily MSCI Brazil Bull 2X Shares",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The index measures the performance of the large- and mid-capitalization segments of the Brazilian equity market, covering approximately 85% of the free float-adjusted market capitalization of Brazilian issuers. The fund invests at least 80% of its net assets in financial instruments, such as swap ag",
+  "kr": "레버리지·해외/글로벌 · Direxion Daily MSCI Brazil Bull 2X Shares (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "해외/글로벌"
+  ]
+ },
+ "SHPU": {
+  "name": "Direxion Daily SHOP Bull 2X ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in the securities of SHOP and financial instruments, such as swap agreements and options, that, in combination, provide 2X daily leveraged exposure to SHOP, consistent with the ",
+  "kr": "레버리지 · Direxion Daily SHOP Bull 2X ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "RIOX": {
+  "name": "Defiance Daily Target 2X Long RIOT ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Defiance ETFs LLC",
+  "sum": "The fund is an actively managed exchange traded fund (“ETF”) that attempts to achieve two times (200%) the daily percentage change in the share price of the underlying security by employing derivatives, namely swap agreements and/or listed options contracts. The fund is non-diversified.",
+  "kr": "레버리지 · Defiance Daily Target 2X Long RIOT ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "USLV": {
+  "name": "Direxion Daily Silver Bull 2X ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus borrowing for investment purposes) in the economic equivalents of silver by investing in one or more Reference ETPs that invest directly in silver and financial instruments that provide 200% daily exposure to the Refe",
+  "kr": "레버리지·원자재 · Direxion Daily Silver Bull 2X ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "원자재"
+  ]
+ },
+ "QCML": {
+  "name": "GraniteShares 2x Long QCOM Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Graniteshares",
+  "sum": "The fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) the daily percentage change of the underlying stock by entering into financial instruments such as swaps and options underlying stock as well as directly purchasing the underlying stock. The fund is non-di",
+  "kr": "레버리지 · GraniteShares 2x Long QCOM Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CNXT": {
+  "name": "VanEck ChiNext Innovators ETF",
+  "cat": "Greater China Region",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is a free-float adjusted index intended to track the performance of the 100 largest and most liquid stocks listed and trading on the ChiNext Market of the Shenzhen Stock Excha",
+  "kr": "해외/글로벌 · VanEck ChiNext Innovators ETF (Greater China Region)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "QCMU": {
+  "name": "Direxion Daily QCOM Bull 2X Shares",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in the securities of QCOM and financial instruments, such as swap agreements and options, that, in combination, provide 2X daily leveraged exposure to QCOM, consistent with the ",
+  "kr": "레버리지 · Direxion Daily QCOM Bull 2X Shares (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANTQ": {
+  "name": "Defiance 2X ANT Short Daily ETF",
+  "kr": "레버리지 · Defiance 2X ANT Short Daily ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANDD": {
+  "name": "Leverage Shares 2X Short Anthropic Daily ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in financial instruments with economic characteristics that, in combination, provide -200% inverse leveraged exposure to the price of the Underlying Security, on a daily basis, consistent with the fund’s invest",
+  "kr": "레버리지·인버스 · Leverage Shares 2X Short Anthropic Daily ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "ANS": {
+  "name": "GraniteShares 2x Short Anthropic Daily ETF",
+  "kr": "레버리지 · GraniteShares 2x Short Anthropic Daily ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ANTZ": {
+  "name": "Tradr 2X Short Anthropic Daily ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times inverse leveraged exposure to the daily performance of Anthropic. It is non-diversified.",
+  "kr": "레버리지·인버스 · Tradr 2X Short Anthropic Daily ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "ANTD": {
+  "name": "Direxion Daily Anthropic Bear 2X ETF",
+  "kr": "레버리지·인버스 · Direxion Daily Anthropic Bear 2X ETF",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "ANSS": {
+  "name": "Leverage Shares 1X Short Anthropic Daily ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "Themes Management Company, LLC",
+  "sum": "The fund invests at least 80% of its net assets in the Underlying Security and financial instruments with economic characteristics that, in combination, provide inverse (-100%) exposure to the price of the Underlying Security, on a daily basis, consistent with the fund’s investment objective. It is ",
+  "kr": "인버스 · Leverage Shares 1X Short Anthropic Daily ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "인버스"
+  ]
+ },
+ "ENHV": {
+  "name": "iShares Enhanced Large Cap Value Active ETF",
+  "kr": "iShares Enhanced Large Cap Value Active ETF",
+  "src": "rule",
+  "tags": []
+ },
+ "LGLV": {
+  "name": "State Street SPDR US Large Cap Low Volatility Index ETF",
+  "cat": "Large Blend",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of the stocks of U.S. large capitalization companies ",
+  "kr": "State Street SPDR US Large Cap Low Volatility Index ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "SGVA": {
+  "name": "F/M Accumulator Ultrashort U.S. Treasury Fund",
+  "cat": "Ultrashort Bond",
+  "fam": "F/m Investments LLC",
+  "sum": "Under normal market conditions, F/m Investments LLC (the “Adviser”) seeks to achieve the fund’s objective by investing at least 80% of the fund’s net assets (plus any borrowings for investment purposes) in one or more underlying funds.",
+  "kr": "레버리지·인버스·단기채/현금성 · F/M Accumulator Ultrashort U.S. Treasury Fund (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스",
+   "단기채/현금성"
+  ]
+ },
+ "CORN": {
+  "name": "Teucrium Corn Fund",
+  "cat": "Commodities Focused",
+  "fam": "Teucrium",
+  "sum": "The Benchmark is a weighted average of the closing settlement prices for three futures contracts for corn that are traded on the Chicago Board of Trade. Under normal market conditions, it is expected that 100% of the fund’s assets will be invested in benchmark component futures contracts and in cash",
+  "kr": "Teucrium Corn Fund (Commodities Focused)",
+  "src": "rule",
+  "tags": []
+ },
+ "FTNY": {
+  "name": "Franklin New York Municipal Income ETF",
+  "cat": "Muni New York Long",
+  "fam": "Franklin Templeton",
+  "sum": "Under normal circumstances, the fund invests so that at least 90% of the fund's income distributions are exempt from federal income tax and New York State and City personal income taxes, except during times of adverse market conditions, when more than 10% of the fund's income distributions could be ",
+  "kr": "채권 · Franklin New York Municipal Income ETF (Muni New York Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "CEFS": {
+  "name": "Saba Opportunistically Hedged Closed-End Funds ETF",
+  "cat": "Event Driven",
+  "fam": "SABA ETF",
+  "sum": "The fund is an actively managed exchange-traded fund that seeks to achieve its investment objective by normally investing at least 80% of its net assets, (a) in securities issued by closed-end funds or derivatives that provide investment exposure to closed-end funds either directly or indirectly and",
+  "kr": "Saba Opportunistically Hedged Closed-End Funds ETF (Event Driven)",
+  "src": "rule",
+  "tags": []
  }
 }
