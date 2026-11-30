@@ -7454,5 +7454,288 @@
   "tags": [
    "업종/테마"
   ]
+ },
+ "TAGG": {
+  "name": "T. Rowe Price QM U.S. Bond ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "T. Rowe Price",
+  "sum": "The fund normally invests at least 80% of its net assets (plus any borrowings for investment purposes) in U.S. bonds. The fund’s overall investment strategy is to provide total returns that exceed the total returns of the Bloomberg U.S. Aggregate Bond Index. The index is a broadly diversified index ",
+  "kr": "채권 · T. Rowe Price QM U.S. Bond ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "PWZ": {
+  "name": "Invesco California AMT-Free Municipal Bond ETF",
+  "cat": "Muni California Long",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in the components of the index. The index is composed of U.S. dollar-denominated, tax-exempt municipal debt publicly issued by California or any U.S. territory and their political subdivisions, in the U.S. domestic market. It is non-div",
+  "kr": "채권 · Invesco California AMT-Free Municipal Bond ETF (Muni California Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SCYB": {
+  "name": "Schwab High Yield Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "Schwab ETFs",
+  "sum": "The index tracks the performance of U.S. dollar denominated below investment grade corporate debt (junk bonds), currently in a coupon paying period, that is publicly issued in the U.S. domestic market. It is the fund’s policy that under normal circumstances it will invest at least 80% of its net ass",
+  "kr": "채권 · Schwab High Yield Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "GGLS": {
+  "name": "Direxion Daily GOOGL Bear 1X Shares",
+  "cat": "Trading--Inverse Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of the it’s net assets (plus borrowings for investment purposes) in financial instruments, including swap agreements and options, that, in combination, provide 1X daily inverse (opposite) or short exposure to GOOGL, consistent with the fund’",
+  "kr": "인버스 · Direxion Daily GOOGL Bear 1X Shares (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "인버스"
+  ]
+ },
+ "EFA": {
+  "name": "iShares MSCI EAFE ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted, market capital",
+  "kr": "iShares MSCI EAFE ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "IBTJ": {
+  "name": "iShares iBonds Dec 2029 Term Treasury ETF",
+  "cat": "Target Maturity",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index and will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index. The underlying index consists of publicly-issued U.S. Treasury s",
+  "kr": "채권 · iShares iBonds Dec 2029 Term Treasury ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SHYG": {
+  "name": "iShares 0-5 Year High Yield Corporate Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "iShares",
+  "sum": "The index is designed to reflect the performance of U.S. dollar-denominated high yield corporate debt. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types incl",
+  "kr": "채권 · iShares 0-5 Year High Yield Corporate Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FXN": {
+  "name": "First Trust Energy AlphaDEX Fund",
+  "cat": "Equity Energy",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is a modified equal-dollar weighted index to objectively identify and select stocks from the Russell 1000® Index in the energy sector that may generate ",
+  "kr": "업종/테마 · First Trust Energy AlphaDEX Fund (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "SPIB": {
+  "name": "State Street SPDR Portfolio Intermediate Term Corporate Bond Index ETF",
+  "cat": "Corporate Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of U.S. corporate bonds that have a maturity of great",
+  "kr": "채권 · State Street SPDR Portfolio Intermediate Term Corporate Bond Index ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "RSPT": {
+  "name": "Invesco S&P 500 Equal Weight Technology ETF",
+  "cat": "Technology",
+  "fam": "Invesco",
+  "sum": "The underlying index, which is composed of securities of all companies included in the S&P 500® Index that are classified as members of the information technology services sector, as defined according to the Global Industry Classification Standard (“GICS®”).",
+  "kr": "업종/테마 · Invesco S&P 500 Equal Weight Technology ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "VXF": {
+  "name": "Vanguard Extended Market Index Fund ETF Shares",
+  "cat": "Mid-Cap Blend",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of S&P Completion Index, a broadly diversified index of stocks of small and mid-size U.S. companies. It invests by sampling the index, meaning that it holds a broadly diversified collection of securities that, in the ",
+  "kr": "Vanguard Extended Market Index Fund ETF Shares (Mid-Cap Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "BOTZ": {
+  "name": "Global X Robotics & Artificial Intelligence ETF",
+  "cat": "Technology",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index. The underlying index is designed to provide exposure to exchange-listed companies in developed markets that are involved in the development of robotics and/or artificial intelligence as defined by Indxx, the",
+  "kr": "업종/테마·해외/글로벌 · Global X Robotics & Artificial Intelligence ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "SCZ": {
+  "name": "iShares MSCI EAFE Small-Cap ETF",
+  "cat": "Foreign Small/Mid Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index represents the small-capitalization segm",
+  "kr": "iShares MSCI EAFE Small-Cap ETF (Foreign Small/Mid Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "PDBC": {
+  "name": "Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "Invesco",
+  "sum": "The fund is an actively managed exchange-traded fund (\"ETF\") that seeks to achieve its investment objective by investing in a combination of financial instruments that are economically linked to the world's most heavily traded commodities. Commodities are assets that have tangible properties, such a",
+  "kr": "배당/인컴·원자재 · Invesco Optimum Yield Diversified Commodity Strategy No K-1 ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "원자재"
+  ]
+ },
+ "FRWD": {
+  "name": "Nomura Transformational Technologies ETF",
+  "cat": "Technology",
+  "fam": "Nomura",
+  "sum": "Under normal circumstances, the Nomura Transformational Technology ETF invests at least 80% of its net assets, plus any borrowings for investment purposes, in technology companies. The fund may invest in securities issued by companies of any size, and may invest without limitation in foreign securit",
+  "kr": "업종/테마 · Nomura Transformational Technologies ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "URTH": {
+  "name": "iShares MSCI World ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure the performance o",
+  "kr": "해외/글로벌 · iShares MSCI World ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "DFAX": {
+  "name": "Dimensional World ex U.S. Core Equity 2 ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "Generally, the Advisor buys and sells securities for the Portfolio with the goals of: (i) delaying and minimizing the realization of net capital gains (e.g., selling stocks with capital losses to offset gains, realized or anticipated); and (ii) maximizing the extent to which any realized net capital",
+  "kr": "해외/글로벌 · Dimensional World ex U.S. Core Equity 2 ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "UBND": {
+  "name": "VictoryShares Core Plus Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "Victory Capital Management Inc.",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of borrowings, if any, for investment purposes) in debt securities. Derivatives and other instruments that provide exposure to debt securities or have similar economic characteristics may be used to satisfy ",
+  "kr": "채권 · VictoryShares Core Plus Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BSCW": {
+  "name": "Invesco Bulletshares 2032 Corporate Bond ETF",
+  "cat": "Target Maturity",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in securities that comprise the index. The index seeks to measure the performance of a portfolio of U.S. dollar-denominated investment grade corporate bonds with maturities or, in some cases, “effective maturities” in the year 2032.",
+  "kr": "채권 · Invesco Bulletshares 2032 Corporate Bond ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "EMHY": {
+  "name": "iShares J.P. Morgan EM High Yield Bond ETF",
+  "cat": "Emerging Markets Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index. The index",
+  "kr": "채권·해외/글로벌 · iShares J.P. Morgan EM High Yield Bond ETF (Emerging Markets Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "CGSM": {
+  "name": "Capital Group Short Duration Municipal Income ETF",
+  "cat": "Muni National Short",
+  "fam": "Capital Group",
+  "sum": "The fund will normally invest at least 80% of its assets in, or derive at least 80% of its income from, securities that are exempt from regular federal income tax. Such securities consist of municipal bonds, which are debt obligations that pay interest that is exempt from federal income taxation, wi",
+  "kr": "단기채/현금성 · Capital Group Short Duration Municipal Income ETF (Muni National Short)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "INMU": {
+  "name": "iShares Intermediate Muni Income Active ETF",
+  "cat": "Muni National Interm",
+  "fam": "iShares",
+  "sum": "Under normal circumstances, the fund seeks to achieve its objective by investing at least 80% of its assets in municipal bonds. Municipal bonds include debt obligations issued by or on behalf of a governmental entity or other qualifying issuer that pay interest that is, in the opinion of bond counse",
+  "kr": "배당/인컴 · iShares Intermediate Muni Income Active ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "SPBO": {
+  "name": "State Street SPDR Portfolio Corporate Bond Index ETF",
+  "cat": "Corporate Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of the investment grade corporate bond market.",
+  "kr": "채권 · State Street SPDR Portfolio Corporate Bond Index ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FTSM": {
+  "name": "First Trust Enhanced Short Maturity ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the Advisor intends to achieve its investment objective by investing at least 80% of its net assets in a portfolio of U.S. dollar-denominated fixed- and variable-rate debt securities. Normally the fund's portfolio is expected to have an average duration of less than o",
+  "kr": "단기채/현금성 · First Trust Enhanced Short Maturity ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "STIP": {
+  "name": "iShares 0-5 Year TIPS Bond ETF",
+  "cat": "Short-Term Inflation-Protected Bond",
+  "fam": "iShares",
+  "sum": "The index measures the performance of the inflation-protected public obligations of the U.S. Treasury, commonly known as \"TIPS,\" that have a remaining maturity of less than or equal to five years. The fund will invest at least 80% of its assets in the component securities of the underlying index, an",
+  "kr": "단기채/현금성 · iShares 0-5 Year TIPS Bond ETF (Short-Term Inflation-Protected Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "JNK": {
+  "name": "State Street SPDR Bloomberg High Yield Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of publicly issued U.S. dollar denominated high yield",
+  "kr": "채권 · State Street SPDR Bloomberg High Yield Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
