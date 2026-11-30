@@ -31,6 +31,8 @@ TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID")
 TG_SUMMARY_TOP = 5                # 분야별 상위 N건만 텔레그램에 요약 포함, 나머지는 제목+링크만 (0이면 전부 제목만)
 MAX_AGE_HOURS = 30                # 이보다 오래된 기사는 제외
 BATCH = 8                         # 요약 API 1회당 기사 수
+POOL_TG_ITEMS = 8                 # 분야별 텔레그램 메시지에 보여줄 신규 기사 수 (나머지는 HTML 보관함)
+POOL_TG_SUMMARY = 3               # 그중 요약까지 보여줄 상위 건수
 OUT_DIR = "docs/news"
 SEEN_FILE = os.path.join(OUT_DIR, "seen.json")   # 이미 보낸 기사 이력 (워크플로가 저장소에 커밋)
 SEEN_KEEP_HOURS = 96                              # 이력 보관 기간
@@ -51,6 +53,34 @@ def save_seen(d):
     os.makedirs(OUT_DIR, exist_ok=True)
     with open(SEEN_FILE, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False)
+
+
+def pool_file(slug):
+    return os.path.join(OUT_DIR, f"{slug}_pool.json")     # 분야별 보관함 (최신순, 상한 유지)
+
+
+def load_pool(slug):
+    try:
+        with open(pool_file(slug), encoding="utf-8") as f:
+            d = json.load(f)
+        return [p for p in d if isinstance(p, dict) and p.get("key") and p.get("title")]
+    except Exception:
+        return []
+
+
+def save_pool(slug, pool):
+    os.makedirs(OUT_DIR, exist_ok=True)
+    with open(pool_file(slug), "w", encoding="utf-8") as f:
+        json.dump(pool, f, ensure_ascii=False)
+
+
+def merge_pool(pool, items, cap):
+    """신규 기사를 맨 앞에 넣고, 상한(cap)을 넘는 만큼 가장 오래된 기사부터 삭제"""
+    now = time.time()
+    new = [{"key": it["key"], "title": it["title"], "link": it["link"], "src": it["src"],
+            "ts": it["ts"], "lines": it["lines"], "tier": it["tier"], "added": now}
+           for it in items]
+    return (new + pool)[:cap]
 
 
 def gnews(q, days=1):
@@ -136,20 +166,20 @@ def classify_ai(text):
 
 # 피드 URL은 바뀔 수 있으니 실행 로그의 'FEED FAIL' 줄을 보고 교체하세요.
 CATEGORIES = [
-    {"name": "경제", "n": 20, "boost": [],
+    {"name": "경제", "slug": "economy", "n": 20, "pool": 100, "boost": [],
      "feeds": ["https://www.yna.co.kr/rss/economy.xml",
                "https://www.hankyung.com/feed/economy",
                gnews("경제 금리 환율 물가")]},
-    {"name": "재테크", "n": 20, "boost": [],
+    {"name": "재테크", "slug": "money", "n": 20, "pool": 100, "boost": [],
      "feeds": [gnews("재테크 연금 ISA 절세"),
                gnews("예금 적금 금리 재테크"),
                "https://www.hankyung.com/feed/realestate"]},
-    {"name": "주식/ETF", "n": 30, "boost": [],
+    {"name": "주식/ETF", "slug": "stocks", "n": 30, "pool": 100, "boost": [],
      "feeds": ["https://www.yna.co.kr/rss/market.xml",
                "https://www.hankyung.com/feed/finance",
                gnews("코스피 코스닥 증시"),
                gnews("ETF 나스닥 S&P500 미국 증시")]},
-    {"name": "건강", "n": 50, "max_age": 48, "classify": classify_health,
+    {"name": "건강", "slug": "health", "n": 30, "pool": 100, "max_age": 48, "classify": classify_health,
      "feeds": [gnews("혈당 당화혈색소 당뇨 식단 운동", 2),
                gnews("고혈압 고지혈증 이상지질혈증 관리", 2),
                gnews("LDL 콜레스테롤 포화지방 식단", 2),
@@ -160,7 +190,7 @@ CATEGORIES = [
                gnews("췌장 지방간 간 건강 식단", 2),
                gnews("체중관리 다이어트 수면 관리", 2),
                "https://www.yna.co.kr/rss/health.xml"]},
-    {"name": "AI", "n": 30, "max_age": 48, "classify": classify_ai,
+    {"name": "AI", "slug": "ai", "n": 30, "pool": 100, "max_age": 48, "classify": classify_ai,
      "feeds": [gnews("AI API 출시 요금 업데이트", 2),
                gnews("생성형 AI 활용법 업무 자동화", 2),
                gnews("AI 에이전트 MCP 연동 워크플로", 2),
@@ -223,7 +253,7 @@ def collect(cat, seen):
     cands.sort(key=lambda x: (x["tier"], -x["ts"]))   # 순위 우선, 같으면 최신순
     picked = cands[: cat["n"]]
     seen.update(x["key"] for x in picked)
-    if len(picked) < cat["n"]:
+    if len(picked) < cat["n"] and not cat.get("pool"):
         print(f"WARN {cat['name']}: {len(picked)}/{cat['n']}건만 확보")
     return picked
 
@@ -304,18 +334,40 @@ def tg_send(text):
     return r.ok
 
 
-def pages_url():
-    base = os.environ.get("NEWS_PAGES_URL")
+def pages_url(page="latest.html"):
+    base = os.environ.get("NEWS_PAGES_URL")             # 예: https://계정.github.io/저장소/news/latest.html
     if base:
-        return base
+        return base.rsplit("/", 1)[0] + "/" + page if base.endswith(".html") else base
     repo = os.environ.get("GITHUB_REPOSITORY", "")      # Actions에서 자동 설정 (owner/repo)
     if "/" in repo:
         owner, name = repo.split("/", 1)
-        return f"https://{owner}.github.io/{name}/news/latest.html"
-    return "docs/news/latest.html"
+        return f"https://{owner}.github.io/{name}/news/{page}"
+    return f"docs/news/{page}"
 
 
-def send_category(cat, items, label):
+def send_pool_category(cat, items, label, pool):
+    """보관형 분야: 이번에 추가된 신규 기사만 한 메시지 분량으로 보내고, 나머지는 HTML 안내"""
+    if not items:
+        return False
+    cap = cat.get("pool", 100)
+    head = f"📰 [{cat['name']}] {label} · 신규 {len(items)}건 (보관 {len(pool)}/{cap})\n\n"
+    url = html.escape(pages_url(f"{cat['slug']}.html"), quote=True)
+    foot = f'<a href="{url}">📂 {html.escape(cat["name"])} 전체 보기 (최근 {cap}건)</a>'
+    body, shown = "", 0
+    for i, it in enumerate(items[:POOL_TG_ITEMS], 1):
+        b = fmt(i, it, i <= POOL_TG_SUMMARY) + "\n\n"
+        if len(head) + len(body) + len(b) + len(foot) + 80 > 3800:
+            break
+        body += b
+        shown = i
+    rest = len(items) - shown
+    note = f"외 {rest}건은 아래 링크에서 확인\n" if rest > 0 else ""
+    return tg_send(head + body + note + foot)
+
+
+def send_category(cat, items, label, pool=None):
+    if cat.get("pool"):
+        return send_pool_category(cat, items, label, pool or [])
     blocks = [fmt(i, it, i <= TG_SUMMARY_TOP) for i, it in enumerate(items, 1)]
     chunks, cur = [], ""
     for b in blocks:
@@ -332,6 +384,44 @@ def send_category(cat, items, label):
     return ok
 
 
+def _page(parts):
+    return ("<!doctype html><meta charset='utf-8'>"
+            "<meta name='viewport' content='width=device-width,initial-scale=1'>"
+            "<style>body{font-family:system-ui;max-width:760px;margin:auto;padding:12px;line-height:1.5}"
+            ".a{margin:14px 0;padding-bottom:8px;border-bottom:1px solid #8884}small{color:#888}"
+            "ul{margin:6px 0 0 18px;padding:0}</style>" + "".join(parts))
+
+
+def write_pool_html(cat, pool):
+    """분야별 보관함 페이지 (최신 등록순, 상한 초과분은 오래된 것부터 삭제됨)"""
+    os.makedirs(OUT_DIR, exist_ok=True)
+    cap = cat.get("pool", 100)
+    parts = [f"<p><a href='index.html'>← 보관함 목록</a></p>",
+             f"<h1>{html.escape(cat['name'])} 기사 보관함 ({len(pool)}/{cap})</h1>",
+             "<p><small>최신 등록순 · 새 기사가 추가되면 가장 오래된 기사부터 삭제됩니다</small></p>"]
+    for i, p in enumerate(pool, 1):
+        when = dt.datetime.fromtimestamp(p.get("added", p["ts"]), KST).strftime("%m/%d %H:%M")
+        lines = "".join(f"<li>{html.escape(l)}</li>" for l in p.get("lines", []))
+        parts.append(
+            f"<div class='a'><b>{i}. <a href='{html.escape(p['link'], quote=True)}'>{html.escape(p['title'])}</a></b>"
+            f"<small> {html.escape(p.get('src', ''))} · 등록 {when}</small><ul>{lines}</ul></div>")
+    with open(os.path.join(OUT_DIR, f"{cat['slug']}.html"), "w", encoding="utf-8") as f:
+        f.write(_page(parts))
+
+
+def write_index(pools):
+    """분야별 보관함 목록 페이지"""
+    os.makedirs(OUT_DIR, exist_ok=True)
+    parts = ["<h1>뉴스 보관함</h1>", "<p><a href='latest.html'>📄 가장 최근 회차 전체</a></p><ul>"]
+    for c in CATEGORIES:
+        n = len(pools.get(c["slug"], []))
+        parts.append(f"<li><a href='{c['slug']}.html'>{html.escape(c['name'])}</a> "
+                     f"<small>({n}/{c.get('pool', 100)}건)</small></li>")
+    parts.append("</ul>")
+    with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
+        f.write(_page(parts))
+
+
 def write_html(result, label, stamp):
     os.makedirs(OUT_DIR, exist_ok=True)
     parts = [f"<h1>뉴스 {html.escape(label)}</h1>"]
@@ -342,11 +432,7 @@ def write_html(result, label, stamp):
             parts.append(
                 f"<div class='a'><b>{i}. <a href='{html.escape(it['link'])}'>{html.escape(it['title'])}</a></b>"
                 f"<small> {html.escape(it['src'])}</small><ul>{lines}</ul></div>")
-    page = ("<!doctype html><meta charset='utf-8'>"
-            "<meta name='viewport' content='width=device-width,initial-scale=1'>"
-            "<style>body{font-family:system-ui;max-width:760px;margin:auto;padding:12px;line-height:1.5}"
-            ".a{margin:14px 0;padding-bottom:8px;border-bottom:1px solid #8884}small{color:#888}"
-            "ul{margin:6px 0 0 18px;padding:0}</style>" + "".join(parts))
+    page = _page(parts)
     for name in ("latest.html", f"{stamp}.html"):
         with open(os.path.join(OUT_DIR, name), "w", encoding="utf-8") as f:
             f.write(page)
@@ -373,23 +459,31 @@ def main():
     stamp = f"{now:%Y%m%d}-{slot or now.strftime('%H%M')}"
 
     history = load_seen()                 # 이전 회차에 이미 보낸 기사
-    seen, result = set(history), []
-    print(f"이전 발송 이력 {len(history)}건 제외 대상")
+    pools = {c["slug"]: load_pool(c["slug"]) for c in CATEGORIES}   # 분야별 보관함
+    seen = set(history) | {p["key"] for pl in pools.values() for p in pl}
+    result = []
+    print(f"이전 발송 이력 {len(history)}건, 보관함 {sum(len(v) for v in pools.values())}건 제외 대상")
     for cat in CATEGORIES:
         items = collect(cat, seen)
         enrich_and_summarize(items)
+        pools[cat["slug"]] = merge_pool(pools[cat["slug"]], items, cat.get("pool", 100))
         result.append((cat, items))
-        print(f"{cat['name']}: {len(items)}건 완료")
+        print(f"{cat['name']}: 신규 {len(items)}건 (보관 {len(pools[cat['slug']])}건)")
 
     write_html(result, label, stamp)
+    for cat in CATEGORIES:
+        save_pool(cat["slug"], pools[cat["slug"]])
+        write_pool_html(cat, pools[cat["slug"]])
+    write_index(pools)
     wait_until(slot)
     for cat, items in result:
-        if send_category(cat, items, label):          # 발송 성공한 분야만 이력에 기록
+        if send_category(cat, items, label, pools[cat["slug"]]):        if send_category(cat, items, label, pool):          # 발송 성공한 분야만 이력에 기록
             ts = time.time()
             for it in items:
                 history[it["key"]] = ts
             save_seen(history)
-    tg_send(f'<a href="{html.escape(pages_url(), quote=True)}">📄 전체 요약 보기 ({label})</a>')
+    tg_send(f'<a href="{html.escape(pages_url(), quote=True)}">📄 이번 회차 전체 ({label})</a>\n'
+            f'<a href="{html.escape(pages_url("index.html"), quote=True)}">📚 분야별 보관함</a>')
 
 
 if __name__ == "__main__":
