@@ -7352,5 +7352,107 @@
   "kr": "Saba Opportunistically Hedged Closed-End Funds ETF (Event Driven)",
   "src": "rule",
   "tags": []
+ },
+ "LRGF": {
+  "name": "iShares U.S. Equity Factor ETF",
+  "cat": "Large Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is composed of large- and mid",
+  "kr": "iShares U.S. Equity Factor ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "FLKR": {
+  "name": "Franklin FTSE South Korea ETF",
+  "cat": "Focused Region",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its assets in the component securities of the FTSE South Korea Capped Index and in depositary receipts representing such securities. The FTSE South Korea Capped Index is based on the FTSE South Korea Index and is designed to measure th",
+  "kr": "해외/글로벌 · Franklin FTSE South Korea ETF (Focused Region)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "UAE": {
+  "name": "iShares MSCI UAE ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure the equity market",
+  "kr": "iShares MSCI UAE ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "VBIL": {
+  "name": "Vanguard 0-3 Month Treasury Bill ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Vanguard",
+  "sum": "The index includes U.S. treasury bills that have maturities of 3 months or less. Under normal circumstances, the fund will generally invest all, but at least 80% of its assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Target Index.",
+  "kr": "단기채/현금성 · Vanguard 0-3 Month Treasury Bill ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "BAI": {
+  "name": "iShares A.I. Innovation and Tech Active ETF",
+  "cat": "Technology",
+  "fam": "iShares",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets plus any borrowings for investment purposes in equity securities issued by U.S. and non-U.S. artificial intelligence (“A.I.”) companies, technology companies and technology-related companies. The fund is non-diversified.",
+  "kr": "업종/테마 · iShares A.I. Innovation and Tech Active ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "DFEV": {
+  "name": "Dimensional Emerging Markets Value ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "The Portfolio is designed to purchase emerging market equity securities that are deemed by the Advisor to be value stocks at the time of purchase, which may include frontier markets (emerging market countries in an earlier stage of development). As a non-fundamental policy, under normal circumstance",
+  "kr": "해외/글로벌 · Dimensional Emerging Markets Value ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "SNPE": {
+  "name": "Xtrackers S&P 500 Scored & Screened ETF",
+  "cat": "Large Blend",
+  "fam": "Xtrackers",
+  "sum": "The index is a broad-based, market capitalization weighted index that is designed to measure the performance of companies meeting environmental, social and governance (ESG) criteria, while maintaining similar overall industry group weights as the S&P 500 Index. The fund uses a full replication index",
+  "kr": "Xtrackers S&P 500 Scored & Screened ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "EDV": {
+  "name": "Vanguard Extended Duration Treasury Index Fund ETF Shares",
+  "cat": "Long Government",
+  "fam": "Vanguard",
+  "sum": "The advisor employs an indexing investment approach designed to track the performance of the Bloomberg U.S. Treasury STRIPS 20-30 Year Equal Par Bond Index. This index includes zero-coupon U.S. Treasury securities (Treasury STRIPS), which are backed by the full faith and credit of the U.S. governmen",
+  "kr": "채권 · Vanguard Extended Duration Treasury Index Fund ETF Shares (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "ALLW": {
+  "name": "State Street Bridgewater All Weather ETF",
+  "cat": "Tactical Allocation",
+  "fam": "State Street Investment Management",
+  "sum": "SSGA Funds Management, Inc. (the “Adviser” or “SSGA FM”), the investment adviser to the fund, seeks to achieve the fund's investment objective by investing the fund's assets based on a model portfolio provided by Bridgewater Associates, LP (the “Sub-Adviser” or “Bridgewater”), the investment sub-adv",
+  "kr": "State Street Bridgewater All Weather ETF (Tactical Allocation)",
+  "src": "rule",
+  "tags": []
+ },
+ "KIE": {
+  "name": "State Street SPDR S&P Insurance ETF",
+  "cat": "Financial",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index represents the insurance segment of the S&P Total Market Index. The index represents the ins",
+  "kr": "업종/테마 · State Street SPDR S&P Insurance ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
  }
 }
