@@ -7860,5 +7860,151 @@
   "tags": [
    "배당/인컴"
   ]
+ },
+ "CGSD": {
+  "name": "Capital Group Short Duration Income ETF",
+  "cat": "Short-Term Bond",
+  "fam": "Capital Group",
+  "sum": "The fund will invest primarily in bonds (bonds include any debt instrument and cash equivalents, and may be represented by derivatives). It maintains a portfolio of bonds, other debt securities and money market instruments consisting primarily of debt securities rated BBB– or Baa3 or better by NRSRO",
+  "kr": "단기채/현금성 · Capital Group Short Duration Income ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "CSRE": {
+  "name": "Cohen & Steers Real Estate Active ETF",
+  "cat": "Real Estate",
+  "fam": "Cohen & Steers",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in income-producing common stocks and other equity securities issued by real estate companies, such as real estate investment trusts (“REITs”) and similar REIT-like entities.",
+  "kr": "업종/테마 · Cohen & Steers Real Estate Active ETF (Real Estate)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IWX": {
+  "name": "iShares Russell Top 200 Value ETF",
+  "cat": "Large Value",
+  "fam": "iShares",
+  "sum": "The underlying index measures the performance of equity securities of Russell Top 200 Index issuers with lower price-to-book ratios, lower sales-per-share historical growth and lower forecasted growth relative to all securities in the Russell Top 200 Index. BFA uses a representative sampling indexin",
+  "kr": "iShares Russell Top 200 Value ETF (Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "VTEB": {
+  "name": "Vanguard Tax-Exempt Bond Index Fund ETF Shares",
+  "cat": "Muni National Interm",
+  "fam": "Vanguard",
+  "sum": "The Target Index includes municipal bonds issued by states, local governments, or agencies whose interest is exempt from U.S. federal income taxes and the federal alternative minimum tax (AMT). Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrow",
+  "kr": "채권 · Vanguard Tax-Exempt Bond Index Fund ETF Shares (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "JMBS": {
+  "name": "Janus Henderson Mortgage-Backed Securities ETF",
+  "cat": "Government Mortgage-Backed Bond",
+  "fam": "Janus Henderson",
+  "sum": "The fund seeks to achieve its investment objective by investing mainly in mortgage-related instruments. Under normal circumstances, it will invest at least 80%, and often times substantially all, of its net assets (plus any borrowings for investment purposes) in a portfolio of mortgage-related fixed",
+  "kr": "채권 · Janus Henderson Mortgage-Backed Securities ETF (Government Mortgage-Backed Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "CARY": {
+  "name": "Angel Oak Income ETF",
+  "cat": "Multisector Bond",
+  "fam": "Angel Oak",
+  "sum": "The fund invests primarily in agency and non-agency RMBS, CMBS, CLOs, CDOs, CMOs, CBOs, ABS, including securities or securitizations backed by assets such as unsecured consumer loans, credit card receivables, student loans, automobile loans, loans financing solar energy systems, and residential and ",
+  "kr": "채권 · Angel Oak Income ETF (Multisector Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "VGUS": {
+  "name": "Vanguard Ultra-Short Treasury ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Vanguard",
+  "sum": "The fund manager employs an indexing investment approach designed to track the performance of the target index, which includes fixed income securities issued by the U.S. Treasury (not including inflation-protected securities, floating rate securities, and certain other security types) that have matu",
+  "kr": "단기채/현금성 · Vanguard Ultra-Short Treasury ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "DFIP": {
+  "name": "Dimensional Inflation-Protected Securities ETF",
+  "cat": "Inflation-Protected Bond",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "Under normal circumstances, at least 80% of the Portfolio’s net assets will be invested in inflation-protected securities. Generally, the Portfolio will purchase inflation-protected securities with maturities between five and twenty years from the date of settlement. Under normal circumstances, when",
+  "kr": "채권 · Dimensional Inflation-Protected Securities ETF (Inflation-Protected Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "USRT": {
+  "name": "iShares Core U.S. REIT ETF",
+  "cat": "Real Estate",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index. The index measures the performance of U.S.-listed equity real estate investment trusts (\"REITs\"), excluding infrastructure REITs, mortgage REITs, and timber REITs.",
+  "kr": "업종/테마 · iShares Core U.S. REIT ETF (Real Estate)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IFRA": {
+  "name": "iShares U.S. Infrastructure ETF",
+  "cat": "Infrastructure",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index and in investments that are substantially identical to the component securities of the index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents, as w",
+  "kr": "iShares U.S. Infrastructure ETF (Infrastructure)",
+  "src": "rule",
+  "tags": []
+ },
+ "VCRB": {
+  "name": "Vanguard Core Bond ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "Vanguard",
+  "sum": "The fund invests in fixed income securities of various maturities, yields, and qualities. Under normal circumstances, the fund will invest at least 80% of its assets in bonds, which include fixed income securities such as corporate bonds; U.S. Treasury obligations and other U.S. government and agenc",
+  "kr": "채권 · Vanguard Core Bond ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "XMMO": {
+  "name": "Invesco S&P MidCap Momentum ETF",
+  "cat": "Mid-Cap Blend",
+  "fam": "Invesco",
+  "sum": "Strictly in accordance with its guidelines and mandated procedures, the index provider compiles, maintains and calculates the underlying index, which is composed of constituents of the S&P MidCap 400® Index that have the highest \"momentum score.\"",
+  "kr": "Invesco S&P MidCap Momentum ETF (Mid-Cap Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "CALF": {
+  "name": "Pacer US Small Cap Cash Cows 100 ETF",
+  "cat": "Small Value",
+  "fam": "Pacer",
+  "sum": "The index uses an objective, rules-based methodology to provide exposure to small-capitalization U.S. companies with high free cash flow yields. Under normal circumstances, at least 80% of the fund's total assets (exclusive of collateral held from securities lending) will be invested in U.S.-listed ",
+  "kr": "Pacer US Small Cap Cash Cows 100 ETF (Small Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "DBB": {
+  "name": "Invesco DB Base Metals Fund",
+  "cat": "Commodities Focused",
+  "fam": "Invesco",
+  "sum": "The fund invests in a portfolio of exchange-traded futures on the index Commodities. The fund is designed to track its Index, which is intended to reflect the changes in market value of the base metals sector. The index Commodities consist of Aluminum, Zinc and Copper - Grade A.",
+  "kr": "원자재 · Invesco DB Base Metals Fund (Commodities Focused)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
  }
 }
