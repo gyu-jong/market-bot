@@ -7737,5 +7737,128 @@
   "tags": [
    "채권"
   ]
+ },
+ "TAFI": {
+  "name": "AB Tax-Aware Short Duration Municipal ETF",
+  "cat": "Muni National Short",
+  "fam": "AllianceBernstein",
+  "sum": "The fund is an actively-managed exchange-traded fund (“ETF”). It pursues its objective by investing principally in a national portfolio of both municipal and taxable fixed-income securities. The fund invests, under normal circumstances, at least 80% of its total assets in municipal securities that p",
+  "kr": "단기채/현금성 · AB Tax-Aware Short Duration Municipal ETF (Muni National Short)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "FLJP": {
+  "name": "Franklin FTSE Japan ETF",
+  "cat": "Japan Stock",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its assets in the component securities of the FTSE Japan Capped Index and in depositary receipts representing such securities. The FTSE Japan Capped Index is based on the FTSE Japan Index and is designed to measure the performance of J",
+  "kr": "해외/글로벌 · Franklin FTSE Japan ETF (Japan Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "ICVT": {
+  "name": "iShares Convertible Bond ETF",
+  "cat": "Convertibles",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and it will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index. The underlying ",
+  "kr": "채권 · iShares Convertible Bond ETF (Convertibles)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "DUG": {
+  "name": "ProShares UltraShort Energy ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "ProShares",
+  "sum": "The index is designed to measure the performance of energy companies included in the S&P 500 Index. Under normal circumstances, the fund will obtain inverse leveraged exposure to at least 80% of its total assets in components of the index or in instruments with similar economic characteristics. The ",
+  "kr": "레버리지·인버스·업종/테마 · ProShares UltraShort Energy ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스",
+   "업종/테마"
+  ]
+ },
+ "SARK": {
+  "name": "Tradr 1X Short Innovation Daily ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "AXS",
+  "sum": "The fund is an actively managed ETF that attempts to achieve the inverse (-100%) of the return of the ARK Innovation ETF for a single trading day (and not for any other period) by entering into one or more swaps on the ARK Innovation ETF. A “single trading day” is measured from the time the fund cal",
+  "kr": "인버스 · Tradr 1X Short Innovation Daily ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "인버스"
+  ]
+ },
+ "TMF": {
+  "name": "Direxion Daily 20+ Year Treasury Bull 3X Shares",
+  "cat": "Trading--Leveraged Debt",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily leveraged exposure to the index, consistent with the fund's investment object",
+  "kr": "레버리지·채권 · Direxion Daily 20+ Year Treasury Bull 3X Shares (Trading--Leveraged Debt)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "채권"
+  ]
+ },
+ "GBIL": {
+  "name": "Goldman Sachs Access Treasury 0-1 Year ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Goldman Sachs",
+  "sum": "The fund seeks to achieve its investment objective by investing at least 80% of its assets (exclusive of collateral held from securities lending) in securities included in its underlying index. The index is designed to measure the performance of U.S. Treasury Securities with a maximum remaining matu",
+  "kr": "단기채/현금성·원자재 · Goldman Sachs Access Treasury 0-1 Year ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성",
+   "원자재"
+  ]
+ },
+ "DBC": {
+  "name": "Invesco DB Commodity Index Tracking Fund",
+  "cat": "Commodities Broad Basket",
+  "fam": "Invesco",
+  "sum": "The fund invests in futures contracts in an attempt to track its Index. It holds Treasury Securities, money market mutual funds and T-Bill-ETFs only for margin and/or cash management purposes. The index utilizes an Optimum YieldTM methodology, which seeks to minimize the effects of negative roll yie",
+  "kr": "원자재 · Invesco DB Commodity Index Tracking Fund (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "PTLC": {
+  "name": "Pacer Trendpilot US Large Cap ETF",
+  "cat": "Large Blend",
+  "fam": "Pacer",
+  "sum": "The index uses an objective, rules-based methodology to implement a systematic trend-following strategy that directs exposure (i) 100% to the S&P 500® Index, (ii) 50% to the S&P 500 and 50% to 3-Month U.S. Treasury bills, or (iii) 100% to 3-Month U.S. Treasury bills, depending on the relative perfor",
+  "kr": "Pacer Trendpilot US Large Cap ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "GSUS": {
+  "name": "Goldman Sachs MarketBeta US Equity ETF",
+  "cat": "Large Blend",
+  "fam": "Goldman Sachs",
+  "sum": "The fund invests at least 80% of its assets in securities included in its underlying index, in depositary receipts representing securities included in its underlying index and in underlying stocks in respect of depositary receipts included in its underlying index. The index consists of equity securi",
+  "kr": "원자재 · Goldman Sachs MarketBeta US Equity ETF (Large Blend)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "SPHD": {
+  "name": "Invesco S&P 500 High Dividend Low Volatility ETF",
+  "cat": "Large Value",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 90% of its total assets in the securities that comprise the underlying index. Strictly in accordance with its guidelines and mandated procedures, S&P Dow Jones Indices LLC (the “index Provider”) compiles, maintains and calculates the underlying index, which is",
+  "kr": "배당/인컴 · Invesco S&P 500 High Dividend Low Volatility ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
  }
 }
