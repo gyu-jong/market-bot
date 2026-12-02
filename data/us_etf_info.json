@@ -8154,5 +8154,153 @@
    "레버리지",
    "채권"
   ]
+ },
+ "SPGM": {
+  "name": "State Street SPDR Portfolio MSCI Global Stock Market ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "State Street Investment Management",
+  "sum": "The fund generally invests substantially all, but at least 80%, of its total assets in the securities comprising the index and in depositary receipts based on securities comprising the index. The index is a free float-adjusted market capitalization-weighted index that is designed to measure the comb",
+  "kr": "해외/글로벌 · State Street SPDR Portfolio MSCI Global Stock Market ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "VPL": {
+  "name": "Vanguard FTSE Pacific Index Fund ETF Shares",
+  "cat": "Focused Region",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the Target Index, a market-capitalization weighted index that is made up of common stocks of companies located in European countries. Under normal circumstances, it invests at least 80% of its net assets, plus the ",
+  "kr": "Vanguard FTSE Pacific Index Fund ETF Shares (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "JMTG": {
+  "name": "JPMorgan Mortgage-Backed Securities ETF",
+  "cat": "Securitized Bond - Diversified",
+  "fam": "JPMorgan",
+  "sum": "The fund invests mainly in investment grade mortgage-backed securities or unrated mortgage-backed securities which the adviser determines to be of comparable quality. Under normal circumstances, it invests at least 80% of its assets in mortgage-backed securities. \"Assets\" means net assets plus the a",
+  "kr": "채권 · JPMorgan Mortgage-Backed Securities ETF (Securitized Bond - Diversified)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SCHF": {
+  "name": "Schwab International Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "Schwab ETFs",
+  "sum": "The index is comprised of large and mid capitalization companies in developed countries outside the United States, as defined by the index provider. The index defines the large and mid capitalization universe as approximately the top 90% of the eligible universe. The fund will invest at least 90% of",
+  "kr": "해외/글로벌 · Schwab International Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "XEMD": {
+  "name": "BondBloxx JP Morgan USD Emerging Markets 1-10 Year Bond ETF",
+  "cat": "Emerging Markets Bond",
+  "fam": "BondBloxx Investment Management",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its net assets in emerging markets bonds with an average life of 1-10 years denominated in U.S. dollars, either directly or indirectly.",
+  "kr": "채권·해외/글로벌 · BondBloxx JP Morgan USD Emerging Markets 1-10 Year Bond ETF (Emerging Markets Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "GRID": {
+  "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+  "cat": "Infrastructure",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the common stocks and depositary receipts that comprise the index. The index includes companies that are primarily engaged and involved in electric grid, electric meters and devices, networks, energy st",
+  "kr": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (Infrastructure)",
+  "src": "rule",
+  "tags": []
+ },
+ "BBEU": {
+  "name": "JPMorgan BetaBuilders Europe ETF",
+  "cat": "Europe Stock",
+  "fam": "JPMorgan",
+  "sum": "The fund will invest at least 80% of its assets in securities included in the underlying index. The underlying index is a free float adjusted market capitalization-weighted index which consists of equity securities from developed European countries or regions, including: Austria, Belgium, Denmark, F",
+  "kr": "해외/글로벌 · JPMorgan BetaBuilders Europe ETF (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "MLPX": {
+  "name": "Global X MLP & Energy Infrastructure ETF",
+  "cat": "Energy Limited Partnership",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the index. It also invests at least 80% of its total assets in securities of master limited partnerships and energy infrastructure corporations. The fund's 80% investment policies are non-fundamental and require 60 days prior wri",
+  "kr": "업종/테마·해외/글로벌 · Global X MLP & Energy Infrastructure ETF (Energy Limited Partnership)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "EWC": {
+  "name": "iShares MSCI Canada ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is designed to measure broad-",
+  "kr": "iShares MSCI Canada ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "VRP": {
+  "name": "Invesco Variable Rate Preferred ETF",
+  "cat": "Preferred Stock",
+  "fam": "Invesco",
+  "sum": "The fund will invest at least 90% of its total assets in the components of the index, as well as ADRs that represent securities in the index. The index provider compiles and calculates the index, a market capitalization-weighted index designed to track the performance of floating and variable rate i",
+  "kr": "Invesco Variable Rate Preferred ETF (Preferred Stock)",
+  "src": "rule",
+  "tags": []
+ },
+ "SPDW": {
+  "name": "State Street SPDR Portfolio Developed World ex-US ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "State Street Investment Management",
+  "sum": "The fund generally invests substantially all, but at least 80%, of its total assets in the securities comprising the index and in depositary receipts based on securities comprising the index. The index is a float-adjusted market capitalization weighted index designed to define and measure the invest",
+  "kr": "해외/글로벌 · State Street SPDR Portfolio Developed World ex-US ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "AGGH": {
+  "name": "Simplify Aggregate Bond ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "Simplify Asset Management",
+  "sum": "The adviser seeks to achieve the fund’s investment objective by investing in investment grade bonds primarily by purchasing exchange traded funds and applying derivative overlays intended to hedge risk or generate income. Under normal circumstances, the fund will invest at least 80% of its net asset",
+  "kr": "채권 · Simplify Aggregate Bond ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "JEMA": {
+  "name": "JPMorgan ActiveBuilders Emerging Markets Equity ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "JPMorgan",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its assets in equity securities and equity-related instruments that are tied economically to emerging markets. The equity securities and equity-related instruments in which it may invest include, but are not limited to, common stock, parti",
+  "kr": "해외/글로벌 · JPMorgan ActiveBuilders Emerging Markets Equity ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "GCC": {
+  "name": "WisdomTree Enhanced Commodity Strategy Fund",
+  "cat": "Commodities Broad Basket",
+  "fam": "WisdomTree",
+  "sum": "The fund is an actively managed ETF that intends to provide broad-based exposure to the four commodity sectors: Energy, Agriculture, Industrial Metals, and Precious Metals primarily through investments in futures contracts. It will not invest directly in physical commodities. The fund may invest in ",
+  "kr": "원자재 · WisdomTree Enhanced Commodity Strategy Fund (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
  }
 }
