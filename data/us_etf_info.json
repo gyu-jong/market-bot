@@ -8006,5 +8006,153 @@
   "tags": [
    "원자재"
   ]
+ },
+ "FBT": {
+  "name": "First Trust NYSE Arca Biotechnology Index Fund",
+  "cat": "Health",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index is an equal-dollar weighted index designed to measure the performance of 30 leading biotechnology companies.",
+  "kr": "업종/테마 · First Trust NYSE Arca Biotechnology Index Fund (Health)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IDEV": {
+  "name": "iShares Core MSCI International Developed Markets ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is free float adjusted, marke",
+  "kr": "해외/글로벌 · iShares Core MSCI International Developed Markets ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "CGXU": {
+  "name": "Capital Group International Focus Equity ETF",
+  "cat": "Foreign Large Growth",
+  "fam": "Capital Group",
+  "sum": "The fund invests primarily in common stocks of companies domiciled outside the United States, including companies domiciled in emerging markets (but in no fewer than three countries), that the investment adviser believes have the potential for growth. It normally invests at least 80% of its assets i",
+  "kr": "해외/글로벌 · Capital Group International Focus Equity ETF (Foreign Large Growth)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "PALL": {
+  "name": "abrdn Physical Palladium Shares ETF",
+  "cat": "Commodities Focused",
+  "fam": "Aberdeen Standard Investments",
+  "sum": "The fund is designed for investors who want a cost-effective and convenient way to invest in palladium with minimal credit risk.",
+  "kr": "abrdn Physical Palladium Shares ETF (Commodities Focused)",
+  "src": "rule",
+  "tags": []
+ },
+ "GLLD": {
+  "name": "MicroSectors Gold 3X Leveraged ETN",
+  "cat": "Trading--Leveraged Commodities",
+  "fam": "BMO Capital Markets",
+  "sum": "The notes are designed to reflect a 3x leveraged long exposure to the performance of the ETF on a daily basis. The notes are riskier than securities that have intermediate- or long-term investment objectives, and may not be suitable for investors who plan to hold them for a period other than one day",
+  "kr": "레버리지·원자재 · MicroSectors Gold 3X Leveraged ETN (Trading--Leveraged Commodities)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "원자재"
+  ]
+ },
+ "SPPP": {
+  "name": "Sprott Physical Platinum & Palladium Tr",
+  "kr": "Sprott Physical Platinum & Palladium Tr",
+  "src": "rule",
+  "tags": []
+ },
+ "HEWJ": {
+  "name": "iShares Currency Hedged MSCI Japan ETF",
+  "cat": "Japan Stock",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities and other instruments of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to mea",
+  "kr": "해외/글로벌 · iShares Currency Hedged MSCI Japan ETF (Japan Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "CHPY": {
+  "name": "YieldMax Semiconductor Portfolio Option Income ETF",
+  "fam": "YieldMax ETFs",
+  "sum": "The fund’s strategy involves: (1) constructing a portfolio of U.S.-listed equity securities of semiconductor companies (each, an “underlying security”) (the “Equity Strategy”) and (2) generating income through an options portfolio (the “Options Strategies”), which involve using options contracts on ",
+  "kr": "커버드콜/옵션수익·배당/인컴·업종/테마 · YieldMax Semiconductor Portfolio Option Income ETF",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴",
+   "업종/테마"
+  ]
+ },
+ "FSIG": {
+  "name": "First Trust Limited Duration Investment Grade Corporate ETF",
+  "cat": "Short-Term Bond",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund seeks to invest at least 80% of its net assets (plus any borrowings for investment purposes) in investment grade corporate debt securities. Under normal market conditions, the fund adviser seeks to construct a portfolio that has a weighted average duration of",
+  "kr": "단기채/현금성 · First Trust Limited Duration Investment Grade Corporate ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "FPEI": {
+  "name": "First Trust Institutional Preferred Securities and Income ETF",
+  "cat": "Preferred Stock",
+  "fam": "First Trust",
+  "sum": "The fund under normal market conditions, invests at least 80% of its net assets (including investment borrowings) in institutional preferred securities and income-producing debt securities. Preferred securities are a type of equity security that have preference over common stock in the payment of di",
+  "kr": "배당/인컴 · First Trust Institutional Preferred Securities and Income ETF (Preferred Stock)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "BKMI": {
+  "name": "BNY Mellon Municipal Intermediate ETF",
+  "cat": "Muni National Interm",
+  "fam": "BNY Mellon",
+  "sum": "The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in municipal bonds that provide income exempt from federal personal income tax. Generally, its average effective portfolio maturity will be between three and ten years and the average effective dur",
+  "kr": "채권 · BNY Mellon Municipal Intermediate ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "CAIQ": {
+  "name": "Calamos Nasdaq Autocallable Income ETF",
+  "cat": "Derivative Income",
+  "fam": "Calamos",
+  "sum": "The fund is a non-diversified, actively managed ETF that, under normal market conditions, seeks to invest at least 80% of its total assets in U.S. Treasuries, cash, cash equivalents, \"box spreads\" and unfunded total return swaps that provide exposure to the index. The fund will not attempt to replic",
+  "kr": "배당/인컴 · Calamos Nasdaq Autocallable Income ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "WINN": {
+  "name": "Harbor Long-Term Growers ETF",
+  "cat": "Large Growth",
+  "fam": "Harbor Capital Advisors Inc",
+  "sum": "The fund invests primarily in equity securities, principally common and preferred stocks, of U.S. companies that the sub-advisor believes to have above-average prospects for long-term growth. The fund may invest up to 20% of its total assets in the securities of foreign issuers, including issuers lo",
+  "kr": "Harbor Long-Term Growers ETF (Large Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "RFIX": {
+  "name": "Simplify Bond Bull ETF",
+  "cat": "Long Government",
+  "fam": "Simplify Asset Management",
+  "sum": "The fund is an actively managed ETF. The adviser seeks to achieve the fund’s investment objective by allocating the fund’s assets between interest rate related derivatives and interest income producing debt instruments. The fund is non-diversified.",
+  "kr": "레버리지·채권 · Simplify Bond Bull ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "채권"
+  ]
  }
 }
