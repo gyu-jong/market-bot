@@ -8413,5 +8413,68 @@
   "tags": [
    "채권"
   ]
+ },
+ "CGDG": {
+  "name": "Capital Group Dividend Growers ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "Capital Group",
+  "sum": "The fund invests primarily in common stocks of companies around the world that the investment adviser believes have the potential to provide combinations of current yield and dividend growth over the long-term. The fund is non-diversified.",
+  "kr": "배당/인컴·해외/글로벌 · Capital Group Dividend Growers ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "해외/글로벌"
+  ]
+ },
+ "CGGE": {
+  "name": "Capital Group Global Equity ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "Capital Group",
+  "sum": "The fund invests primarily in common stocks of issuers around the world that the investment adviser believes have the potential for growth, many of which have the potential to pay dividends. Under normal market conditions, the fund will invest at least 80% of its assets in common stocks and other eq",
+  "kr": "해외/글로벌 · Capital Group Global Equity ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "POMG": {
+  "name": "PRIMECAP Odyssey Discovery ETF",
+  "cat": "Mid-Cap Growth",
+  "fam": "Primecap",
+  "sum": "The fund seeks long-term capital appreciation by investing primarily in stocks of mid- and small-capitalization companies. It invests in stocks that trade in the United States. The managers define mid-cap companies as those the market capitalization (number of shares outstanding multiplied by share ",
+  "kr": "PRIMECAP Odyssey Discovery ETF (Mid-Cap Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "CGIC": {
+  "name": "Capital Group International Core Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "Capital Group",
+  "sum": "The fund invests primarily in stocks of companies domiciled outside the United States, including in emerging markets and developing countries, that the investment adviser believes have the potential for growth and/or to pay dividends. Under normal market conditions, it will invest at least 80% of it",
+  "kr": "해외/글로벌 · Capital Group International Core Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "SCCR": {
+  "name": "Schwab Core Bond ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "Schwab ETFs",
+  "sum": "Under normal circumstances, the fund will invest in securities, that at the time of purchase, are rated investment grade (i.e., BBB- or higher by S&P Global Ratings and/or Fitch Ratings, Inc. (“Fitch”), or Baa3 or higher by Moody’s Investors Service, Inc. (“Moody’s”), or, if unrated, determined by t",
+  "kr": "채권 · Schwab Core Bond ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FELV": {
+  "name": "Fidelity Enhanced Large Cap Value ETF",
+  "cat": "Large Value",
+  "fam": "Fidelity Investments",
+  "sum": "The fund will normally invest at least 80% of assets in common stocks included in the Russell 1000® Value Index. The Russell 1000® Value Index is a market capitalization-weighted index designed to measure the performance of the large-cap value segment of the U.S. equity market.",
+  "kr": "Fidelity Enhanced Large Cap Value ETF (Large Value)",
+  "src": "rule",
+  "tags": []
  }
 }
