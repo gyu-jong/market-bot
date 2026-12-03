@@ -8302,5 +8302,116 @@
   "tags": [
    "원자재"
   ]
+ },
+ "SKRE": {
+  "name": "Tuttle Capital Daily 2X Inverse Regional Banks ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "Tuttle Capital Management, LLC",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% inverse (opposite) exposure to the price performance of the KRE ETF on a daily basis. The fund advi",
+  "kr": "레버리지·인버스 · Tuttle Capital Daily 2X Inverse Regional Banks ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "FBTC": {
+  "name": "Fidelity Wise Origin Bitcoin Fund",
+  "cat": "Digital Assets",
+  "fam": "Fidelity Investments",
+  "sum": "The index is constructed using bitcoin price feeds from eligible bitcoin spot markets and a volume-weighted median price (“VWMP”) methodology, calculated every 15 seconds based on VWMP spot market data over rolling sixty-minute increments. In seeking to achieve its investment objective, the trust wi",
+  "kr": "암호화폐 · Fidelity Wise Origin Bitcoin Fund (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "ARKB": {
+  "name": "ARK 21Shares Bitcoin ETF",
+  "cat": "Digital Assets",
+  "fam": "21Shares US LLC",
+  "sum": "The index is designed to track the performance of bitcoin in U.S. dollars. The index is calculated on weekdays and on Sundays.",
+  "kr": "암호화폐 · ARK 21Shares Bitcoin ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "BTC": {
+  "name": "Grayscale Bitcoin Mini Trust ETF",
+  "cat": "Digital Assets",
+  "fam": "Grayscale",
+  "sum": "While an investment in the shares is not a direct investment in Bitcoin, the shares are designed to provide investors with a cost-effective and convenient way to gain investment exposure to Bitcoin.",
+  "kr": "암호화폐 · Grayscale Bitcoin Mini Trust ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "MSBT": {
+  "name": "Morgan Stanley Bitcoin Trust",
+  "cat": "Digital Assets",
+  "fam": "Morgan Stanley",
+  "sum": "In seeking to achieve its investment objective, the Trust will hold bitcoin. The Delegated Sponsor of the Trust is Morgan Stanley Investment Management Inc. (the “Delegated Sponsor”), a wholly-owned subsidiary of Morgan Stanley. The Trust does not provide investors with direct exposure to spot bitco",
+  "kr": "암호화폐 · Morgan Stanley Bitcoin Trust (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "BTCO": {
+  "name": "Invesco Galaxy Bitcoin ETF",
+  "cat": "Digital Assets",
+  "fam": "Invesco",
+  "sum": "The benchmark is designed to provide an estimated fair market value price for bitcoin, based on the execution price of bitcoin on its principal market. The value of bitcoin held by the trust is determined based on the estimated fair market value (“FMV”) price for bitcoin, reflecting the execution pr",
+  "kr": "암호화폐 · Invesco Galaxy Bitcoin ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "BITA": {
+  "name": "iShares Bitcoin Premium Income ETF",
+  "cat": "Digital Assets",
+  "fam": "iShares",
+  "sum": "The shares are intended to constitute a simple means of making an investment similar to an investment in bitcoin, while providing premium income by selling monthly call options. A strategy of holding an asset or basket of assets and selling call options that reference the asset or basket of assets i",
+  "kr": "암호화폐·커버드콜/옵션수익·배당/인컴 · iShares Bitcoin Premium Income ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐",
+   "커버드콜/옵션수익",
+   "배당/인컴"
+  ]
+ },
+ "FSOL": {
+  "name": "Fidelity Solana Fund",
+  "cat": "Digital Assets",
+  "fam": "Fidelity Investments",
+  "sum": "The index is constructed using SOL price feeds from eligible SOL spot markets and a volume-weighted median price (“VWMP”) methodology, calculated every 15 seconds based on VWMP spot market data over rolling sixty-minute increments. The index is designed to reflect the performance of SOL in U.S. doll",
+  "kr": "Fidelity Solana Fund (Digital Assets)",
+  "src": "rule",
+  "tags": []
+ },
+ "KRE": {
+  "name": "State Street SPDR S&P Regional Banking ETF",
+  "cat": "Financial",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index represents the regional banks segment of the S&P Total Market Index.",
+  "kr": "업종/테마 · State Street SPDR S&P Regional Banking ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PMBS": {
+  "name": "PIMCO Mortgage-Backed Securities Active Exchange-Traded Fund",
+  "cat": "Government Mortgage-Backed Bond",
+  "fam": "PIMCO",
+  "sum": "The fund seeks to achieve its investment objective by investing under normal circumstances at least 80% of its assets in a diversified portfolio of mortgage-related fixed income instruments of varying maturities, which may be represented by forwards or derivatives such as options, futures contracts ",
+  "kr": "채권 · PIMCO Mortgage-Backed Securities Active Exchange-Traded Fund (Government Mortgage-Backed Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
