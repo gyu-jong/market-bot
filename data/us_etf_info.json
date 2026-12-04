@@ -8538,5 +8538,182 @@
   "kr": "Schwab Government Money Market ETF (Money Market-Taxable)",
   "src": "rule",
   "tags": []
+ },
+ "GOVI": {
+  "name": "Invesco Equal Weight 0-30 Years Treasury ETF",
+  "cat": "Long Government",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in the components of the index. The index provider compiles, maintains and calculates the underlying index, which is designed to track the performance of up to 30 U.S. Treasury Notes or Bonds representing the annual February maturity la",
+  "kr": "채권 · Invesco Equal Weight 0-30 Years Treasury ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IJS": {
+  "name": "iShares S&P Small-Cap 600 Value ETF",
+  "cat": "Small Value",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the S&P SmallCap 600 Value IndexTM (the “underlying index”), which measures the performance of the small-capitalization value sector of the U.S. equity market. It is a subset of the S&P SmallCap 600® (the “Parent Index”) and consists of those stocks ",
+  "kr": "iShares S&P Small-Cap 600 Value ETF (Small Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "GSST": {
+  "name": "Goldman Sachs Ultra Short Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Goldman Sachs",
+  "sum": "The fund seeks to achieve its investment objective by investing, under normal circumstances, at least 80% of its net assets plus any borrowings for investment purposes (measured at the time of purchase) (\"Net Assets\") in a broad range of U.S. dollar denominated bonds. It will concentrate its investm",
+  "kr": "단기채/현금성·원자재 · Goldman Sachs Ultra Short Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성",
+   "원자재"
+  ]
+ },
+ "PBPH": {
+  "name": "Portfolio Building Block World Pharma And Biotech Index ETF",
+  "cat": "Health",
+  "fam": "Portfolio Building Block ETFs",
+  "sum": "The fund uses a “passive management” approach to track the performance, before fees and expenses, of the index. The index is constructed using a rules-based methodology that identifies companies in the pharmaceutical and/or biotechnology industries with publicly traded ordinary shares listed on majo",
+  "kr": "업종/테마·해외/글로벌 · Portfolio Building Block World Pharma And Biotech Index ETF (Health)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "FTXH": {
+  "name": "First Trust Nasdaq Pharmaceuticals ETF",
+  "cat": "Health",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 80% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to provide exposure to U.S. companies comprising the pharmaceutical sector that have been selected based upon their liquidity and ranking. I",
+  "kr": "업종/테마 · First Trust Nasdaq Pharmaceuticals ETF (Health)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "BGIG": {
+  "name": "Bahl & Gaynor Income Growth ETF",
+  "cat": "Large Value",
+  "fam": "Bahl & Gaynor Investment Counsel",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that invests primarily in dividend-paying U.S.-listed equity securities of large capitalization companies, predominately those with a market capitalization greater than $7 billion.",
+  "kr": "배당/인컴 · Bahl & Gaynor Income Growth ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "FCOR": {
+  "name": "Fidelity Corporate Bond ETF",
+  "cat": "Corporate Bond",
+  "fam": "Fidelity Investments",
+  "sum": "The fund Normally invests at least 80% of assets in corporate bonds and other corporate debt securities and repurchase agreements for those securities. Corporate debt securities are bonds and other debt securities issued by corporations and other business structures to borrow money. The fund invests",
+  "kr": "채권 · Fidelity Corporate Bond ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BBIN": {
+  "name": "JPMorgan BetaBuilders International Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "JPMorgan",
+  "sum": "The fund will invest at least 80% of its assets in securities included in the underlying index.\" The underlying index is a free float adjusted market capitalization weighted index which consists of equity securities from developed countries or regions.",
+  "kr": "해외/글로벌 · JPMorgan BetaBuilders International Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "RAAX": {
+  "name": "VanEck Real Assets ETF",
+  "cat": "Moderately Aggressive Allocation",
+  "fam": "VanEck",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing, under normal circumstances, at least 80% of its total assets in exchange traded products that provide exposure to real assets. It seeks to maximize “real returns” while seeking t",
+  "kr": "VanEck Real Assets ETF (Moderately Aggressive Allocation)",
+  "src": "rule",
+  "tags": []
+ },
+ "EZU": {
+  "name": "iShares MSCI Eurozone ETF",
+  "cat": "Europe Stock",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index consists of securities from the followin",
+  "kr": "해외/글로벌 · iShares MSCI Eurozone ETF (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "XCEM": {
+  "name": "Columbia EM Core ex-China ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Columbia Threadneedle",
+  "sum": "The fund will invest at least 80% of its net assets in the companies included in the index and the advisor generally expects to be substantially invested at such times, with at least 95% of its net assets invested in these securities. The index (and therefore the fund) was concentrated in the financ",
+  "kr": "해외/글로벌 · Columbia EM Core ex-China ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "QUAL": {
+  "name": "iShares MSCI USA Quality Factor ETF",
+  "cat": "Large Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. The index is based on a traditional market capitalization-weighted parent in",
+  "kr": "iShares MSCI USA Quality Factor ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "SMB": {
+  "name": "VanEck Short Muni ETF",
+  "cat": "Muni National Short",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in fixed income securities that comprise the index. The index is comprised of publicly traded municipal bonds that cover the U.S. dollar denominated short-term tax-exempt bond market.",
+  "kr": "VanEck Short Muni ETF (Muni National Short)",
+  "src": "rule",
+  "tags": []
+ },
+ "BKDV": {
+  "name": "BNY Mellon Dynamic Value ETF",
+  "cat": "Large Value",
+  "fam": "BNY Mellon",
+  "sum": "To pursue its goal, the fund normally invests substantially all of its assets in stocks. The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in companies considered by the fund's sub-adviser, NIMNA (sub-adviser), to be \"value\" companies. The fund in",
+  "kr": "BNY Mellon Dynamic Value ETF (Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "DFUS": {
+  "name": "Dimensional U.S. Equity Market ETF",
+  "cat": "Large Blend",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "As a non-fundamental policy, under normal circumstances, the fund will invest at least 80% of its net assets in securities of U.S. companies. The fund may purchase or sell futures contracts and options on futures contracts for U.S. equity securities and indices, to increase or decrease equity market",
+  "kr": "Dimensional U.S. Equity Market ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "FMUB": {
+  "name": "Fidelity Municipal Bond Opportunities ETF",
+  "cat": "Muni National Interm",
+  "fam": "Fidelity Investments",
+  "sum": "The fund normally invests at least 80% of assets in municipal securities whose interest is exempt from federal income tax. The fund invests up to 30% of assets in lower-quality debt securities (those of less than investment-grade quality, also referred to as high yield debt securities or junk bonds)",
+  "kr": "채권 · Fidelity Municipal Bond Opportunities ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "EMLP": {
+  "name": "First Trust North American Energy Infrastructure Fund",
+  "cat": "Energy Limited Partnership",
+  "fam": "First Trust",
+  "sum": "The fund invests at least 80% of its net assets in equity securities of companies deemed by the sub-advisor to be engaged in the energy infrastructure sector. These companies principally include U.S. and Canadian natural gas and electric utilities, corporations operating energy infrastructure assets",
+  "kr": "업종/테마 · First Trust North American Energy Infrastructure Fund (Energy Limited Partnership)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
  }
 }
