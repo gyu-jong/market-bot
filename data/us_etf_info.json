@@ -8476,5 +8476,67 @@
   "kr": "Fidelity Enhanced Large Cap Value ETF (Large Value)",
   "src": "rule",
   "tags": []
+ },
+ "SRLN": {
+  "name": "State Street Blackstone Senior Loan ETF",
+  "cat": "Bank Loan",
+  "fam": "State Street Investment Management",
+  "sum": "In pursuing its investment objective, the fund seeks to outperform the Morningstar LSTA U.S. Leveraged Loan Index (the “Index”) by normally investing at least 80% of its net assets (plus any borrowings for investment purposes) in Senior Loans. For purposes of this 80% test, “Senior Loans” are first ",
+  "kr": "State Street Blackstone Senior Loan ETF (Bank Loan)",
+  "src": "rule",
+  "tags": []
+ },
+ "NOBL": {
+  "name": "ProShares S&P 500 Dividend Aristocrats ETF",
+  "cat": "Large Value",
+  "fam": "ProShares",
+  "sum": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should track the performance of the index. The index is designed to measure the performance of companies in the S&P 500 Index that have consistently increased dividends each year for at least 25 years. Under n",
+  "kr": "배당/인컴 · ProShares S&P 500 Dividend Aristocrats ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "FVD": {
+  "name": "First Trust Value Line Dividend Index Fund",
+  "cat": "Mid-Cap Value",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the securities that comprise the index. The index seeks to measure the performance of the securities ranked #1 or #2 according to the index provider's proprietary Value Line® Safety™ Ranking System (the",
+  "kr": "배당/인컴 · First Trust Value Line Dividend Index Fund (Mid-Cap Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "SDY": {
+  "name": "State Street SPDR S&P Dividend ETF",
+  "cat": "Mid-Cap Value",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of the highest dividend yielding S&P Composite 1500 I",
+  "kr": "배당/인컴 · State Street SPDR S&P Dividend ETF (Mid-Cap Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "VTC": {
+  "name": "Vanguard Total Corporate Bond ETF ETF Shares",
+  "cat": "Corporate Bond",
+  "fam": "Vanguard",
+  "sum": "The fund is a fund of funds and employs an indexing investment approach designed to track the performance of the Bloomberg U.S. Corporate Bond Index, which measures the investment-grade, fixed-rate, taxable corporate bond market. The index includes U.S. dollar-denominated securities that are publicl",
+  "kr": "채권 · Vanguard Total Corporate Bond ETF ETF Shares (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SGVT": {
+  "name": "Schwab Government Money Market ETF",
+  "cat": "Money Market-Taxable",
+  "fam": "Schwab ETFs",
+  "sum": "To pursue its goal, the fund invests in U.S. government securities, such as U.S. Treasury bills and notes other obligations that are issued by the U.S. government, its agencies or instrumentalities, including obligations that are not fully guaranteed by the U.S. Treasury, such as those issued by the",
+  "kr": "Schwab Government Money Market ETF (Money Market-Taxable)",
+  "src": "rule",
+  "tags": []
  }
 }
