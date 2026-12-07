@@ -8741,5 +8741,174 @@
   "kr": "이름 조회 실패",
   "src": "rule",
   "tags": []
+ },
+ "QBTX": {
+  "name": "Tradr 2X Long QBTS Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of QBTS. The Advisor attempts to consistently apply leverage to increase the fund’s exposure to 200% of QBTS, and expects to reb",
+  "kr": "레버리지 · Tradr 2X Long QBTS Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "IONL": {
+  "name": "GraniteShares 2x Long IONQ Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Graniteshares",
+  "sum": "The fund is an actively managed exchange traded fund that attempts to replicate 2 times (200%) daily percentage change of the underlying stock by entering financial instruments such as swaps and options on the underlying stock as well as directly purchasing the underlying stock. The fund is non-dive",
+  "kr": "레버리지 · GraniteShares 2x Long IONQ Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "AAOX": {
+  "name": "Tradr 2X Long AAOI Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of AAOI. This may include AAOI stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long AAOI Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CBRX": {
+  "name": "Tradr 2X Long CBRS Daily",
+  "kr": "레버리지 · Tradr 2X Long CBRS Daily",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "TSL": {
+  "name": "GraniteShares 1.25x Long Tsla Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Graniteshares",
+  "sum": "The fund isan actively managed exchange traded fund that attempts to replicate 1.25 times (125%) the daily percentage change of the underlying stock by entering into financial instruments such as swaps and options on the underlying stock as well as directly purchasing the underlying stock. The fund ",
+  "kr": "레버리지 · GraniteShares 1.25x Long Tsla Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "IREX": {
+  "name": "Tradr 2X Long IREN Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of IREN. This may include IREN stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long IREN Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "IREG": {
+  "name": "Leverage Shares 2X Long IREN Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of IREN, consistent with the fund’s investment objective. It is non-diversified.",
+  "kr": "레버리지 · Leverage Shares 2X Long IREN Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "TSLY": {
+  "name": "YieldMax TSLA Option Income Strategy ETF",
+  "fam": "YieldMax ETFs",
+  "sum": "The fund will employ its investment strategy as it relates to TSLA regardless of whether there are periods of adverse market, economic, or other conditions and will not take temporary defensive positions during such periods. In seeking to achieve its investment objective, the fund will implement a “",
+  "kr": "커버드콜/옵션수익·배당/인컴 · YieldMax TSLA Option Income Strategy ETF",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴"
+  ]
+ },
+ "APLX": {
+  "name": "Tradr 2X Long APLD Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of APLD. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long APLD Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BTCL": {
+  "name": "T-Rex 2X Long Bitcoin Daily Target ETF",
+  "cat": "Trading--Miscellaneous",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of the Reference Assets on a daily basis. The fund is non-diversi",
+  "kr": "레버리지·암호화폐 · T-Rex 2X Long Bitcoin Daily Target ETF (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "암호화폐"
+  ]
+ },
+ "BTCU": {
+  "name": "Direxion Daily Bitcoin Bull 2X ETF",
+  "cat": "Trading--Miscellaneous",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus borrowing for investment purposes) in one or more Reference ETPs and financial instruments that provide 200% daily exposure to the Reference ETPs. It is non-diversified.",
+  "kr": "레버리지·암호화폐 · Direxion Daily Bitcoin Bull 2X ETF (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "암호화폐"
+  ]
+ },
+ "HYLS": {
+  "name": "First Trust Tactical High Yield ETF",
+  "cat": "High Yield Bond",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets (including investment borrowings) in high yield debt securities that are rated below investment grade at the time of purchase or unrated securities deemed by the fund's advisor to be of comparable quality.",
+  "kr": "채권 · First Trust Tactical High Yield ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "NSCI": {
+  "name": "Nuveen Securitized Income ETF",
+  "cat": "Securitized Bond - Diversified",
+  "fam": "Nuveen",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to pursue its investment objective by investing, under normal circumstances, at least 80% of the sum of its net assets and the amount of any borrowings for investment purposes in securitized credit investments. The fund may inve",
+  "kr": "채권 · Nuveen Securitized Income ETF (Securitized Bond - Diversified)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BBLU": {
+  "name": "Ea Bridgeway Blue Chip ETF",
+  "cat": "Large Blend",
+  "fam": "Bridgeway",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) sub-advised by Bridgeway Capital Management, LLC (the “Sub-Adviser”) that seeks to achieve its investment objective by investing primarily in blue-chip stocks, and through some income almost exclusively derived from dividends paid by compa",
+  "kr": "Ea Bridgeway Blue Chip ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "TUR": {
+  "name": "iShares MSCI Turkey ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The underlying index is designed to measure the pe",
+  "kr": "iShares MSCI Turkey ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "EPHE": {
+  "name": "iShares MSCI Philippines ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is a free float-adjusted market capitali",
+  "kr": "iShares MSCI Philippines ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
  }
 }
