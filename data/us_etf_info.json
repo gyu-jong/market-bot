@@ -8910,5 +8910,112 @@
   "kr": "iShares MSCI Philippines ETF (Focused Region)",
   "src": "rule",
   "tags": []
+ },
+ "DXJ": {
+  "name": "WisdomTree Japan Hedged Equity Fund",
+  "cat": "Japan Stock",
+  "fam": "WisdomTree",
+  "sum": "The fund invests at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is concentrated in the securities of companies ",
+  "kr": "해외/글로벌 · WisdomTree Japan Hedged Equity Fund (Japan Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "VGK": {
+  "name": "Vanguard FTSE Europe ETF",
+  "cat": "Europe Stock",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the FTSE Developed Europe All Cap Index, a market-capitalization weighted index that is made up of common stocks of companies located in European countries. Under normal circumstances, the fund invests at least 80%",
+  "kr": "해외/글로벌 · Vanguard FTSE Europe ETF (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "MFSV": {
+  "name": "MFS Active Value ETF",
+  "cat": "Large Value",
+  "fam": "MFS",
+  "sum": "The fund (the fund’s investment adviser) normally invests at least 80% of the fund’s net assets in value companies. The manager focuses on investing the fund's assets in the stocks of companies the advisor believes are undervalued compared to their perceived worth (value companies).",
+  "kr": "MFS Active Value ETF (Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "TSPA": {
+  "name": "T. Rowe Price US Equity Research ETF",
+  "cat": "Large Blend",
+  "fam": "T. Rowe Price",
+  "sum": "The fund normally invests at least 80% of its net assets (plus any borrowings for investment purposes) in U.S. equity securities. The advisor attempts to create a portfolio with similar characteristics to the Standard & Poor’s 500 Stock Index® (index) with the potential to provide excess returns rel",
+  "kr": "T. Rowe Price US Equity Research ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "BKIE": {
+  "name": "BNY Mellon International Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "BNY Mellon",
+  "sum": "The fund invests all of its assets in equity securities comprising the Solactive GBS Developed Markets ex United States Large & Mid Cap USD Index NTR, depositary receipts based on securities comprising the index, ETFs providing exposure to such securities, and derivatives with economic characteristi",
+  "kr": "해외/글로벌 · BNY Mellon International Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FEZ": {
+  "name": "State Street SPDR EURO STOXX 50 ETF",
+  "cat": "Europe Stock",
+  "fam": "State Street Investment Management",
+  "sum": "The fund employs a sampling strategy, which means that the fund is not required to purchase all of the securities represented in the index. It generally invests substantially all, but at least 80%, of its total assets in the securities comprising the index. The index is a market capitalization weigh",
+  "kr": "해외/글로벌 · State Street SPDR EURO STOXX 50 ETF (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "TBUX": {
+  "name": "T. Rowe Price Ultra Short-Term Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "T. Rowe Price",
+  "sum": "The fund normally invests at least 80% of its net assets (plus any borrowings for investment purposes) in bonds. The fund invests in a diversified portfolio of shorter-term investment-grade fixed income securities, including corporate, government, mortgage- and asset-backed securities, municipal sec",
+  "kr": "단기채/현금성 · T. Rowe Price Ultra Short-Term Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "VSS": {
+  "name": "Vanguard FTSE All-World ex-US Small-Cap Index Fund ETF Shares",
+  "cat": "Foreign Small/Mid Blend",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the FTSE Global Small Cap ex U.S. Index (the “Target Index”), a float-adjusted, market-capitalization-weighted index designed to measure equity market performance of international small-capitalization stocks. Under",
+  "kr": "해외/글로벌 · Vanguard FTSE All-World ex-US Small-Cap Index Fund ETF Shares (Foreign Small/Mid Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FTGC": {
+  "name": "First Trust Global Tactical Commodity Strategy Fund",
+  "cat": "Commodities Broad Basket",
+  "fam": "First Trust",
+  "sum": "The fund is an actively managed exchange-traded fund (\"ETF\") that seeks to achieve attractive risk adjusted returns by investing in commodity futures contracts, exchange-traded commodity linked instruments, and commodity linked total return swaps (collectively, \"Commodities Instruments\") through a w",
+  "kr": "원자재·해외/글로벌 · First Trust Global Tactical Commodity Strategy Fund (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "해외/글로벌"
+  ]
+ },
+ "ISTB": {
+  "name": "iShares Core 1-5 Year USD Bond ETF",
+  "cat": "Short-Term Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index and TBA transactions that have economic characteristics that are substantially identical to the economic characteristics of the component securities of the index and it will invest at least 90% of its assets in ",
+  "kr": "단기채/현금성 · iShares Core 1-5 Year USD Bond ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
  }
 }
