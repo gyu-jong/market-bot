@@ -9124,5 +9124,181 @@
   "tags": [
    "채권"
   ]
+ },
+ "IBX": {
+  "name": "Tradr 2X Long IBM Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of IBM. This may include IBM stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long IBM Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "SJNK": {
+  "name": "State Street SPDR Bloomberg Short Term High Yield Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of short-term publicly issued U.S. dollar-denominated",
+  "kr": "단기채/현금성 · State Street SPDR Bloomberg Short Term High Yield Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "HUMN": {
+  "name": "Roundhill Humanoid Robotics ETF",
+  "cat": "Industrials",
+  "fam": "Roundhill Investments",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing in the equity securities of Humanoid Robotics Companies or financial instruments, such as swap agreements, that provide exposure to such companies. It will generally seek to inves",
+  "kr": "업종/테마 · Roundhill Humanoid Robotics ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PTF": {
+  "name": "Invesco Dorsey Wright Technology Momentum ETF",
+  "cat": "Technology",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 90% of its total assets in the securities that comprise the underlying index. The underlying index is composed of at least 30 securities of companies in the technology sector that have powerful relative strength or \"momentum\" characteristics.",
+  "kr": "업종/테마 · Invesco Dorsey Wright Technology Momentum ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "REXC": {
+  "name": "Sprott Rare Earths Ex-China ETF",
+  "fam": "Sprott",
+  "sum": "The fund will, under normal circumstances, invest at least 80% of its total assets in securities of the index. The index is designed to track the performance of companies that derive at least 50% of their revenue and/or assets from mining, exploration, development, separation, refining, or productio",
+  "kr": "해외/글로벌 · Sprott Rare Earths Ex-China ETF",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "AGOX": {
+  "name": "Adaptive Alpha Opportunities ETF",
+  "cat": "Tactical Allocation",
+  "fam": "Adaptive ETF",
+  "sum": "The fund's portfolio manager seeks to achieve its investment objective of capital appreciation by investing in ETFs that are registered under the Investment Company Act of 1940, as amended and not affiliated with the fund that invest in equity securities of any market capitalization of issuers from ",
+  "kr": "Adaptive Alpha Opportunities ETF (Tactical Allocation)",
+  "src": "rule",
+  "tags": []
+ },
+ "EPOL": {
+  "name": "iShares MSCI Poland ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the index and in investments that have economic characteristics that are substantially identical to the component securities of the index and may invest up to 20% of its assets in certain futures, options and sw",
+  "kr": "iShares MSCI Poland ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "ANGL": {
+  "name": "VanEck Fallen Angel High Yield Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is comprised of below investment grade corporate bonds denominated in U.S. dollars that were rated investment grade at the time of issuance. It is non-diversified.",
+  "kr": "채권 · VanEck Fallen Angel High Yield Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "VCSH": {
+  "name": "Vanguard Short-Term Corporate Bond Index Fund ETF Shares",
+  "cat": "Short-Term Bond",
+  "fam": "Vanguard",
+  "sum": "The fund manager employs an indexing investment approach designed to track the performance of the Bloomberg U.S. 1-5 Year Corporate Bond Index, which includes U.S. dollar-denominated, investment-grade, fixed-rate, taxable debt securities issued by U.S. and non-U.S. industrial, utility, and financial",
+  "kr": "단기채/현금성 · Vanguard Short-Term Corporate Bond Index Fund ETF Shares (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "NBSD": {
+  "name": "Neuberger Short Duration Income ETF",
+  "cat": "Short-Term Bond",
+  "fam": "Neuberger Berman Group LLC",
+  "sum": "To pursue its goals, the fund invests at least 80% of its net assets in fixed and floating rate investment-grade bonds and other debt securities issued by domestic and foreign governments, corporate entities, and trusts. These may include mortgage- and asset-backed securities, collateralized debt ob",
+  "kr": "단기채/현금성 · Neuberger Short Duration Income ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "GSY": {
+  "name": "Invesco Ultra Short Duration ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Invesco",
+  "sum": "The fund will invest at least 80% of its net assets in fixed income securities and in ETFs and closed-end funds that invest substantially all of their assets in fixed income securities. It uses a low duration strategy to seek to outperform the ICE BofA U.S. Treasury Bill Index in addition to providi",
+  "kr": "단기채/현금성 · Invesco Ultra Short Duration ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "AVDE": {
+  "name": "Avantis International Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "Avantis Investors",
+  "sum": "The fund invests primarily in a diverse group of non-U.S. companies across countries, market sectors and industry groups. It may invest in companies of all market capitalizations. Under normal market conditions, the fund will invest at least 80% of its assets in equity securities. It also may invest",
+  "kr": "해외/글로벌 · Avantis International Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "QLTY": {
+  "name": "GMO U.S. Quality ETF",
+  "cat": "Large Blend",
+  "fam": "GMO",
+  "sum": "The fund is an actively managed exchange-traded fund that seeks to achieve its investment objective by investing primarily in equities of U.S. companies that the fund’s adviser, Grantham, Mayo, Van Otterloo & Co. LLC (“GMO” or the “Adviser”), believes to be of high quality. Equity securities primari",
+  "kr": "GMO U.S. Quality ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "SPAB": {
+  "name": "State Street SPDR Portfolio Aggregate Bond Index ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of the U.S. dollar denominated investment grade bond ",
+  "kr": "채권 · State Street SPDR Portfolio Aggregate Bond Index ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "AVUS": {
+  "name": "Avantis US Equity ETF",
+  "cat": "Large Blend",
+  "fam": "Avantis Investors",
+  "sum": "The fund invests primarily in a diverse group of U.S. companies across market sectors and industry groups. It may invest in companies of all market capitalizations. Under normal market conditions, the fund will invest at least 80% of its assets in equity securities of U.S. companies. It also may inv",
+  "kr": "Avantis US Equity ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "IBTL": {
+  "name": "iShares iBonds Dec 2031 Term Treasury ETF",
+  "cat": "Target Maturity",
+  "fam": "iShares",
+  "sum": "The fund seeks to meet its investment objective generally by investing in individual securities which satisfy the criteria of the underlying index. The underlying index consists of publicly-issued U.S. Treasury securities that are scheduled to mature between January 1, 2031 and December 15, 2031, in",
+  "kr": "채권 · iShares iBonds Dec 2031 Term Treasury ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FEOE": {
+  "name": "First Eagle Overseas Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "First Eagle",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) and seeks to achieve its objective by investing primarily in equities issued by non-U.S. issuers. Under normal market conditions, the fund invests at least 80% of its net assets in equity and equity-related foreign securities (including Am",
+  "kr": "First Eagle Overseas Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": []
  }
 }
