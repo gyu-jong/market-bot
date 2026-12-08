@@ -9017,5 +9017,112 @@
   "tags": [
    "단기채/현금성"
   ]
+ },
+ "PALD": {
+  "name": "Direxion Daily PANW Bear 1X Shares",
+  "cat": "Trading--Inverse Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of the fund’s net assets (plus borrowings for investment purposes) in financial instruments, including swap agreements and options, that, in combination, provide 1X daily inverse (opposite) or short exposure to PANW, consistent with the fund",
+  "kr": "인버스 · Direxion Daily PANW Bear 1X Shares (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "인버스"
+  ]
+ },
+ "BMOP": {
+  "name": "BNY Mellon Municipal Opportunities ETF",
+  "cat": "Muni National Interm",
+  "fam": "BNY Mellon",
+  "sum": "To pursue its goal, the fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in U.S. dollar-denominated fixed-income securities that provide income exempt from federal personal income tax (municipal bonds). It may invest up to 20% of its assets in taxabl",
+  "kr": "채권 · BNY Mellon Municipal Opportunities ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "ASTX": {
+  "name": "Tradr 2X Long ASTS Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of ASTS. The Advisor attempts to consistently apply leverage to increase the fund’s exposure to 200% of ASTS, and expects to reb",
+  "kr": "레버리지 · Tradr 2X Long ASTS Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ETHW": {
+  "name": "Bitwise Ethereum ETF",
+  "cat": "Digital Assets",
+  "fam": "Bitwise Investments",
+  "sum": "In seeking to achieve its investment objective, the trust will hold ether and accrue the sponsor’s management fee (the “Sponsor Fee”) in U.S. dollars. The trust is passively managed and does not pursue active management investment strategies, and the sponsor does not actively manage the ether held b",
+  "kr": "암호화폐 · Bitwise Ethereum ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "FENY": {
+  "name": "Fidelity MSCI Energy Index ETF",
+  "cat": "Equity Energy",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Energy 25/50 Index, which represents the performance of the energy sector in the U.S. equity market. It may or may not hold all of the securities in the MSCI",
+  "kr": "업종/테마 · Fidelity MSCI Energy Index ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "ROCQ": {
+  "name": "JPMorgan Nasdaq Equity Premium Yield ETF",
+  "cat": "Derivative Income",
+  "fam": "JPMorgan",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its assets in equity securities listed on the NASDAQ Stock Market. It invests significantly in large, well-established companies, which are companies with market capitalizations similar to those within the universe of the index at the time",
+  "kr": "배당/인컴 · JPMorgan Nasdaq Equity Premium Yield ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "FCG": {
+  "name": "First Trust Natural Gas ETF",
+  "cat": "Equity Energy",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the common stocks, depositary receipts and MLP units and other securities that comprise the index. The index is designed to track the performance of mid and large capitalization companies that derive a ",
+  "kr": "원자재·업종/테마 · First Trust Natural Gas ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "업종/테마"
+  ]
+ },
+ "GFLW": {
+  "name": "VictoryShares Free Cash Flow Growth ETF",
+  "cat": "Large Growth",
+  "fam": "Victory Capital Management Inc.",
+  "sum": "Under normal circumstances, the fund seeks to achieve its investment objective by investing at least 80% of its assets in securities in the index. VettaFi LLC constructs the index in accordance with a rules-based methodology that screens for positive free cash flow and selects 100 growth companies w",
+  "kr": "VictoryShares Free Cash Flow Growth ETF (Large Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "AKRE": {
+  "name": "Akre Focus ETF",
+  "cat": "Large Growth",
+  "fam": "Akre",
+  "sum": "The fund invests primarily in securities of companies listed on U.S. stock exchanges. Investments consist primarily of common stocks of companies of any size market capitalization. It may also invest in preferred stocks, warrants, options, and other equity-like instruments, such as partnership inter",
+  "kr": "Akre Focus ETF (Large Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "TAXE": {
+  "name": "T. Rowe Price Intermediate Municipal Income ETF",
+  "cat": "Muni National Interm",
+  "fam": "T. Rowe Price",
+  "sum": "The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in investment-grade municipal securities or derivatives that are linked to or provides investment exposure to the municipal market. Under normal conditions, the fund’s weighted average effective ma",
+  "kr": "채권 · T. Rowe Price Intermediate Municipal Income ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
