@@ -9300,5 +9300,28 @@
   "kr": "First Eagle Overseas Equity ETF (Foreign Large Blend)",
   "src": "rule",
   "tags": []
+ },
+ "EPI": {
+  "name": "WisdomTree India Earnings Fund",
+  "cat": "India Equity",
+  "fam": "WisdomTree",
+  "sum": "The fund invests, under normal circumstances, at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index and/or investments that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index",
+  "kr": "해외/글로벌 · WisdomTree India Earnings Fund (India Equity)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "GSIE": {
+  "name": "Goldman Sachs ActiveBeta International Equity ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "Goldman Sachs",
+  "sum": "The index is designed to deliver exposure to equity securities of developed market issuers outside of the United States. The fund invests at least 80% of its assets (exclusive of collateral held from securities lending) in securities included in its underlying index, in depositary receipts represent",
+  "kr": "원자재·해외/글로벌 · Goldman Sachs ActiveBeta International Equity ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "해외/글로벌"
+  ]
  }
 }
