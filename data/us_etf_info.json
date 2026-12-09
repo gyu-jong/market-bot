@@ -8735,7 +8735,13 @@
  "SPTS": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "단기채/현금성"
+  ],
+  "name": "State Street SPDR Portfolio Short Term Treasury Index ETF",
+  "cat": "Short Government",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of short term (1-3 years) public obligations of the U"
  },
  "CAIE": {
   "kr": "이름 조회 실패",
@@ -9323,5 +9329,73 @@
    "원자재",
    "해외/글로벌"
   ]
+ },
+ "EWU": {
+  "name": "iShares MSCI United Kingdom ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index is designed to measure the pe",
+  "kr": "iShares MSCI United Kingdom ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "QPUX": {
+  "name": "Defiance 2X Daily Long Pure Quantum ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Defiance ETFs LLC",
+  "sum": "The fund seeks daily leveraged investment results, before fees and expenses, that correspond to two times (2X) the performance of an actively managed group of “pure quantum” company securities (the “Target Portfolio”) by employing derivatives, namely swap agreements and/or listed options contracts. ",
+  "kr": "레버리지 · Defiance 2X Daily Long Pure Quantum ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BKCH": {
+  "name": "Global X Blockchain ETF",
+  "cat": "Equity Digital Assets",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets, plus borrowings for investments purposes (if any), in the securities of the index and in American Depositary Receipts (\"ADRs\") and Global Depositary Receipts (\"GDRs\") based on the securities in the underlying index. The underlying index is designed ",
+  "kr": "암호화폐·해외/글로벌 · Global X Blockchain ETF (Equity Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐",
+   "해외/글로벌"
+  ]
+ },
+ "MFSG": {
+  "name": "MFS Active Growth ETF",
+  "cat": "Large Growth",
+  "fam": "MFS",
+  "sum": "The fund normally invests the fund’s assets primarily in common stocks. Common stocks are equity securities that represent an ownership interest (or right to acquire an ownership interest) in a company or other issuer. It normally invests the fund's assets across different industries and sectors, bu",
+  "kr": "MFS Active Growth ETF (Large Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "MTBA": {
+  "name": "Simplify MBS ETF",
+  "cat": "Intermediate Government",
+  "fam": "Simplify Asset Management",
+  "sum": "The fund invests at least 80% of its net assets in mortgage-backed securities. The advisor defines MBS as any agency or non-agency residential or commercial mortgage-backed security and any futures contract, forward agreement, swap contract, or option linked to the preceding. It is an actively manag",
+  "kr": "Simplify MBS ETF (Intermediate Government)",
+  "src": "rule",
+  "tags": []
+ },
+ "MDYV": {
+  "name": "State Street SPDR S&P 400 Mid Cap Value ETF",
+  "cat": "Mid-Cap Value",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index measures the performance of the mid-capitalization value segment of the U.S. equity market. ",
+  "kr": "State Street SPDR S&P 400 Mid Cap Value ETF (Mid-Cap Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "OAKM": {
+  "name": "Oakmark U.S. Large Cap ETF",
+  "cat": "Large Value",
+  "fam": "Oakmark",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus borrowings made for investment purposes) in securities of U.S. large capitalization companies. The fund invests primarily in a diversified portfolio of common stocks of U.S. large capitalization companies. A large ",
+  "kr": "Oakmark U.S. Large Cap ETF (Large Value)",
+  "src": "rule",
+  "tags": []
  }
 }
