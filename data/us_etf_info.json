@@ -9459,5 +9459,123 @@
   "tags": [
    "채권"
   ]
+ },
+ "FCOM": {
+  "name": "Fidelity MSCI Communication Services Index ETF",
+  "cat": "Communications",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Communication Services 25/50 Index, which represents the performance of the communication services sector in the U.S. equity market. It may or may not hold a",
+  "kr": "Fidelity MSCI Communication Services Index ETF (Communications)",
+  "src": "rule",
+  "tags": []
+ },
+ "FIDU": {
+  "name": "Fidelity MSCI Industrials Index ETF",
+  "cat": "Industrials",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Industrials 25/25 Index, which represents the performance of the industrial sector in the U.S. equity market. It may or may not hold all of the securities in",
+  "kr": "업종/테마 · Fidelity MSCI Industrials Index ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "EUFN": {
+  "name": "iShares MSCI Europe Financials ETF",
+  "cat": "Europe Stock",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the MSCI Europe Financials Index (the “underlying index”), which is a free float-adjusted market capitalization-weighted index designed to measure the combined equity market performance of the financials sector of developed market countries in Europe",
+  "kr": "업종/테마·해외/글로벌 · iShares MSCI Europe Financials ETF (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "VPU": {
+  "name": "Vanguard Utilities Index Fund ETF Shares",
+  "cat": "Utilities",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the index, an index made up of stocks of large, mid-size, and small U.S. companies within the utilities sector, as classified under the GICS. The Advisor attempts to replicate the target index by seeking to invest ",
+  "kr": "업종/테마 · Vanguard Utilities Index Fund ETF Shares (Utilities)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "XAR": {
+  "name": "State Street SPDR S&P Aerospace & Defense ETF",
+  "cat": "Industrials",
+  "fam": "State Street Investment Management",
+  "sum": "In seeking to track the performance of the S&P Aerospace & Defense Select Industry Index (the \"index\"), the fund employs a sampling strategy. Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities ",
+  "kr": "업종/테마 · State Street SPDR S&P Aerospace & Defense ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "JBBB": {
+  "name": "Janus Henderson B-BBB CLO ETF",
+  "cat": "Securitized Bond - Focused",
+  "fam": "Janus Henderson",
+  "sum": "The fund will not invest more than 15% of its net assets in CLOs rated below investment grade (BB+ or lower) at the time of purchase by the fund, or if unrated, determined to be of comparable credit quality by the Adviser. It will invest primarily in CLOs that are U.S. dollar denominated. The fund m",
+  "kr": "채권 · Janus Henderson B-BBB CLO ETF (Securitized Bond - Focused)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IGM": {
+  "name": "iShares Expanded Tech Sector ETF",
+  "cat": "Technology",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. A significant portion of the underlying index is r",
+  "kr": "업종/테마 · iShares Expanded Tech Sector ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "AOR": {
+  "name": "iShares Core 60/40 Balanced Allocation ETF",
+  "cat": "Global Moderate Allocation",
+  "fam": "iShares",
+  "sum": "The fund is a fund of funds and seeks to achieve its investment objective by investing primarily in underlying funds that themselves seek investment results corresponding to their own respective underlying indexes.",
+  "kr": "해외/글로벌 · iShares Core 60/40 Balanced Allocation ETF (Global Moderate Allocation)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "IJK": {
+  "name": "iShares S&P Mid-Cap 400 Growth ETF",
+  "cat": "Mid-Cap Growth",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the S&P MidCap 400 Growth IndexTM (the “underlying index”), which measures the performance of the mid-capitalization growth sector of the U.S. equity market. It is a subset of the S&P MidCap 400® (the “Parent Index”) and consists of those stocks in t",
+  "kr": "iShares S&P Mid-Cap 400 Growth ETF (Mid-Cap Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "AOM": {
+  "name": "iShares Core 40/60 Moderate Allocation ETF",
+  "cat": "Global Moderately Conservative Allocation",
+  "fam": "iShares",
+  "sum": "The fund is a fund of funds and seeks to achieve its investment objective by investing primarily in underlying funds that themselves seek investment results corresponding to their own respective underlying indexes. The underlying funds invest primarily in distinct asset classes, such as large- or mi",
+  "kr": "해외/글로벌 · iShares Core 40/60 Moderate Allocation ETF (Global Moderately Conservative Allocation)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "BSCR": {
+  "name": "Invesco BulletShares 2027 Corporate Bond ETF",
+  "cat": "Target Maturity",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in the securities that comprise the underlying index. Strictly in accordance with its guidelines and mandated procedures, Invesco Indexing LLC compiles and maintains the underlying index. The index provider is affiliated with Invesco Ca",
+  "kr": "채권 · Invesco BulletShares 2027 Corporate Bond ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
