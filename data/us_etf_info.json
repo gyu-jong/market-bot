@@ -9397,5 +9397,67 @@
   "kr": "Oakmark U.S. Large Cap ETF (Large Value)",
   "src": "rule",
   "tags": []
+ },
+ "JTEK": {
+  "name": "JPMorgan U.S. Tech Leaders ETF",
+  "cat": "Technology",
+  "fam": "JPMorgan",
+  "sum": "The fund invests at least 80% of its assets in the equity securities of U.S. technology or technology-enabled companies that the adviser considers to be leaders. For purposes of this policy, leaders are those that the adviser believes are above median compared to technology and technology-enabled co",
+  "kr": "업종/테마 · JPMorgan U.S. Tech Leaders ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PMMF": {
+  "name": "iShares Prime Money Market ETF",
+  "cat": "Prime Money Market",
+  "fam": "BlackRock",
+  "sum": "The fund seeks to achieve its investment objective by investing, under normal circumstances, in a broad range of U.S. dollar-denominated money market instruments, including government, U.S. and foreign bank, and commercial obligations and repurchase agreements.",
+  "kr": "iShares Prime Money Market ETF (Prime Money Market)",
+  "src": "rule",
+  "tags": []
+ },
+ "SPXL": {
+  "name": "Direxion Daily S&P500 Bull 3X Shares",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus borrowing for investment purposes) in financial instruments, such as swap agreements, securities of the index, and exchange-traded funds (\"ETFs\") that track the index, that, in combination, provide 3X daily leveraged ",
+  "kr": "레버리지 · Direxion Daily S&P500 Bull 3X Shares (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "IVLU": {
+  "name": "iShares Edge MSCI Intl Value Factor ETF",
+  "cat": "Foreign Large Value",
+  "fam": "iShares",
+  "sum": "The fund advisor uses a representative sampling indexing strategy to manage the fund.",
+  "kr": "iShares Edge MSCI Intl Value Factor ETF (Foreign Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "SCHE": {
+  "name": "Schwab Emerging Markets Equity ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Schwab ETFs",
+  "sum": "The fund generally invests in stocks that are included in the FTSE Emerging Index. The index is comprised of large and mid capitalization companies in emerging market countries, as defined by the index provider. The fund will invest at least 90% of its net assets (including, for this purpose, any bo",
+  "kr": "해외/글로벌 · Schwab Emerging Markets Equity ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "SPMB": {
+  "name": "State Street SPDR Portfolio Mortgage Backed Bond Index ETF",
+  "cat": "Government Mortgage-Backed Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of the U.S. agency mortgage pass-through segment of t",
+  "kr": "채권 · State Street SPDR Portfolio Mortgage Backed Bond Index ETF (Government Mortgage-Backed Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
