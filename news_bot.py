@@ -122,7 +122,7 @@ CANCER_RE = re.compile(
     r"(?:[가-힣]{1,5}암|(?<![가-힣])암)(?:에서|으로|이|은|는|을|를|의|과|와|도|에|로|가)?(?![가-힣])")
 H_LIFE = ["음식", "식단", "식품", "식이", "식습관", "저염", "지중해식", "섬유질", "오메가3",
           "포화지방", "단백질", "탄수화물", "운동", "걷기", "근력", "유산소", "생활습관",
-          "생활 습관", "금연", "금주", "스트레스"]
+          "생활 습관", "금연", "금주", "스트레스", "헬스"]
 H_MARK = ["건강", "질환", "질병", "예방", "수치", "위험", "의학", "의사", "연구", "전문가", "교수"]
 H_WEIGHT = ["체중", "다이어트", "비만", "감량", "체지방", "수면", "불면", "숙면"]
 
@@ -189,7 +189,16 @@ CATEGORIES = [
                gnews("암 예방 음식 운동 생활습관", 2),
                gnews("췌장 지방간 간 건강 식단", 2),
                gnews("체중관리 다이어트 수면 관리", 2),
-               "https://www.yna.co.kr/rss/health.xml"]},
+               gnews("헬스 근력 운동 건강", 2),
+               "https://www.yna.co.kr/rss/health.xml",            # 연합뉴스 건강
+               "https://health.chosun.com/site/data/rss/rss.xml",   # 헬스조선 (공식 RSS)
+               gnews("site:health.chosun.com", 2),                  # 헬스조선 (구글뉴스 보강)
+               gnews("site:h.kyunghyang.com", 2),                   # 헬스경향
+               gnews("site:hidoc.co.kr", 2),                        # 하이닥
+               gnews("site:kdca.go.kr 건강", 2),                    # 질병관리청 (국가건강정보포털 포함 도메인)
+               "daum:health",                                       # 다음뉴스 건강 (RSS가 없어 페이지에서 읽음)
+               gnews("site:https://feed.viewus.co.kr/", 2)          # 뷰어스, 모든뉴스 건강상식: 주소 확인 후 아래 형식으로 추가
+               ]},
     {"name": "AI", "slug": "ai", "n": 30, "pool": 100, "max_age": 48, "classify": classify_ai,
      "feeds": [gnews("AI API 출시 요금 업데이트", 2),
                gnews("생성형 AI 활용법 업무 자동화", 2),
@@ -211,7 +220,32 @@ def norm_title(t):
     return re.sub(r"[^0-9a-z가-힣]", "", t.lower())[:26]
 
 
+def read_daum_health():
+    """다음뉴스 건강 면(https://news.daum.net/health)의 기사 링크를 읽음 (RSS 없음).
+    페이지 구조가 바뀌면 빈 결과가 나오며 로그에 FEED EMPTY/FAIL이 남음."""
+    url = "https://news.daum.net/health"
+    try:
+        r = requests.get(url, timeout=15, headers=UA)
+        r.raise_for_status()
+        out, links = [], set()
+        for m in re.finditer(r'<a[^>]+href="(https://v\.daum\.net/v/\d+)[^"]*"[^>]*>(.*?)</a>', r.text, re.S):
+            link, title = m.group(1), strip_tags(m.group(2))
+            if len(title) < 8 or link in links:
+                continue
+            links.add(link)
+            # 발행시각을 알 수 없어 현재 시각으로 둠 (중복은 제목 키/이력으로 걸러짐)
+            out.append({"title": title, "link": link, "ts": time.time(), "src": "다음뉴스", "desc": ""})
+        if not out:
+            print("FEED EMPTY", url)
+        return out
+    except Exception as ex:
+        print("FEED FAIL", url, ex)
+        return []
+
+
 def read_feed(url):
+    if url == "daum:health":
+        return read_daum_health()
     try:
         r = requests.get(url, timeout=15, headers=UA)
         r.raise_for_status()
