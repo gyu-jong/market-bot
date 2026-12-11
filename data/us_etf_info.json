@@ -5600,7 +5600,13 @@
  "IEMG": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "해외/글로벌"
+  ],
+  "name": "iShares Core MSCI Emerging Markets ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure large-, mid- and "
  },
  "EMDI": {
   "kr": "이름 조회 실패",
@@ -9577,5 +9583,106 @@
   "tags": [
    "채권"
   ]
+ },
+ "JETS": {
+  "name": "U.S. Global Jets ETF",
+  "cat": "Industrials",
+  "fam": "U.S. Global Investors",
+  "sum": "The fund uses a \"passive management\" (or indexing) approach to track the performance, before fees and expenses, of the index. The index is composed of the exchange-listed common stock (or depositary receipts) of U.S. and international passenger airlines, aircraft manufacturers, airports, terminal se",
+  "kr": "업종/테마·해외/글로벌 · U.S. Global Jets ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "XHB": {
+  "name": "State Street SPDR S&P Homebuilders ETF",
+  "cat": "Consumer Cyclical",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index represents the homebuilders segment of the S&P Total Market Index.",
+  "kr": "업종/테마 · State Street SPDR S&P Homebuilders ETF (Consumer Cyclical)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "BNO": {
+  "name": "United States Brent Oil Fund, LP",
+  "cat": "Commodities Focused",
+  "fam": "USCF Investments",
+  "sum": "The Benchmark Futures Contract is the futures contract on Brent crude oil as traded on the Ice Futures Europe Exchange that is the near month contract to expire, except when the near month contract is within two weeks of expiration, in which case it will be measured by the futures contract that is t",
+  "kr": "원자재 · United States Brent Oil Fund, LP (Commodities Focused)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "XOP": {
+  "name": "State Street SPDR S&P Oil & Gas Exploration & Production ETF",
+  "cat": "Equity Energy",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index represents the oil and gas exploration and production segment of the S&P Total Market Index.",
+  "kr": "원자재·업종/테마 · State Street SPDR S&P Oil & Gas Exploration & Production ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "업종/테마"
+  ]
+ },
+ "OIH": {
+  "name": "VanEck Oil Services ETF",
+  "cat": "Equity Energy",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes common stocks and depositary receipts of U.S. exchange-listed companies in the oil services segment. Such companies may include small- and medium-capitalization compa",
+  "kr": "원자재·업종/테마 · VanEck Oil Services ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "업종/테마"
+  ]
+ },
+ "VDE": {
+  "name": "Vanguard Energy Index Fund ETF Shares",
+  "cat": "Equity Energy",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the index, an index made up of stocks of large, mid-size, and small U.S. companies within the energy sector, as classified under the GICS. The Advisor attempts to replicate the target index by seeking to invest all",
+  "kr": "업종/테마 · Vanguard Energy Index Fund ETF Shares (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IEO": {
+  "name": "iShares U.S. Oil & Gas Exploration & Production ETF",
+  "cat": "Equity Energy",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying indexand may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents, including shares of money market funds advised by BFA or its affiliates, as w",
+  "kr": "원자재·업종/테마 · iShares U.S. Oil & Gas Exploration & Production ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "업종/테마"
+  ]
+ },
+ "XME": {
+  "name": "State Street SPDR S&P Metals & Mining ETF",
+  "cat": "Natural Resources",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets in the securities comprising the index it seeks to track. The index represents the metals and mining segment of the S&P Total Market Index. The fund is non-diversified.",
+  "kr": "원자재 · State Street SPDR S&P Metals & Mining ETF (Natural Resources)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "SCHM": {
+  "name": "Schwab U.S. Mid-Cap ETF",
+  "cat": "Mid-Cap Blend",
+  "fam": "Schwab ETFs",
+  "sum": "The index includes the mid-cap portion of the Dow Jones U.S. Total Stock Market Index actually available to investors in the marketplace. The Dow Jones U.S. Mid-Cap Total Stock Market Index includes the components ranked 501-1000 by full market capitalization. The index is a float-adjusted market ca",
+  "kr": "Schwab U.S. Mid-Cap ETF (Mid-Cap Blend)",
+  "src": "rule",
+  "tags": []
  }
 }
