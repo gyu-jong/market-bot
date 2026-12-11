@@ -9684,5 +9684,64 @@
   "kr": "Schwab U.S. Mid-Cap ETF (Mid-Cap Blend)",
   "src": "rule",
   "tags": []
+ },
+ "FTXN": {
+  "name": "First Trust Nasdaq Oil & Gas ETF",
+  "cat": "Equity Energy",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 80% of its net assets (including investment borrowings) in the securities that comprise the index. The index is designed to provide exposure to U.S. companies comprising the oil and gas sector that have been selected based upon their liquidity and ranking. It i",
+  "kr": "원자재·업종/테마 · First Trust Nasdaq Oil & Gas ETF (Equity Energy)",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "업종/테마"
+  ]
+ },
+ "SLYG": {
+  "name": "State Street SPDR S&P 600 Small Cap Growth ETF",
+  "cat": "Small Growth",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track.",
+  "kr": "State Street SPDR S&P 600 Small Cap Growth ETF (Small Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "DBND": {
+  "name": "DoubleLine Opportunistic Core Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "DoubleLine ETF Trust",
+  "sum": "Under normal circumstances, the Advisor intends to invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in fixed income instruments or other investments with economic characteristics similar to fixed income instruments. It may invest in fixed income instr",
+  "kr": "채권 · DoubleLine Opportunistic Core Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "VONE": {
+  "name": "Vanguard Russell 1000 Index Fund ETF Shares",
+  "cat": "Large Blend",
+  "fam": "Vanguard",
+  "sum": "The fund advisor employs an indexing investment approach designed to track the performance of the Russell 1000® Index. The index is designed to measure the performance of large-capitalization stocks in the United States. The Advisor attempts to replicate the target index by investing all, or substan",
+  "kr": "Vanguard Russell 1000 Index Fund ETF Shares (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "IWB": {
+  "name": "iShares Russell 1000 ETF",
+  "cat": "Large Blend",
+  "fam": "iShares",
+  "sum": "The underlying index is a float-adjusted capitalization-weighted index of equity securities issued by the approximately 1,006 largest issuers in the Russell 3000 Index. BFA uses a representative sampling indexing strategy to manage the fund. It is non-diversified.",
+  "kr": "iShares Russell 1000 ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "EWS": {
+  "name": "iShares MSCI Singapore ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure the performance o",
+  "kr": "iShares MSCI Singapore ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
  }
 }
