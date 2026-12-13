@@ -485,3 +485,4 @@ date,slot,lead_min,trigger,mode,start_delay_min,build_sec,done_at,late_min
 2026-12-13,1300,0,dispatch,sent,1,78,13:02:21,2
 2026-12-13,1400,0,dispatch,sent,1,153,14:03:43,4
 2026-12-13,1500,0,dispatch,sent,1,125,15:03:20,3
+2026-12-13,1630,0,dispatch,sent,1,121,16:33:09,3
