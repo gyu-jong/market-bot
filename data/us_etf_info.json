@@ -9743,5 +9743,371 @@
   "kr": "iShares MSCI Singapore ETF (Focused Region)",
   "src": "rule",
   "tags": []
+ },
+ "XNDX": {
+  "name": "Tradr 2X Long XNDU Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of XNDU. It is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long XNDU Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "SNOU": {
+  "name": "T-Rex 2X Long SNOW Daily Target ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of SNOW on a daily basis. The fund is non-diversified.",
+  "kr": "레버리지 · T-Rex 2X Long SNOW Daily Target ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CLSX": {
+  "name": "Tradr 2X Long CLSK Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of CLSK. It is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long CLSK Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ZECX": {
+  "name": "2x ZCSH ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Grayscale",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in investments that provide economic exposure to ZCSH. It is non-diversified.",
+  "kr": "레버리지 · 2x ZCSH ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BGFI": {
+  "name": "BNY Mellon Global Fixed Income ",
+  "cat": "Global Bond-USD Hedged",
+  "fam": "BNY Mellon",
+  "sum": "The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in fixed-income securities.",
+  "kr": "채권·해외/글로벌 · BNY Mellon Global Fixed Income  (Global Bond-USD Hedged)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "PSQA": {
+  "name": "Palmer Square CLO Senior Debt ETF",
+  "cat": "Securitized Bond - Focused",
+  "fam": "Palmer Square Capital Management LLC",
+  "sum": "The index is a rules-based observable pricing and total return index for CLO debt for sale in the United States rated at the time of issuance as AAA or AA by at least one of the major rating agencies or an equivalent rating as determined by Palmer Square Capital Management LLC. The advisor uses an i",
+  "kr": "채권 · Palmer Square CLO Senior Debt ETF (Securitized Bond - Focused)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "ZDEK": {
+  "name": "Innovator Equity Defined Protection ETF - 1 Yr December",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in FLexible EXchange® Options (“FLEX Options”) that reference the SPDR® S&P 500® ETF Trust. The fund is non-diversified.",
+  "kr": "Innovator Equity Defined Protection ETF - 1 Yr December (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "EWG": {
+  "name": "iShares MSCI Germany ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the MSCI Germany 25/50 Index (the “underlying index”), which is a free float-adjusted market capitalization-weighted index that is designed to measure the performance of the large- and mid-capitalization segments of the equity market in Germany. The ",
+  "kr": "iShares MSCI Germany ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "FGRU": {
+  "name": "T-Rex 2X Long FIGR Daily Target ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of FIGR on a daily basis. The fund will attempt to achieve its in",
+  "kr": "레버리지 · T-Rex 2X Long FIGR Daily Target ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "METQ": {
+  "name": "Tradr 2X Short META Daily ETF",
+  "cat": "Trading--Inverse Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times inverse leveraged exposure to the daily performance of META. META focuses on building technologies that enable human connection. META’s products enable people to connect an",
+  "kr": "레버리지·인버스 · Tradr 2X Short META Daily ETF (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "ATHX": {
+  "name": "2x Anthropic ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Volatility Shares LLC",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of the value of its net assets (plus borrowings for investment purposes) in Anthropic-Linked Instruments. It is non-diversified.",
+  "kr": "레버리지 · 2x Anthropic ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "HYPG": {
+  "name": "Grayscale Hyperliquid Staking ETF",
+  "cat": "Digital Assets",
+  "fam": "Grayscale",
+  "sum": "While an investment in the Shares is not a direct investment in HYPE, the Shares are designed to provide investors with a cost-effective and convenient way to gain investment exposure to HYPE.",
+  "kr": "Grayscale Hyperliquid Staking ETF (Digital Assets)",
+  "src": "rule",
+  "tags": []
+ },
+ "OILD": {
+  "name": "MicroSectorsTM Oil & Gas Exploration & Production -3X Inverse Leveraged ETNs",
+  "cat": "Trading--Inverse Equity",
+  "fam": "BMO Capital Markets",
+  "kr": "레버리지·인버스·원자재 · MicroSectorsTM Oil & Gas Exploration & Production -3X Inverse Leveraged ETNs (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스",
+   "원자재"
+  ]
+ },
+ "BOEU": {
+  "name": "Direxion Daily BA Bull 2X Shares",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in the securities of META and financial instruments, such as swap agreements and options, that, in combination, provide 2X daily leveraged exposure to META, consistent with the ",
+  "kr": "레버리지 · Direxion Daily BA Bull 2X Shares (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CRDU": {
+  "name": "Tradr 2X Long CRDO Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of CRDO. It is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long CRDO Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "COZX": {
+  "name": "Tradr 2X Long CORZ Daily ETF",
+  "cat": "Trading--Miscellaneous",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of CORZ. This may include CORZ stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long CORZ Daily ETF (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "AVXX": {
+  "name": "Defiance Daily Target 2X Long AVAV ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Defiance ETFs LLC",
+  "sum": "The fund is an actively managed exchange traded fund (“ETF”) that attempts to achieve two times (200%) the daily percentage change in the share price of the underlying security by employing derivatives, namely swap agreements and/or listed options contracts. The fund is expected to allocate between ",
+  "kr": "레버리지 · Defiance Daily Target 2X Long AVAV ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "NFLU": {
+  "name": "T-REX 2X Long NFLX Daily Target ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Rex",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in financial instruments that are designed to provide, in the aggregate, 200% exposure to the price performance of NFLX on a daily basis. The fund is non-diversified.",
+  "kr": "레버리지 · T-REX 2X Long NFLX Daily Target ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "METG": {
+  "name": "Leverage Shares 2X Long META Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund is an actively managed ETF. It invests at least 80% of its net assets (plus borrowings for investment purposes) in swap agreements, that, in combination, provide 200% daily leveraged exposure to META, consistent with the fund’s investment objective. The fund is non-diversified.",
+  "kr": "레버리지 · Leverage Shares 2X Long META Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "GREK": {
+  "name": "Global X MSCI Greece ETF",
+  "cat": "Focused Region",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index and in American Depositary Receipts (\"ADRs\") and Global Depositary Receipts (\"GDRs\") based on the securities in the underlying index. The underlying index is designed to represent the performance of the broad",
+  "kr": "해외/글로벌 · Global X MSCI Greece ETF (Focused Region)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "SMIN": {
+  "name": "iShares MSCI India Small-Cap ETF",
+  "cat": "India Equity",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is designed to measure the performance o",
+  "kr": "해외/글로벌 · iShares MSCI India Small-Cap ETF (India Equity)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "BENJ": {
+  "name": "Horizon Landmark ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Horizon Investments",
+  "sum": "The fund is an actively managed exchange-traded fund (ETF) that sees to achieve its investment objective primarily by investing in U.S. Treasury Bills with maturities ranging from one to three months (and ETFs that have substantial exposure to such Treasury Bills), and by engaging in options transac",
+  "kr": "단기채/현금성 · Horizon Landmark ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "FSEC": {
+  "name": "Fidelity Investment Grade Securitized ETF",
+  "cat": "Securitized Bond - Diversified",
+  "fam": "Fidelity Investments",
+  "sum": "The fund normally invests at least 80% of assets in investment-grade securitized debt securities (those of medium and high quality) and repurchase agreements for those securities. It invests in securitized debt securities issued by the U.S. government and its agencies or instrumentalities, foreign g",
+  "kr": "채권 · Fidelity Investment Grade Securitized ETF (Securitized Bond - Diversified)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FTMS": {
+  "name": "Franklin Short-Term Municipal Income ETF",
+  "cat": "Muni National Short",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "The fund invests mainly in bonds that pay interest that is exempt from federal income tax and that have short-term maturities. The bonds the fund invests in are mainly investment-grade in quality. Under normal circumstances, the fund invests at least 80% of its net assets in tax-exempt investments, ",
+  "kr": "단기채/현금성 · Franklin Short-Term Municipal Income ETF (Muni National Short)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "BGIA": {
+  "name": "Baillie Gifford International Alpha ETF",
+  "cat": "Foreign Large Growth",
+  "fam": "Baillie Gifford Funds",
+  "sum": "It invests predominantly in securities issued by companies located in countries represented in the MSCI ACWI ex USA Index which includes issuers from a range of developed and emerging market countries.",
+  "kr": "해외/글로벌 · Baillie Gifford International Alpha ETF (Foreign Large Growth)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "JTNY": {
+  "name": "JPMorgan New York Tax Free Bond ETF",
+  "cat": "Muni New York Intermediate",
+  "fam": "JPMorgan",
+  "sum": "The fund normally invests at least 80% of the value of its assets in municipal obligations whose interest payments are excluded from gross income for federal income tax purposes and exempt from New York State and New York City personal income taxes, and not subject to the federal alternative minimum",
+  "kr": "채권 · JPMorgan New York Tax Free Bond ETF (Muni New York Intermediate)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "LALT": {
+  "name": "First Trust Multi-Strategy Alternative ETF",
+  "cat": "Multistrategy",
+  "fam": "First Trust",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by allocating its assets amongst a variety of alternative asset categories and strategies in an effort to provide lower correlation and diversifying risk exposures compared to traditional equi",
+  "kr": "First Trust Multi-Strategy Alternative ETF (Multistrategy)",
+  "src": "rule",
+  "tags": []
+ },
+ "COWG": {
+  "name": "Pacer US Large Cap Cash Cows Growth Leaders ETF",
+  "cat": "Mid-Cap Growth",
+  "fam": "Pacer",
+  "sum": "The index uses a rules-based methodology that seeks to provide exposure to large-capitalization U.S. companies with above average free cash flow margins. Under normal circumstances, the fund will seek to invest at least 80% of its net assets, plus the amount of any borrowings for investment purposes",
+  "kr": "Pacer US Large Cap Cash Cows Growth Leaders ETF (Mid-Cap Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "MUST": {
+  "name": "Columbia Multi-Sector Municipal Income ETF",
+  "cat": "Muni National Interm",
+  "fam": "Columbia Threadneedle",
+  "sum": "The fund will invest at least 80% of its assets in securities within the index. It invests at least 80% of its net assets (plus borrowings for investment purposes) in bonds and other debt instruments issued by or on behalf of state or local governmental units whose interest is exempt from U.S. feder",
+  "kr": "채권 · Columbia Multi-Sector Municipal Income ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "DSI": {
+  "name": "iShares ESG MSCI KLD 400 ETF",
+  "cat": "Large Blend",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the MSCI KLD 400 Social Index (the “underlying index”), which is a free float-adjusted market capitalization weighted index designed to provide exposure to U.S. companies that have positive environmental, social and governance (“ESG”) characteristics",
+  "kr": "iShares ESG MSCI KLD 400 ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "HDEF": {
+  "name": "Xtrackers MSCI EAFE High Dividend Yield Equity ETF",
+  "cat": "Foreign Large Value",
+  "fam": "Xtrackers",
+  "sum": "The fund will invest at least 80% of its total assets (but typically far more) in component securities of the underlying index. The underlying index is designed to reflect the performance of equities in its parent index, the MSCI EAFE Index, with higher dividend income and quality characteristics th",
+  "kr": "배당/인컴 · Xtrackers MSCI EAFE High Dividend Yield Equity ETF (Foreign Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "NYM": {
+  "name": "AB New York Intermediate Municipal ETF",
+  "cat": "Muni Single State Short",
+  "fam": "AllianceBernstein",
+  "sum": "The fund invests at least 80% of its net assets in a portfolio of municipal securities issued by the State of New York or its political subdivisions, or otherwise exempt from New York state income tax. It invests at least 80% of its total assets in municipal securities rated A or better by NRSROs (o",
+  "kr": "채권 · AB New York Intermediate Municipal ETF (Muni Single State Short)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "PDBA": {
+  "name": "Invesco Agriculture Commodity Strategy No K-1 ETF",
+  "cat": "Commodities Focused",
+  "fam": "Invesco",
+  "sum": "The fund is an actively managed ETF that seeks to achieve its investment objective by investing in a combination of financial instruments that are economically linked to commodities drawn from the agriculture sector. It will not invest directly in physical commodities, Commodities Futures or Commodi",
+  "kr": "원자재 · Invesco Agriculture Commodity Strategy No K-1 ETF (Commodities Focused)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "VWOB": {
+  "name": "Vanguard Emerging Markets Government Bond Index Fund ETF Shares",
+  "cat": "Emerging Markets Bond",
+  "fam": "Vanguard",
+  "sum": "The manager employs an indexing investment approach designed to track the performance of index. All of the fund's investments will be selected through the sampling process, and under normal circumstances at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in th",
+  "kr": "채권·해외/글로벌 · Vanguard Emerging Markets Government Bond Index Fund ETF Shares (Emerging Markets Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
  }
 }
