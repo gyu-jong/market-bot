@@ -10109,5 +10109,154 @@
    "채권",
    "해외/글로벌"
   ]
+ },
+ "CBRG": {
+  "name": "Leverage Shares 2X Long CBRS Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of the underlying security, on a daily basis, consistent with the fund’s investment objective. I",
+  "kr": "레버리지 · Leverage Shares 2X Long CBRS Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "COMT": {
+  "name": "iShares GSCI Commodity Dynamic Roll Strategy ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "iShares",
+  "sum": "The index measures the performance of futures contracts. In seeking to achieve its investment objective, the fund may invest in a combination of exchange-traded commodity futures contracts, exchange-traded options on commodity-related futures contracts and exchange-cleared commodity related swaps (t",
+  "kr": "원자재 · iShares GSCI Commodity Dynamic Roll Strategy ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "IMTM": {
+  "name": "iShares MSCI Intl Momentum Factor ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "iShares",
+  "sum": "The index is designed to reflect the performance of an equity momentum strategy that emphasizes stocks with high price momentum, while maintaining reasonably high trading liquidity, investment capacity and moderate index turnover. It is reconstituted and rebalanced quarterly.",
+  "kr": "iShares MSCI Intl Momentum Factor ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "GEND": {
+  "name": "Genter Capital Dividend Income ETF",
+  "cat": "Large Value",
+  "fam": "Genter funds",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its assets plus borrowings for investment purposes in domestic equity securities that have records of paying dividends. In addition, the fund will invest in a diversified portfolio of 25 to 50 securities typically spread across man",
+  "kr": "배당/인컴 · Genter Capital Dividend Income ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "CWVX": {
+  "name": "Tradr 2X Long CRWV Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of CRWV. The Advisor attempts to consistently apply leverage to increase the fund’s exposure to 200% of CRWV, and expects to reb",
+  "kr": "레버리지 · Tradr 2X Long CRWV Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "ARTY": {
+  "name": "iShares Future AI & Tech ETF",
+  "cat": "Technology",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index. The index is composed of U.S. and non-U.S. companies that provide products and services that are expected to contribute to artificial intelligence (“AI”) technologies in areas including gen",
+  "kr": "업종/테마 · iShares Future AI & Tech ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "INDY": {
+  "name": "iShares India 50 ETF",
+  "cat": "India Equity",
+  "fam": "iShares",
+  "sum": "The underlying index measures the equity performance of the top 50 companies by free float market capitalization whose equity securities trade in the Indian securities markets. The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in invest",
+  "kr": "해외/글로벌 · iShares India 50 ETF (India Equity)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "IGRO": {
+  "name": "iShares International Dividend Growth ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the index, which is a dividend dollars weighted index that seeks to measure the performance of international equities selected based on a consistent history of growing dividends. It will invest at least 80% of its assets in the component securities o",
+  "kr": "배당/인컴·해외/글로벌 · iShares International Dividend Growth ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "해외/글로벌"
+  ]
+ },
+ "REM": {
+  "name": "iShares Mortgage Real Estate Capped ETF",
+  "cat": "Real Estate",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the FTSE Nareit All Mortgage Capped Index (the “underlying index”), which measures the performance of the residential and commercial mortgage real estate, mortgage finance and savings associations sectors of the U.S. equity market, as defined by FTSE",
+  "kr": "업종/테마 · iShares Mortgage Real Estate Capped ETF (Real Estate)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IALT": {
+  "name": "iShares Systematic Alternatives Active ETF",
+  "cat": "Multistrategy",
+  "fam": "iShares",
+  "sum": "The fund seeks to achieve its investment objective by investing in a range of global asset classes and a diversified set of alternative (or non-traditional) strategies that seek to provide total return in both periods of strong returns and periods of market stress.",
+  "kr": "iShares Systematic Alternatives Active ETF (Multistrategy)",
+  "src": "rule",
+  "tags": []
+ },
+ "SNXX": {
+  "name": "Tradr 2X Long Sndk Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of SNDK. This may include SNDK stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long Sndk Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "QQA": {
+  "name": "Invesco QQQ Income Advantage ETF",
+  "cat": "Derivative Income",
+  "fam": "Invesco",
+  "sum": "The fund seeks to achieve its investment objective by: (1) investing in a portfolio of U.S. equity securities designed to track the performance, before fees and expenses, of the NASDAQ-100 Index® or U.S.-listed exchange-traded funds (ETFs) that seek to track the performance of the index, or both, an",
+  "kr": "배당/인컴 · Invesco QQQ Income Advantage ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "SNDG": {
+  "name": "Leverage Shares 2X Long SNDK Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "It is an actively managed ETF. The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of the Underlying Secur",
+  "kr": "레버리지 · Leverage Shares 2X Long SNDK Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "IUS": {
+  "name": "Invesco RAFI Strategic US ETF",
+  "cat": "Large Value",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in securities that comprise the underlying index. The Adviser employs a \"full replication\" methodology in seeking to track the underlying index, meaning that the fund generally invests in all of the securities comprising the index in pr",
+  "kr": "Invesco RAFI Strategic US ETF (Large Value)",
+  "src": "rule",
+  "tags": []
  }
 }
