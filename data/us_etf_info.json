@@ -10258,5 +10258,163 @@
   "kr": "Invesco RAFI Strategic US ETF (Large Value)",
   "src": "rule",
   "tags": []
+ },
+ "CMDY": {
+  "name": "iShares Bloomberg Roll Select Commodity Strategy ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "iShares",
+  "sum": "The index measures the performance of 24 futures contracts across 22 physical agricultural, energy, precious metals and industrial metals commodities. In seeking to achieve its investment objective, the fund will primarily invest in exchange-traded futures contracts on the underlying index, and the ",
+  "kr": "원자재 · iShares Bloomberg Roll Select Commodity Strategy ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "XT": {
+  "name": "iShares Future Exponential Technologies ETF",
+  "cat": "Technology",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the Morningstar® Exponential Technologies IndexSM (the “Underlying Index”), which measures the performance of equity securities issued by companies that Morningstar, Inc. (the “Index Provider” or “Morningstar”) has determined are positioned to experi",
+  "kr": "업종/테마 · iShares Future Exponential Technologies ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "UTEN": {
+  "name": "F/m US Treasury 10 Year Note ETF",
+  "cat": "Long Government",
+  "fam": "F/m Investments LLC",
+  "sum": "Under normal market conditions, F/m Investments LLC (the “Adviser”) seeks to achieve the fund’s investment objective by investing at least 80% of the fund’s net assets (plus any borrowings for investment purposes) in the component securities of the underlying index. The index is a one-security index",
+  "kr": "채권 · F/m US Treasury 10 Year Note ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "USEP": {
+  "name": "Innovator U.S. Equity Ultra Buffer ETF - September",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund invests at least 80% of its net assets in FLexible EXchange® Options that reference the SPDR® S&P 500® ETF Trust. FLEX Options are exchange-traded options contracts with uniquely customizable terms. It is non-diversified.",
+  "kr": "레버리지 · Innovator U.S. Equity Ultra Buffer ETF - September (Defined Outcome)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "HAUZ": {
+  "name": "Xtrackers International Real Estate ETF",
+  "cat": "Global Real Estate",
+  "fam": "Xtrackers",
+  "sum": "The fund, using a \"passive\" or indexing investment approach, seeks investment results that correspond generally to the performance, of the underlying index, which is a free-float capitalization weighted index that provides exposure to publicly traded real estate securities in countries outside the U",
+  "kr": "업종/테마·해외/글로벌 · Xtrackers International Real Estate ETF (Global Real Estate)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "JFLX": {
+  "name": "JPMorgan Flexible Debt ETF",
+  "cat": "Nontraditional Bond",
+  "fam": "JPMorgan",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its assets in debt investments. Debt investments include loan assignments and participations (Loans), commitments to purchase Loans, convertible securities, bonds, and all other types of debt securities and debt instruments. Debt investmen",
+  "kr": "채권 · JPMorgan Flexible Debt ETF (Nontraditional Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "AQLT": {
+  "name": "iShares MSCI Global Quality Factor ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "iShares",
+  "sum": "The underlying index seeks to capture the performance of quality growth stocks by identifying stocks within the parent index that exhibit higher quality growth characteristics of high return on equity, stable year-over-year earnings growth and low financial leverage. The fund generally will invest a",
+  "kr": "해외/글로벌 · iShares MSCI Global Quality Factor ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "DUSB": {
+  "name": "Dimensional Ultrashort Fixed Income ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "The fund seeks to achieve its investment objective by generally investing in a universe of investment grade fixed income securities that typically mature in one year or less from the date of settlement.",
+  "kr": "레버리지·인버스·단기채/현금성 · Dimensional Ultrashort Fixed Income ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스",
+   "단기채/현금성"
+  ]
+ },
+ "EEMV": {
+  "name": "iShares MSCI Emerging Markets Min Vol Factor ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index measures the performance of equity secur",
+  "kr": "해외/글로벌 · iShares MSCI Emerging Markets Min Vol Factor ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "INCM": {
+  "name": "Franklin Income Focus ETF",
+  "cat": "Moderately Conservative Allocation",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "Under normal market conditions, the fund invests in a diversified portfolio of debt and equity securities. It may dynamically shift its investments from one asset class to another based on the investment manager's analysis of the most attractive opportunities for the fund’s portfolio in a given mark",
+  "kr": "배당/인컴 · Franklin Income Focus ETF (Moderately Conservative Allocation)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "LMBS": {
+  "name": "First Trust Low Duration Opportunities ETF",
+  "cat": "Short Government",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund will seek to achieve its investment objectives by investing at least 60% of its net assets (including investment borrowings) in mortgage-related debt securities and other mortgage-related instruments (collectively, \"Mortgage-Related Investments\"). The advisor",
+  "kr": "채권 · First Trust Low Duration Opportunities ETF (Short Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FNDC": {
+  "name": "Schwab Fundamental International Small Equity ETF",
+  "cat": "Foreign Small/Mid Value",
+  "fam": "Schwab ETFs",
+  "sum": "The fund will invest at least 90% of its net assets in stocks included in the index. The index measures the performance of the small company size segment by fundamental overall company scores, which are created using as the universe the developed ex U.S. companies in the RAFI Global Equity Investabl",
+  "kr": "해외/글로벌 · Schwab Fundamental International Small Equity ETF (Foreign Small/Mid Value)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "DFGP": {
+  "name": "Dimensional Global Core Plus Fixed Income ETF",
+  "cat": "Global Bond-USD Hedged",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "The fund seeks to achieve its investment objective by investing in a universe of U.S. and foreign debt securities. The Portfolio may invest in fixed income securities considered investment grade at the time of purchase or Fitch or Aaa to Baa3 by Moody’s and in lower-rated fixed income securities.",
+  "kr": "채권·해외/글로벌 · Dimensional Global Core Plus Fixed Income ETF (Global Bond-USD Hedged)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "DFSD": {
+  "name": "Dimensional Short-Duration Fixed Income ETF",
+  "cat": "Short-Term Bond",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "At least 80% of the Portfolio’s net assets will be invested in fixed income securities considered to be investment grade quality. The Portfolio primarily invests in securities that mature within five years from the date of settlement. It will generally maintain a weighted average duration of no more",
+  "kr": "단기채/현금성 · Dimensional Short-Duration Fixed Income ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
  }
 }
