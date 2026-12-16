@@ -10503,5 +10503,90 @@
   "tags": [
    "업종/테마"
   ]
+ },
+ "AVIG": {
+  "name": "Avantis Core Fixed Income ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "Avantis Investors",
+  "sum": "The fund invests primarily in investment grade quality debt obligations from a diverse group of U.S. and non-U.S. issuers. Under normal market conditions, it will invest at least 80% of its net assets, plus any borrowings for investment purposes, in fixed income securities. The fund seeks to maintai",
+  "kr": "채권 · Avantis Core Fixed Income ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BEDY": {
+  "name": "Bny Mellon Enhanced Dividend Income ETF",
+  "cat": "Large Value",
+  "fam": "BNY Mellon",
+  "sum": "The fund normally invests at least 80% of its net assets, plus any borrowings for investment purposes, in securities and other instruments that generate dividends or other sources of income. These investments include equity securities and equity-related investments such as dividend paying common sto",
+  "kr": "배당/인컴 · Bny Mellon Enhanced Dividend Income ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "GPZ": {
+  "name": "VanEck Alternative Asset Manager ETF",
+  "cat": "Financial",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund’s benchmark index. The index is composed of equity securities of companies in the alternative asset management industry. Alternative asset management companies are those with a significant portion of thei",
+  "kr": "업종/테마 · VanEck Alternative Asset Manager ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "GVAL": {
+  "name": "Cambria Global Value ETF",
+  "cat": "Foreign Large Value",
+  "fam": "Cambria",
+  "sum": "The fund is actively managed and seeks to achieve its investment objective by investing, under normal market conditions, at least 80% of its total assets in equity securities, including common stock and depositary receipts, issued by publicly listed companies in developed and emerging markets that e",
+  "kr": "해외/글로벌 · Cambria Global Value ETF (Foreign Large Value)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "PCY": {
+  "name": "Invesco Emerging Markets Sovereign Debt ETF",
+  "cat": "Emerging Markets Bond",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in the components that comprise the underlying index. The underlying index measures potential returns of a theoretical portfolio of U.S. dollar-denominated government bonds.",
+  "kr": "채권·해외/글로벌 · Invesco Emerging Markets Sovereign Debt ETF (Emerging Markets Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "FELC": {
+  "name": "Fidelity Enhanced Large Cap Core ETF",
+  "cat": "Large Blend",
+  "fam": "Fidelity Investments",
+  "sum": "The fund will normally invest at least 80% of assets in common stocks included in the S&P 500® Index. The S&P 500® Index is a market capitalization-weighted index of 500 common stocks that represents the performance of the large-capitalization segment of the U.S. market.",
+  "kr": "Fidelity Enhanced Large Cap Core ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "EMGF": {
+  "name": "iShares Emerging Markets Equity Factor ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "iShares",
+  "sum": "The index is composed of large- and mid-capitalization equity securities from the STOXX Emerging Markets Index that are selected and weighted using an optimization process designed to maximize exposure to five target factors: momentum, quality, value, low volatility and size.",
+  "kr": "해외/글로벌 · iShares Emerging Markets Equity Factor ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "VLUE": {
+  "name": "iShares MSCI USA Value Factor ETF",
+  "cat": "Large Value",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the MSCI USA Enhanced Value Index (the “Underlying Index”), which is based on a traditional market capitalization-weighted parent index, the MSCI USA Index (the “Parent Index”). The Parent Index includes U.S. large- and mid-capitalization stocks, as ",
+  "kr": "iShares MSCI USA Value Factor ETF (Large Value)",
+  "src": "rule",
+  "tags": []
  }
 }
