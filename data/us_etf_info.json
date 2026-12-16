@@ -10416,5 +10416,92 @@
   "tags": [
    "단기채/현금성"
   ]
+ },
+ "FALN": {
+  "name": "iShares Fallen Angels USD Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index. The index is designed to reflect the performance of U.S. dollar denominat",
+  "kr": "채권 · iShares Fallen Angels USD Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SHYD": {
+  "name": "VanEck Short High Yield Muni ETF",
+  "cat": "High Yield Muni",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the benchmark index. The index is composed of publicly traded municipal bonds that cover the U.S. dollar denominated high yield short-term tax-exempt bond market.",
+  "kr": "인버스·배당/인컴 · VanEck Short High Yield Muni ETF (High Yield Muni)",
+  "src": "rule",
+  "tags": [
+   "인버스",
+   "배당/인컴"
+  ]
+ },
+ "HYDB": {
+  "name": "iShares High Yield Systematic Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the index.",
+  "kr": "채권 · iShares High Yield Systematic Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FMHI": {
+  "name": "First Trust Municipal High Income ETF",
+  "cat": "High Yield Muni",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund seeks to achieve its investment objectives by investing at least 80% of its net assets (including investment borrowings) in municipal debt securities that pay interest that is exempt from regular federal income taxes. Municipal securities are generally issued",
+  "kr": "채권 · First Trust Municipal High Income ETF (High Yield Muni)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "EWP": {
+  "name": "iShares MSCI Spain ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is a free float-adjusted market capitali",
+  "kr": "iShares MSCI Spain ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "FIXD": {
+  "name": "First Trust Smith Opportunistic Fixed Income ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "First Trust",
+  "sum": "The fund pursues its objective by investing at least 80% of its net assets (including investment borrowings) in fixed income securities. It may invest up to 35% of its net assets in corporate, non-U.S. and non-agency debt and other securities rated below investment grade by one or more nationally re",
+  "kr": "채권 · First Trust Smith Opportunistic Fixed Income ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "DEXC": {
+  "name": "Dimensional Emerging Markets ex China Core Equity ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "To achieve the fund’s investment objective, Dimensional Fund Advisors LP (the “Advisor”) implements an integrated investment approach that combines research, portfolio design, portfolio management, and trading functions. As a non-fundamental policy, under normal circumstances, the fund will invest a",
+  "kr": "해외/글로벌 · Dimensional Emerging Markets ex China Core Equity ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FNCL": {
+  "name": "Fidelity MSCI Financials Index ETF",
+  "cat": "Financial",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Financials 25/50 Index, which represents the performance of the financial sector in the U.S. equity market. It may or may not hold all of the securities in t",
+  "kr": "업종/테마 · Fidelity MSCI Financials Index ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
  }
 }
