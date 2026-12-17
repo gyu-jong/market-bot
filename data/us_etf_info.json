@@ -10588,5 +10588,60 @@
   "kr": "iShares MSCI USA Value Factor ETF (Large Value)",
   "src": "rule",
   "tags": []
+ },
+ "COHH": {
+  "name": "Leverage Shares 2X Long COHR Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "It is an actively managed ETF. The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of the Underlying Secur",
+  "kr": "레버리지 · Leverage Shares 2X Long COHR Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "INTF": {
+  "name": "iShares International Equity Factor ETF",
+  "cat": "Foreign Large Blend",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the STOXX International Equity Factor Index (the “underlying index”), which is a rules-based equity index provided by STOXX Ltd. The underlying index is composed of large-, mid-, and small-capitalization equity securities from the STOXX Global 1800 e",
+  "kr": "해외/글로벌 · iShares International Equity Factor ETF (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FTEC": {
+  "name": "Fidelity MSCI Information Technology Index ETF",
+  "cat": "Technology",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Information Technology 25/50 Index, which represents the performance of the information technology sector in the U.S. equity market. It may or may not hold a",
+  "kr": "업종/테마 · Fidelity MSCI Information Technology Index ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "DON": {
+  "name": "WisdomTree U.S. MidCap Dividend Fund",
+  "cat": "Mid-Cap Value",
+  "fam": "WisdomTree",
+  "sum": "The fund invests at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is dividend weighted annually to reflect the pr",
+  "kr": "배당/인컴 · WisdomTree U.S. MidCap Dividend Fund (Mid-Cap Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "TFLO": {
+  "name": "iShares Treasury Floating Rate Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index and will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the underlying index. The underlying index is a market capitalization-weighted index t",
+  "kr": "단기채/현금성 · iShares Treasury Floating Rate Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
  }
 }
