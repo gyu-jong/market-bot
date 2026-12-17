@@ -10643,5 +10643,186 @@
   "tags": [
    "단기채/현금성"
   ]
+ },
+ "CAM": {
+  "name": "AB California Intermediate Municipal ETF",
+  "cat": "Muni Single State Short",
+  "fam": "AllianceBernstein",
+  "sum": "The fund invests at least 80% of its net assets in a portfolio of municipal securities issued by the State of California or its political subdivisions, or otherwise exempt from California state income tax. It seeks to maintain an effective duration of three and one-half years to seven years. It is n",
+  "kr": "채권 · AB California Intermediate Municipal ETF (Muni Single State Short)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IYG": {
+  "name": "iShares U.S. Financial Services ETF",
+  "cat": "Financial",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index. The underlying index measures the performance of the financial services sector of the U.S. equity market. The fund is non-diversified.",
+  "kr": "업종/테마 · iShares U.S. Financial Services ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "BALT": {
+  "name": "Innovator Defined Wealth Shield ETF",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in investments that provide exposure to the State Street® SPDR® S&P 500® ETF Trust. The fund is non-diversified.",
+  "kr": "Innovator Defined Wealth Shield ETF (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "FTMH": {
+  "name": "Franklin Municipal High Yield ETF",
+  "cat": "High Yield Muni",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "The fund invests mainly in bonds that pay interest that is exempt from federal income tax (but that may be subject to federal alternative minimum tax (AMT)), are a combination of below-investment-grade and investment-grade securities, and have intermediate- to long-term maturities (three years or lo",
+  "kr": "채권 · Franklin Municipal High Yield ETF (High Yield Muni)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "DFIS": {
+  "name": "Dimensional International Small Cap ETF",
+  "cat": "Foreign Small/Mid Blend",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "The Portfolio, using a market capitalization weighted approach, is designed to purchase securities of small, non-U.S. companies in countries with developed markets. The Portfolio may emphasize certain stocks, including smaller capitalization companies, lower relative price stocks, and/or higher prof",
+  "kr": "해외/글로벌 · Dimensional International Small Cap ETF (Foreign Small/Mid Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FDVV": {
+  "name": "Fidelity High Dividend ETF",
+  "cat": "Large Value",
+  "fam": "Fidelity Investments",
+  "sum": "The fund normally invests at least 80% of assets in securities included in the underlying index and in depository receipts representing securities included in the underlying index. The underlying index is designed to reflect the performance of stocks of large and mid-capitalization high-dividend-pay",
+  "kr": "배당/인컴 · Fidelity High Dividend ETF (Large Value)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "EFAA": {
+  "name": "Invesco MSCI EAFE Income Advantage ETF",
+  "cat": "Derivative Income",
+  "fam": "Invesco",
+  "sum": "The fund seeks to achieve its investment objective by: (1) investing in a portfolio of equity securities, including depositary receipts, designed to track the performance, before fees and expenses, of the MSCI EAFE Index or U.S.-listed exchange-traded funds (ETFs) that seek to track the performance ",
+  "kr": "배당/인컴 · Invesco MSCI EAFE Income Advantage ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "CPLB": {
+  "name": "NYLI MacKay Core Plus Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "New York Life Investment Management LLC",
+  "sum": "The fund will, under normal circumstances, invest at least 80% of its assets (net assets plus the amount of any borrowings for investment purposes) in bonds, which include all types of debt securities, such as: debt or debt-related securities issued or guaranteed by the U.S. or foreign governments, ",
+  "kr": "채권 · NYLI MacKay Core Plus Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "HYBL": {
+  "name": "State Street Blackstone High Income ETF",
+  "cat": "High Yield Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal circumstances, the Sub-Adviser will invest the fund's assets primarily in U.S. dollar denominated high yield debt securities. High yield debt securities include high yield corporate bonds, senior loans and debt tranches of U.S. collateralized loan obligations (“CLOs”). The fund will inv",
+  "kr": "채권 · State Street Blackstone High Income ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IGIB": {
+  "name": "iShares 5-10 Year Investment Grade Corporate Bond ETF",
+  "cat": "Corporate Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index, and it will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the index. The fund will invest no more than 10%",
+  "kr": "채권 · iShares 5-10 Year Investment Grade Corporate Bond ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BBJP": {
+  "name": "JPMorgan BetaBuilders Japan ETF",
+  "cat": "Japan Stock",
+  "fam": "JPMorgan",
+  "sum": "The fund will invest at least 80% of its assets in securities included in the underlying index. The underlying index is a free float adjusted market capitalization weighted index which consists of stocks traded primarily on the Tokyo Stock Exchange or the Nagoya Stock Exchange. The fund may invest u",
+  "kr": "해외/글로벌 · JPMorgan BetaBuilders Japan ETF (Japan Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "RISR": {
+  "name": "FolioBeyond Alternative Income and Interest Rate Hedge ETF",
+  "cat": "Nontraditional Bond",
+  "fam": "FolioBeyond",
+  "sum": "The fund is an actively-managed exchange-traded fund (“ETF”) that seeks to generate attractive current income while providing protection against rising interest rates (i.e., an interest rate hedge). The fund invests primarily in interest-only mortgage-backed securities (“MBS IOs”) and U.S. Treasury ",
+  "kr": "채권 · FolioBeyond Alternative Income and Interest Rate Hedge ETF (Nontraditional Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "PRFZ": {
+  "name": "Invesco RAFI US 1500 Small-Mid ETF",
+  "cat": "Small Blend",
+  "fam": "Invesco",
+  "sum": "The underlying index selects and weights companies based on the following four fundamental measures of company size: book value plus intangibles, adjusted cash flow, adjusted sales and dividend plus buybacks. Under normal circumstances, at least 80% of the value of its net assets, plus the amount of",
+  "kr": "Invesco RAFI US 1500 Small-Mid ETF (Small Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "FUTY": {
+  "name": "Fidelity MSCI Utilities Index ETF",
+  "cat": "Utilities",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Utilities 25/50 Index, which represents the performance of the utilities sector in the U.S. equity market. It may or may not hold all of the securities in th",
+  "kr": "업종/테마 · Fidelity MSCI Utilities Index ETF (Utilities)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "IGEB": {
+  "name": "iShares Investment Grade Systematic Bond ETF",
+  "cat": "Corporate Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the fund track the underlying index. T",
+  "kr": "채권 · iShares Investment Grade Systematic Bond ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "CGHM": {
+  "name": "Capital Group Municipal High-Income ETF",
+  "cat": "High Yield Muni",
+  "fam": "Capital Group",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its assets in, or derive at least 80% of its income from, securities that are exempt from regular federal income tax. The fund invests at least 60% of its portfolio in debt securities rated BBB+ or below or Baa1 or below by Nationally ",
+  "kr": "채권 · Capital Group Municipal High-Income ETF (High Yield Muni)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "MGNR": {
+  "name": "American Beacon GLG Natural Resources ETF",
+  "cat": "Natural Resources",
+  "fam": "American Beacon",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in equity securities of companies primarily engaged in natural resources and natural resources-related businesses.",
+  "kr": "American Beacon GLG Natural Resources ETF (Natural Resources)",
+  "src": "rule",
+  "tags": []
  }
 }
