@@ -10828,7 +10828,14 @@
  "LEMB": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ],
+  "name": "iShares J.P. Morgan EM Local Currency Bond ETF",
+  "cat": "Emerging-Markets Local-Currency Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that BFA believes will help the fund track the underlying index. The index"
  },
  "IOO": {
   "kr": "이름 조회 실패",
@@ -10837,6 +10844,143 @@
  },
  "RECS": {
   "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "QLC": {
+  "name": "Northern Trust US Quality Large Cap ETF",
+  "cat": "Large Blend",
+  "fam": "Northern Trust",
+  "sum": "The underlying index is designed to reflect the performance of a selection of companies that, in aggregate, possess greater exposure to quality, value and momentum factors relative to a universe of publicly-traded U.S. large-capitalization equity securities. The fund generally will invest under norm",
+  "kr": "Northern Trust US Quality Large Cap ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "FFUT": {
+  "name": "Fidelity Managed Futures ETF",
+  "cat": "Systematic Trend",
+  "fam": "Fidelity Investments",
+  "sum": "The und advisor seeks to achieve the fund's investment objective by pursuing a strategy intended to capture the persistence of price trends observed across equity, fixed income, currency and commodity markets. The fund's investment strategy utilizes a combination of equity, fixed income, currency an",
+  "kr": "Fidelity Managed Futures ETF (Systematic Trend)",
+  "src": "rule",
+  "tags": []
+ },
+ "IGOV": {
+  "name": "iShares International Treasury Bond ETF",
+  "cat": "Global Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the underlying index and will invest at least 90% of its assets in fixed income securities of the types included in the underlying index. The underlying index measures the performance of fixed-rate, local currency, invest",
+  "kr": "채권·해외/글로벌 · iShares International Treasury Bond ETF (Global Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "BUYW": {
+  "name": "Main Buywrite ETF",
+  "cat": "Derivative Income",
+  "fam": "Main Management ETFs",
+  "sum": "The fund invests in domestic and international exchange-traded funds (ETFs) to provide investors with sustained exposure to domestic and foreign equity markets over time. The fund also uses the Adviser’s “BuyWrite” strategy, an investment strategy of writing (selling) call options on a security owne",
+  "kr": "커버드콜/옵션수익·배당/인컴 · Main Buywrite ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴"
+  ]
+ },
+ "FTMU": {
+  "name": "Franklin Municipal Income ETF",
+  "cat": "Muni National Long",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "The fund invests mainly in bonds that pay interest that is exempt from federal income tax (but that may be subject to federal alternative minimum tax (AMT)), which are investment-grade in quality, and have intermediate- to long-term maturities (i.e., three years or longer). It invests at least 80% o",
+  "kr": "채권 · Franklin Municipal Income ETF (Muni National Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FHLC": {
+  "name": "Fidelity MSCI Health Care Index ETF",
+  "cat": "Health",
+  "fam": "Fidelity Investments",
+  "sum": "The fund invests at least 80% of assets in securities included in the fund's underlying index. The fund's underlying index is the MSCI USA IMI Health Care 25/50 Index, which represents the performance of the health care sector in the U.S. equity market. It may or may not hold all of the securities i",
+  "kr": "업종/테마 · Fidelity MSCI Health Care Index ETF (Health)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "VIG": {
+  "name": "Vanguard Dividend Appreciation Index Fund ETF Shares",
+  "cat": "Large Blend",
+  "fam": "Vanguard",
+  "sum": "The adviser employs an indexing investment approach designed to track the performance of the index, which consists of common stocks of companies that have a record of increasing dividends over time. The adviser attempts to replicate the target index by investing all, or substantially all, of its ass",
+  "kr": "배당/인컴 · Vanguard Dividend Appreciation Index Fund ETF Shares (Large Blend)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "DGRW": {
+  "name": "WisdomTree U.S. Quality Dividend Growth Fund",
+  "cat": "Large Blend",
+  "fam": "WisdomTree",
+  "sum": "The fund invests, under normal circumstances, at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index and/or investments that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index",
+  "kr": "배당/인컴 · WisdomTree U.S. Quality Dividend Growth Fund (Large Blend)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "TAXF": {
+  "name": "American Century Diversified Municipal Bond ETF",
+  "cat": "Muni National Interm",
+  "fam": "American Century Investments",
+  "sum": "The fund invests in municipal and other debt securities. Under normal market conditions, the portfolio managers invest at least 80% of the fund's net assets, plus borrowings for investment purposes, in municipal securities with interest payments exempt from federal income tax. The fund principally i",
+  "kr": "채권 · American Century Diversified Municipal Bond ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IBMS": {
+  "name": "iShares iBonds Dec 2030 Term Mu",
+  "cat": "Muni Target Maturity",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the index which is a market-value-weighted index that seeks to measure the performance of investment-grade (as determined by S&P Dow Jones Indices LLC, tax-exempt, U.S. municipal bonds, reducing callable bonds before 2030, and only including non-call",
+  "kr": "채권 · iShares iBonds Dec 2030 Term Mu (Muni Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "GVI": {
+  "name": "iShares Intermediate Government/Credit Bond ETF",
+  "cat": "Short-Term Bond",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index, and it will invest at least 90% of its assets in fixed income securities of the types included in the index that the advisor believes will help the fund track the index. The index measures the performance of U.",
+  "kr": "단기채/현금성 · iShares Intermediate Government/Credit Bond ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "ESML": {
+  "name": "iShares ESG Aware MSCI USA Small-Cap ETF",
+  "cat": "Small Blend",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 90% of its assets in the component securities of the underlying index and may invest up to 10% of its assets in certain futures, options and swap contracts, cash and cash equivalents. The underlying index is an optimized equity index that is designed to produc",
+  "kr": "iShares ESG Aware MSCI USA Small-Cap ETF (Small Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "PSK": {
+  "name": "State Street SPDR ICE Preferred Securities ETF",
+  "cat": "Preferred Stock",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to measure the performance of non-convertible preferred stock and securities tha",
+  "kr": "State Street SPDR ICE Preferred Securities ETF (Preferred Stock)",
   "src": "rule",
   "tags": []
  }
