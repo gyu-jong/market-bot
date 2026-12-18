@@ -10824,5 +10824,20 @@
   "kr": "American Beacon GLG Natural Resources ETF (Natural Resources)",
   "src": "rule",
   "tags": []
+ },
+ "LEMB": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "IOO": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "RECS": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
  }
 }
