@@ -11079,5 +11079,146 @@
   "tags": [
    "해외/글로벌"
   ]
+ },
+ "NBCM": {
+  "name": "Neuberger Commodity Strategy ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "Neuberger Berman Group LLC",
+  "sum": "The fund seeks to achieve its goal by investing under normal circumstances in commodity-linked derivative instruments and fixed income instruments. Commodities are assets such as oil, natural gas, agricultural products or metals. The fund’s fixed income investments will be primarily in investment gr",
+  "kr": "원자재 · Neuberger Commodity Strategy ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "EUAD": {
+  "name": "Select STOXX Europe Aerospace & Defense ETF",
+  "cat": "Industrials",
+  "fam": "Select Funds",
+  "sum": "The fund invests at least 80% of its total assets in the component securities of the index. The index is designed to track the performance of a portfolio of the common stock of companies based in Europe whose primary business is the manufacture, service, supply and distribution of civil and military",
+  "kr": "업종/테마·해외/글로벌 · Select STOXX Europe Aerospace & Defense ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "MORT": {
+  "name": "VanEck Mortgage REIT Income ETF",
+  "cat": "Real Estate",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The Mortgage REITs Index may include small-, medium- and large-capitalization companies. The fund is non-diversified.",
+  "kr": "배당/인컴·업종/테마 · VanEck Mortgage REIT Income ETF (Real Estate)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "업종/테마"
+  ]
+ },
+ "FNGS": {
+  "name": "MicroSectors FANG+ ETN",
+  "cat": "Technology",
+  "fam": "BMO Capital Markets",
+  "sum": "The index is an equal-dollar weighted index designed to represent a segment of the technology and consumer discretionary sectors consisting of highly-traded growth stocks of technology and tech-enabled companies. The notes are unsecured and unsubordinated obligations of Bank of Montreal. Each note w",
+  "kr": "업종/테마 · MicroSectors FANG+ ETN (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PXF": {
+  "name": "Invesco RAFI Developed Markets ex-U.S. ETF",
+  "cat": "Foreign Large Value",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 90% of its total assets in the securities that comprise the underlying index. The index provider compiles, maintains and calculates the new underlying index, which is comprised of approximately 1,000 common stocks and is designed to track the performance of th",
+  "kr": "Invesco RAFI Developed Markets ex-U.S. ETF (Foreign Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "ORR": {
+  "name": "Militia Long/Short Equity ETF",
+  "cat": "Long-Short Equity",
+  "fam": "Militia Investments, LLC",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing in both long and short positions in equity securities or ETFs that Militia Investments, LLC, the sub-adviser to the fund (the “Sub-Adviser”), believes offer the potential for capi",
+  "kr": "Militia Long/Short Equity ETF (Long-Short Equity)",
+  "src": "rule",
+  "tags": []
+ },
+ "VTEL": {
+  "name": "Vanguard Long-Term Tax-Exempt Bond ETF Shares",
+  "cat": "Muni National Long",
+  "fam": "Vanguard",
+  "sum": "The index tracks the performance of a benchmark index that measures the investment-grade segment of the U.S. municipal bond market with remaining maturities greater than ten years. The fund invests at least 80% of the fund's assets will be invested in securities held in the index. The fund is non-di",
+  "kr": "채권 · Vanguard Long-Term Tax-Exempt Bond ETF Shares (Muni National Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "BUFZ": {
+  "name": "FT Vest Laddered Moderate Buffer ETF",
+  "cat": "Defined Outcome",
+  "fam": "First Trust",
+  "sum": "The fund seeks to achieve its investment objective by providing investors with U.S. large-cap equity market exposure while attempting to limit downside risk through a laddered portfolio of twelve FT Vest U.S. Equity Moderate Buffer ETFs. The term \"laddered portfolio\" refers to its investment in mult",
+  "kr": "FT Vest Laddered Moderate Buffer ETF (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "WTPI": {
+  "name": "WisdomTree Equity Premium Income Fund",
+  "cat": "Derivative Income",
+  "fam": "WisdomTree",
+  "sum": "The Advisor intends to implement its principal investment strategies primarily through the use of put options on the S&P 500® Index in place of put options of the SPDR S&P 500® ETF. The index tracks the value of a cash-secured (i.e., collateralized) put option sales strategy, which consists of (1) s",
+  "kr": "커버드콜/옵션수익·배당/인컴 · WisdomTree Equity Premium Income Fund (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴"
+  ]
+ },
+ "DFSB": {
+  "name": "Dimensional Global Sustainability Fixed Income ETF",
+  "cat": "Global Bond-USD Hedged",
+  "fam": "Dimensional Fund Advisors",
+  "sum": "The fund invests in a broad portfolio of investment grade debt securities (e.g., rated AAA to BBB- by S&P or Fitch or Aaa to Baa3 by Moody’s of U.S. and non-U.S. corporate and government issuers, including mortgage-backed securities, while excluding or underweighting securities of corporate and cert",
+  "kr": "채권·해외/글로벌 · Dimensional Global Sustainability Fixed Income ETF (Global Bond-USD Hedged)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ]
+ },
+ "TIPX": {
+  "name": "State Street SPDR Bloomberg 1-10 Year TIPS ETF",
+  "cat": "Short-Term Inflation-Protected Bond",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets in the securities comprising the index it seeks to track. The index is designed to measure the performance of the inflation protected public obligations of the U.S. Treasury commonly known as “TIPS” that have a remai",
+  "kr": "단기채/현금성 · State Street SPDR Bloomberg 1-10 Year TIPS ETF (Short-Term Inflation-Protected Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "NYF": {
+  "name": "iShares New York Muni Bond ETF",
+  "cat": "Muni New York Long",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index, and it will invest at least 90% of its assets in fixed income securities of the types included in the index that BFA believes will help it track the index. The index includes a 5% weighting to U.S. dollar denom",
+  "kr": "채권 · iShares New York Muni Bond ETF (Muni New York Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "VUSB": {
+  "name": "Vanguard Ultra-Short Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Vanguard",
+  "sum": "The fund employs an active management approach, investing in a diversified portfolio of high-quality and, to a lesser extent, medium-quality bonds. It is expected to maintain a dollar-weighted average maturity of 0 to 2 years. Under normal circumstances, the fund will invest at least 80% of its asse",
+  "kr": "단기채/현금성 · Vanguard Ultra-Short Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
  }
 }
