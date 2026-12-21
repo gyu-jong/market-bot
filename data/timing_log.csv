@@ -560,3 +560,4 @@ date,slot,lead_min,trigger,mode,start_delay_min,build_sec,done_at,late_min
 2026-12-21,0630,0,dispatch,sent,1,189,06:34:15,4
 2026-12-21,0800,0,dispatch,sent,1,203,08:04:40,5
 2026-12-21,0830,0,dispatch,sent,1,193,08:34:21,4
+2026-12-21,0930,0,dispatch,sent,1,237,09:35:05,5
