@@ -10983,5 +10983,101 @@
   "kr": "State Street SPDR ICE Preferred Securities ETF (Preferred Stock)",
   "src": "rule",
   "tags": []
+ },
+ "SHLD": {
+  "name": "Global X Defense Tech ETF",
+  "cat": "Industrials",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its net assets, plus borrowings for investment purposes (if any), in the securities of the Global X Defense Tech Index, which may include common stocks, American Depositary Receipts (\"ADRs\") and Global Depositary Receipts (\"GDRs\") based on the securities in the under",
+  "kr": "업종/테마·해외/글로벌 · Global X Defense Tech ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "IDEF": {
+  "name": "iShares Defense Industrials Active ETF",
+  "cat": "Industrials",
+  "fam": "BlackRock",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets plus any borrowings for investment purposes in equity securities issued by U.S. and non-U.S. defense and related industrials companies and technology companies and in derivatives that provide investment exposure to the s",
+  "kr": "업종/테마 · iShares Defense Industrials Active ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "TAXI": {
+  "name": "Northern Trust Intermediate Tax-Exempt Bond ETF",
+  "cat": "Muni National Interm",
+  "fam": "Northern Trust",
+  "sum": "The underlying index is designed to measure the performance of the investment-grade segment of the U.S. municipal bond market with maturities of less than 15 years as determined by ICE Data Indices, LLC, the index provider. Under normal circumstances, the fund will invest at least 80% of its net ass",
+  "kr": "채권 · Northern Trust Intermediate Tax-Exempt Bond ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "XQQI": {
+  "name": "NEOS Boosted Nasdaq-100 High Income ETF",
+  "cat": "Derivative Income",
+  "fam": "Neos Funds",
+  "sum": "The fund is an actively-managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing in a portfolio of stocks that make up the Nasdaq-100® Index (the “Nasdaq-100®” or the “Reference Index”) and utilizing a call options strategy to provide high monthly income, whic",
+  "kr": "배당/인컴 · NEOS Boosted Nasdaq-100 High Income ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "PFFA": {
+  "name": "Virtus InfraCap U.S. Preferred Stock ETF",
+  "cat": "Preferred Stock",
+  "fam": "Virtus",
+  "sum": "Under normal market conditions, the fund will invest not less than 80% of its net assets (plus the amount of any borrowings for investment purposes) in U.S. preferred stock, and in derivatives and other instruments that have economic characteristics similar to such investments. The Sub-Adviser activ",
+  "kr": "Virtus InfraCap U.S. Preferred Stock ETF (Preferred Stock)",
+  "src": "rule",
+  "tags": []
+ },
+ "OMAH": {
+  "name": "VistaShares Target 15 Berkshire Select Income ETF",
+  "fam": "VistaShares Advisors LLC",
+  "sum": "The fund’s strategy involves two components: (1) investing in a portfolio of equity securities based on the Solactive VistaShares Berkshire Select Index (the “Equity Strategy”); and (2) generating income through an options portfolio (the “Options Strategies”). The fund is non-diversified.",
+  "kr": "배당/인컴 · VistaShares Target 15 Berkshire Select Income ETF",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "TTEQ": {
+  "name": "T. Rowe Price Technology ETF",
+  "cat": "Technology",
+  "fam": "T. Rowe Price",
+  "sum": "The fund normally invests at least 80% of its net assets (plus borrowings for investments purposes) in securities of companies that the Advisor expects to generate a majority of their revenue from technology or enablement through technology. The fund's managers consider technology enabled companies ",
+  "kr": "업종/테마 · T. Rowe Price Technology ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "BSCT": {
+  "name": "Invesco BulletShares 2029 Corporate Bond ETF",
+  "cat": "Target Maturity",
+  "fam": "Invesco",
+  "sum": "The fund generally will invest at least 80% of its total assets in securities that comprise the underlying index. The underlying index seeks to measure the performance of a portfolio of U.S. dollar-denominated investment grade corporate bonds with maturities or, in some cases, \"effective maturities\"",
+  "kr": "채권 · Invesco BulletShares 2029 Corporate Bond ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "LIT": {
+  "name": "Global X Lithium & Battery Tech ETF",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index and in American Depositary Receipts (\"ADRs\") and Global Depositary Receipts (\"GDRs\") based on the securities in the underlying index. The underlying index is designed to measure broad-based equity market perf",
+  "kr": "해외/글로벌 · Global X Lithium & Battery Tech ETF",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
  }
 }
