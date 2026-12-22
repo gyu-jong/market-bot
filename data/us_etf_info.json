@@ -11325,5 +11325,53 @@
   "tags": [
    "원자재"
   ]
+ },
+ "IJJ": {
+  "name": "iShares S&P Mid-Cap 400 Value ETF",
+  "cat": "Mid-Cap Value",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the S&P MidCap 400 Value IndexTM (the “underlying index”), which measures the performance of the mid-capitalization value sector of the U.S. equity market. It is a subset of the S&P MidCap 400® (the “Parent Index”) and consists of those stocks in the",
+  "kr": "iShares S&P Mid-Cap 400 Value ETF (Mid-Cap Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "TBIT": {
+  "name": "21Shares Bitcoin ETF",
+  "kr": "암호화폐 · 21Shares Bitcoin ETF",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "MUB": {
+  "name": "iShares National Muni Bond ETF",
+  "cat": "Muni National Interm",
+  "fam": "iShares",
+  "sum": "The underlying index includes municipal bonds, the interest of which is exempt from Federal income taxes and not subject to alternative minimum tax. The fund will invest at least 80% of its assets in the component securities of the underlying index and it will invest at least 90% of its assets in fi",
+  "kr": "채권 · iShares National Muni Bond ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "ESGE": {
+  "name": "iShares ESG Aware MSCI EM ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 90% of its assets in the component securities of the underlying index and in investments that have economic characteristics that are substantially identical to the component securities of the underlying index. The index is an optimized equity index designed to",
+  "kr": "해외/글로벌 · iShares ESG Aware MSCI EM ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "BTAL": {
+  "name": "AGF U.S. Market Neutral Anti-Beta Fund",
+  "cat": "Equity Market Neutral",
+  "fam": "AGF Investments LLC",
+  "sum": "In seeking to achieve its investment objective, the fund will invest primarily in long positions in low beta U.S. equities and short positions in high beta U.S. equities on a dollar neutral basis, within sectors. Based on mathematical assumptions derived from the long-term historical performance of ",
+  "kr": "AGF U.S. Market Neutral Anti-Beta Fund (Equity Market Neutral)",
+  "src": "rule",
+  "tags": []
  }
 }
