@@ -11220,5 +11220,110 @@
   "tags": [
    "단기채/현금성"
   ]
+ },
+ "MPG": {
+  "name": "Leverage Shares 2X Long MP Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of MP, consistent with the fund’s investment objective",
+  "kr": "레버리지 · Leverage Shares 2X Long MP Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "LABX": {
+  "name": "Tradr 2X Long ALAB Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of ALAB. The Advisor attempts to consistently apply leverage to increase the fund’s exposure to 200% of ALAB, and expects to reb",
+  "kr": "레버리지 · Tradr 2X Long ALAB Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "KEI": {
+  "name": "Kayne Energy Equity ETF",
+  "kr": "업종/테마 · Kayne Energy Equity ETF",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PULS": {
+  "name": "PGIM Ultra Short Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "PGIM",
+  "sum": "The fund invests primarily in a portfolio of investment grade, U.S. dollar denominated short-term fixed, variable and floating rate debt instruments. Under normal market conditions, it invests at least 80% of its investable assets in bonds with varying maturities. Although the fund may invest in ins",
+  "kr": "단기채/현금성 · PGIM Ultra Short Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "NEBX": {
+  "name": "Tradr 2X Long NBIS Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of NBIS. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long NBIS Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "VXUS": {
+  "name": "Vanguard Total International Stock Index Fund ETF Shares",
+  "cat": "Foreign Large Blend",
+  "fam": "Vanguard",
+  "sum": "The manager employs an indexing investment approach designed to track the performance of the FTSE Global All Cap ex US Index, a float-adjusted market-capitalization-weighted index designed to measure equity market performance of companies located in developed and emerging markets, excluding the Unit",
+  "kr": "해외/글로벌 · Vanguard Total International Stock Index Fund ETF Shares (Foreign Large Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FEMR": {
+  "name": "Fidelity Enhanced Emerging Markets ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Fidelity Investments",
+  "sum": "Normally investing at least 80% of assets in securities of issuers and in depositary receipts representing securities of issuers in emerging markets and other investments that are tied economically to emerging markets. Emerging markets include countries that have an emerging stock market as defined ",
+  "kr": "해외/글로벌 · Fidelity Enhanced Emerging Markets ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "VNQI": {
+  "name": "Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares",
+  "cat": "Global Real Estate",
+  "fam": "Vanguard",
+  "sum": "The fund employs an indexing investment approach designed to track the performance of the index, a float-adjusted, market-capitalization-weighted index that measures the equity market performance of international real estate stocks in both developed and emerging markets. The index is composed of sto",
+  "kr": "업종/테마·해외/글로벌 · Vanguard Global ex-U.S. Real Estate Index Fund ETF Shares (Global Real Estate)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "QDEC": {
+  "name": "FT Vest Nasdaq-100 Buffer ETF – December",
+  "cat": "Defined Outcome",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund will invest substantially all of its assets in FLexible EXchange® Options (\"FLEX Options\") that reference the price performance of the Invesco QQQ TrustSM, Series 1 (the \"Underlying ETF\"). FLEX Options are customized equity or index option contracts that trad",
+  "kr": "FT Vest Nasdaq-100 Buffer ETF – December (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "REMX": {
+  "name": "VanEck Rare Earth and Strategic Metals ETF",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes companies primarily engaged in a variety of activities that are related to the producing, refining and recycling of rare earth and strategic metals and minerals. It i",
+  "kr": "원자재 · VanEck Rare Earth and Strategic Metals ETF",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
  }
 }
