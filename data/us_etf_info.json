@@ -10840,7 +10840,13 @@
  "IOO": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "해외/글로벌"
+  ],
+  "name": "iShares Global 100 ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "iShares",
+  "sum": "The fund generally invests at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index and may invest up to 20% of its assets in certain futur"
  },
  "RECS": {
   "kr": "이름 조회 실패",
@@ -11373,5 +11379,50 @@
   "kr": "AGF U.S. Market Neutral Anti-Beta Fund (Equity Market Neutral)",
   "src": "rule",
   "tags": []
+ },
+ "IHI": {
+  "name": "iShares U.S. Medical Devices ETF",
+  "cat": "Health",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the Dow Jones U.S. Select Medical Equipment Index, which measures the performance of the medical equipment sector of the U.S. equity market, as defined by S&P Dow Jones Indices LLC. The index includes medical equipment companies, including manufactur",
+  "kr": "업종/테마 · iShares U.S. Medical Devices ETF (Health)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "HYGV": {
+  "name": "Northern Trust High Yield Value-Scored Bond ETF",
+  "cat": "High Yield Bond",
+  "fam": "Northern Trust",
+  "sum": "The underlying index is designed to reflect the performance of a diversified universe of high yield, U.S.-dollar denominated bonds of companies exhibiting favorable fundamental qualities, market valuations and liquidity, as defined by NTI’s proprietary scoring models. The fund generally will invest ",
+  "kr": "채권 · Northern Trust High Yield Value-Scored Bond ETF (High Yield Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "PAVE": {
+  "name": "Global X U.S. Infrastructure Development ETF",
+  "cat": "Infrastructure",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index. The underlying index is designed to measure the performance of U.S. listed companies that provide exposure to domestic infrastructure development, including companies involved in construction and engineering",
+  "kr": "해외/글로벌 · Global X U.S. Infrastructure Development ETF (Infrastructure)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "GMUB": {
+  "name": "Goldman Sachs Municipal Income ETF",
+  "cat": "Muni National Interm",
+  "fam": "Goldman Sachs",
+  "sum": "The fund invests, under normal circumstances, at least 80% of its net assets plus any borrowings for investment purposes in fixed income securities issued by or on behalf of states, territories and possessions of the United States and the political subdivisions, agencies and instrumentalities thereo",
+  "kr": "채권·원자재 · Goldman Sachs Municipal Income ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "원자재"
+  ]
  }
 }
