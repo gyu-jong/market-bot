@@ -11424,5 +11424,16 @@
    "채권",
    "원자재"
   ]
+ },
+ "FRDM": {
+  "name": "Freedom 100 Emerging Markets ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Life + Liberty Investments, LLC",
+  "sum": "Under normal circumstances, at least 80% of the fund's total assets (exclusive of collateral held from securities lending) will be invested in the component securities of the index or in depositary receipts representing such component securities. The index is designed to track the performance of a p",
+  "kr": "해외/글로벌 · Freedom 100 Emerging Markets ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
  }
 }
