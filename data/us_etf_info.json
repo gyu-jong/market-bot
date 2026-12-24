@@ -4826,7 +4826,14 @@
  "TDIV": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "배당/인컴",
+   "업종/테마"
+  ],
+  "name": "First Trust NASDAQ Technology Dividend Index Fund",
+  "cat": "Technology",
+  "fam": "First Trust",
+  "sum": "The fund will normally invest at least 90% of its net assets (including investment borrowings) in the common stocks and depositary receipts that comprise the index. The index is owned and was developed by Nasdaq, Inc. (the \"index provider\"). The index includes up to 100 technology and telecommunicat"
  },
  "LABU": {
   "kr": "이름 조회 실패",
@@ -11431,6 +11438,28 @@
   "fam": "Life + Liberty Investments, LLC",
   "sum": "Under normal circumstances, at least 80% of the fund's total assets (exclusive of collateral held from securities lending) will be invested in the component securities of the index or in depositary receipts representing such component securities. The index is designed to track the performance of a p",
   "kr": "해외/글로벌 · Freedom 100 Emerging Markets ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "HEDJ": {
+  "name": "WisdomTree Europe Hedged Equity Fund",
+  "cat": "Europe Stock",
+  "fam": "WisdomTree",
+  "sum": "The fund invests at least 80% of its net assets, plus any borrowings for investment purposes, in constituents of the index that have economic characteristics that are substantially similar to the economic characteristics of such constituents. The index is concentrated in the securities of companies ",
+  "kr": "해외/글로벌 · WisdomTree Europe Hedged Equity Fund (Europe Stock)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "PFFD": {
+  "name": "Global X U.S. Preferred ETF",
+  "cat": "Preferred Stock",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of its underlying index. It also invests at least 80% of its total assets in preferred securities that are domiciled in, principally traded in or whose revenues are primarily from the U.S. The underlying index is designed to track t",
+  "kr": "해외/글로벌 · Global X U.S. Preferred ETF (Preferred Stock)",
   "src": "rule",
   "tags": [
    "해외/글로벌"
