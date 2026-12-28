@@ -11464,5 +11464,51 @@
   "tags": [
    "해외/글로벌"
   ]
+ },
+ "SDS": {
+  "name": "ProShares UltraShort S&P500",
+  "cat": "Trading--Inverse Equity",
+  "fam": "ProShares",
+  "sum": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performance of 500 of the largest companies listed and domiciled in the U.S. Under normal circumstances, the ",
+  "kr": "레버리지·인버스 · ProShares UltraShort S&P500 (Trading--Inverse Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "IWMI": {
+  "name": "NEOS Russell 2000 High Income ETF",
+  "cat": "Derivative Income",
+  "fam": "Neos Funds",
+  "sum": "The fund is an actively-managed ETF that seeks to achieve its investment objective by (i) investing in one or more ETFs that seeks to track the Russell 2000® Index, a portfolio of stocks that make up the Russell 2000® Index, or a combination thereof; and (ii) utilizing a call options strategy to pro",
+  "kr": "배당/인컴 · NEOS Russell 2000 High Income ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "MUNY": {
+  "name": "Vanguard New York Tax-Exempt Bond ETF Shares",
+  "cat": "Muni New York Intermediate",
+  "fam": "Vanguard",
+  "sum": "The Target Index includes municipal bonds issued in the state of New York, primarily those issued by New York state or local governments or agencies whose interest payments are exempt from U.S. federal income taxes (including the federal alternative minimum tax (AMT)) and New York state income taxes",
+  "kr": "채권 · Vanguard New York Tax-Exempt Bond ETF Shares (Muni New York Intermediate)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "TLTW": {
+  "name": "iShares 20+ Year Treasury Bond Buywrite Strategy ETF",
+  "cat": "Long Government",
+  "fam": "iShares",
+  "sum": "The fund will seek to write call options up to (but not exceeding) the full amount of shares of the underlying fund held in the fund (i.e., the short position in the call option is offset, or “covered,” by the long position the fund holds in shares of the underlying fund).",
+  "kr": "채권·커버드콜/옵션수익 · iShares 20+ Year Treasury Bond Buywrite Strategy ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "커버드콜/옵션수익"
+  ]
  }
 }
