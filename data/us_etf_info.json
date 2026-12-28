@@ -11510,5 +11510,92 @@
    "채권",
    "커버드콜/옵션수익"
   ]
+ },
+ "SVXY": {
+  "name": "ProShares Short VIX Short-Term Futures ETF",
+  "cat": "Trading--Miscellaneous",
+  "fam": "ProShares",
+  "sum": "The index seeks to offer exposure to market volatility through publicly traded futures markets and is designed to measure the implied volatility of the S&P 500 over 30 days in the future.",
+  "kr": "인버스·단기채/현금성 · ProShares Short VIX Short-Term Futures ETF (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "인버스",
+   "단기채/현금성"
+  ]
+ },
+ "GUNR": {
+  "name": "Northern Trust Morningstar Global Upstream Natural Resources ETF",
+  "cat": "Natural Resources",
+  "fam": "Northern Trust",
+  "sum": "The index is designed to the performance of a selection of equity securities that are traded in or are issued by companies classified as developed or emerging markets, as determined by the index provider pursuant to its index methodology. The fund will invest at least 80% of its total assets (exclus",
+  "kr": "해외/글로벌 · Northern Trust Morningstar Global Upstream Natural Resources ETF (Natural Resources)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "TFI": {
+  "name": "State Street SPDR Nuveen ICE Municipal Bond ETF",
+  "cat": "Muni National Long",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index is designed to track the performance of U.S. dollar denominated investment grade tax-exempt ",
+  "kr": "채권 · State Street SPDR Nuveen ICE Municipal Bond ETF (Muni National Long)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "HTRB": {
+  "name": "Hartford Total Return Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "Hartford Mutual Funds",
+  "sum": "The fund invests at least 80% of its net assets in bonds that the sub-adviser considers to be attractive from a total return perspective along with current income. It may invest up to 20% of its net assets in securities rated below investment grade (also known as \"junk bonds\"). The fund may invest u",
+  "kr": "채권 · Hartford Total Return Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "HIMU": {
+  "name": "iShares High Yield Muni Active ETF",
+  "cat": "High Yield Muni",
+  "fam": "iShares",
+  "sum": "Under normal circumstances, the fund seeks to achieve its objective by investing at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in municipal bonds.",
+  "kr": "배당/인컴 · iShares High Yield Muni Active ETF (High Yield Muni)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "MMIT": {
+  "name": "NYLI MacKay Muni Intermediate ETF",
+  "cat": "Muni National Interm",
+  "fam": "New York Life Investment Management LLC",
+  "sum": "The fund will, under normal circumstances, invest at least 80% of its assets (net assets plus the amount of any borrowings for investment purposes) in debt securities whose interest is, in the opinion of bond counsel for the issuer at the time of issuance, exempt from federal income tax (“Municipal ",
+  "kr": "NYLI MacKay Muni Intermediate ETF (Muni National Interm)",
+  "src": "rule",
+  "tags": []
+ },
+ "PFXF": {
+  "name": "VanEck Preferred Securities ex Financials ETF",
+  "cat": "Preferred Stock",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is comprised of U.S. exchange-listed hybrid debt, preferred stock and convertible preferred stock issued by non-financial corporations. The fund is non-diversified.",
+  "kr": "업종/테마 · VanEck Preferred Securities ex Financials ETF (Preferred Stock)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "VTES": {
+  "name": "Vanguard Short-Term Tax-Exempt Bond ETF Shares",
+  "cat": "Muni National Short",
+  "fam": "Vanguard",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in the bonds that make up the Target Index. The Target Index includes municipal bonds issued primarily by states, local governments, and agencies whose interest is ",
+  "kr": "단기채/현금성 · Vanguard Short-Term Tax-Exempt Bond ETF Shares (Muni National Short)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
  }
 }
