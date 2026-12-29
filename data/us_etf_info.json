@@ -11597,5 +11597,80 @@
   "tags": [
    "단기채/현금성"
   ]
+ },
+ "TAXS": {
+  "name": "Northern Trust Short-Term Tax-Exempt Bond ETF",
+  "cat": "Muni National Short",
+  "fam": "Northern Trust",
+  "sum": "The underlying index is designed to measure the performance of the investment-grade segment of the U.S. municipal bond market with maturities of less than five years as determined by ICE Data Indices, LLC, the index provider. Under normal circumstances, the fund will invest at least 80% of its net a",
+  "kr": "단기채/현금성 · Northern Trust Short-Term Tax-Exempt Bond ETF (Muni National Short)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "URA": {
+  "name": "Global X Uranium ETF",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index and in American Depositary Receipts (\"ADRs\") and Global Depositary Receipts (\"GDRs\") based on the securities in the underlying index. The underlying index is designed to measure broad based equity market perf",
+  "kr": "원자재·해외/글로벌 · Global X Uranium ETF",
+  "src": "rule",
+  "tags": [
+   "원자재",
+   "해외/글로벌"
+  ]
+ },
+ "QDTE": {
+  "name": "Roundhill Nasdaq-100 0DTE Covered Call ETF Strategy ETF",
+  "cat": "Derivative Income",
+  "fam": "Roundhill Investments",
+  "sum": "The fund seeks to achieve its investment objectives using a “covered call” strategy that provides current income from option premiums on a weekly basis, while also providing exposure to the price return of the Nasdaq-100 Index. In effectuating its investment strategy, the fund will invest at least 8",
+  "kr": "커버드콜/옵션수익·배당/인컴 · Roundhill Nasdaq-100 0DTE Covered Call ETF Strategy ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴"
+  ]
+ },
+ "BIZD": {
+  "name": "VanEck BDC Income ETF",
+  "cat": "Financial",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund’s benchmark index and/or in investments or instruments that have investment exposure to securities that comprise its benchmark index. The BDC index is comprised of BDCs.",
+  "kr": "배당/인컴·업종/테마 · VanEck BDC Income ETF (Financial)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "업종/테마"
+  ]
+ },
+ "XLEI": {
+  "name": "State Street Energy Select Sector SPDR Premium Income ETF",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal circumstances, at least 80% of the fund's net assets (plus any borrowings for investment purposes) in a combination of securities of Energy companies (either directly or indirectly through an underlying ETF) and investments that produce premium income. Energy companies comprise companie",
+  "kr": "커버드콜/옵션수익·배당/인컴·업종/테마 · State Street Energy Select Sector SPDR Premium Income ETF",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익",
+   "배당/인컴",
+   "업종/테마"
+  ]
+ },
+ "NUKZ": {
+  "name": "Range Nuclear Renaissance ETF",
+  "fam": "Exchange Traded Concepts",
+  "sum": "The fund normally invests in securities comprising the index. The index is designed to track the performance of companies that are involved in the nuclear fuel and energy industry, particularly in the areas of (i) advanced reactors; (ii) utilities; (iii) construction and services; and/or (iv) fuel. ",
+  "kr": "Range Nuclear Renaissance ETF",
+  "src": "rule",
+  "tags": []
+ },
+ "JQUA": {
+  "name": "JPMorgan U.S. Quality Factor ETF",
+  "cat": "Large Blend",
+  "fam": "JPMorgan",
+  "sum": "The fund will invest at least 80% of its assets in securities included in the underlying index. \"Assets\" means net assets, plus the amount of borrowing for investment purposes. The underlying index is comprised of U.S. equity securities selected to represent quality factor characteristics.",
+  "kr": "JPMorgan U.S. Quality Factor ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
  }
 }
