@@ -11672,5 +11672,448 @@
   "kr": "JPMorgan U.S. Quality Factor ETF (Large Blend)",
   "src": "rule",
   "tags": []
+ },
+ "USGG": {
+  "name": "Leverage Shares 2X Long USAR Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund will enter into one or more swap agreements with major financial institutions for a specified period ranging from a day to more than one year whereby the fund and the financial institution will agree to exchange the return (or differentials in rates of return) earned or realized on an inves",
+  "kr": "레버리지 · Leverage Shares 2X Long USAR Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "CERY": {
+  "name": "State Street SPDR Bloomberg Enhanced Roll Yield Commodity Strategy No K-1 ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "State Street Investment Management",
+  "sum": "The index measures the performance of a diversified, liquid and cost-effective long exposure to the broad commodities market through synthetic positions in futures contracts, with no single commodity or sector dominating the index. Under normal market conditions, the fund generally invests substanti",
+  "kr": "배당/인컴·원자재 · State Street SPDR Bloomberg Enhanced Roll Yield Commodity Strategy No K-1 ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴",
+   "원자재"
+  ]
+ },
+ "COM": {
+  "name": "Direxion Auspice Broad Commodity Strategy ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "Direxion Funds",
+  "sum": "The index is a rules-based index that attempts to capture upward trends in the commodity markets while minimizing risk during downtrends by tracking a portfolio of commodity futures contracts. The index uses a quantitative methodology to track a diversified portfolio of 12 different commodity future",
+  "kr": "원자재 · Direxion Auspice Broad Commodity Strategy ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "UUUG": {
+  "name": "Leverage Shares 2X Long UUUU Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund will enter into one or more swap agreements with major financial institutions for a specified period ranging from a day to more than one year whereby the fund and the financial institution will agree to exchange the return (or differentials in rates of return) earned or realized on an inves",
+  "kr": "레버리지 · Leverage Shares 2X Long UUUU Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "PANG": {
+  "name": "Leverage Shares 2X Long PANW Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of PANW, consistent with the fund’s investment objective. The fund is non-diversif",
+  "kr": "레버리지 · Leverage Shares 2X Long PANW Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "XA": {
+  "name": "Corgi AI Cybersecurity ETF",
+  "cat": "Technology",
+  "fam": "Corgi Funds",
+  "sum": "The fund is an ETF that seeks to meet its objective by having Corgi Strategies, LLC (the \"adviser\") actively manage the fund and, under ordinary market conditions, invest at least 80% of its net assets (plus any borrowings for investment purposes) in a portfolio of companies materially involved in t",
+  "kr": "업종/테마 · Corgi AI Cybersecurity ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "SPAM": {
+  "name": "Themes Cybersecurity ETF",
+  "cat": "Technology",
+  "fam": "Themes ETF Trust",
+  "sum": "The index is designed to provide exposure to companies that have business operations in the cybersecurity industry. The fund will invest, under normal circumstances, at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in securities that comprise the index and i",
+  "kr": "업종/테마 · Themes Cybersecurity ETF (Technology)",
+  "src": "rule",
+  "tags": [
+   "업종/테마"
+  ]
+ },
+ "PSQO": {
+  "name": "Palmer Square Credit Opportunities ETF",
+  "cat": "Multisector Bond",
+  "fam": "Palmer Square Capital Management LLC",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in debt securities. The fund may invest in domestic and foreign debt securities of any maturity and credit quality, including securities rated below investment grade and unrated ",
+  "kr": "채권 · Palmer Square Credit Opportunities ETF (Multisector Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "USAX": {
+  "name": "Tradr 2X Long USAR Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "AXS",
+  "sum": "Under normal market circumstances, the fund will maintain at least 80% exposure to financial instruments that provide two times leveraged exposure to the daily performance of USAR. This may include USAR stock in addition to financial instruments. The fund is non-diversified.",
+  "kr": "레버리지 · Tradr 2X Long USAR Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "OKTG": {
+  "name": "Leverage Shares 2X Long OKTA Daily ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Themes ETF Trust",
+  "sum": "The fund is an actively managed ETF. The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the Underlying Security and financial instruments with economic characteristics that, in combination, provide 200% daily leveraged exposure to the price of OKTA, consiste",
+  "kr": "레버리지 · Leverage Shares 2X Long OKTA Daily ETF (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "BDRY": {
+  "name": "Breakwave Dry Bulk Shipping ETF",
+  "cat": "Miscellaneous Sector",
+  "fam": "Amplify ETFs",
+  "sum": "The fund seeks to achieve its investment objective by investing substantially all of its assets in the Freight Futures currently constituting the Benchmark Portfolio. The Benchmark Portfolio includes a combination of Capesize, Panamax and Supramax Freight Futures.",
+  "kr": "Breakwave Dry Bulk Shipping ETF (Miscellaneous Sector)",
+  "src": "rule",
+  "tags": []
+ },
+ "HXF": {
+  "name": "Mast HedgeIndex Managed Futures Strategy ETF",
+  "cat": "Systematic Trend",
+  "fam": "Mast Investments",
+  "sum": "The fund advisor seeks diverse exposure to macro trading opportunities such as significant price trends, both up and down, across asset classes, geographies and time horizons. The fund may take long and/or short positions in asset classes and Manteio Scalable Technologies LLC, the fund’s investment ",
+  "kr": "Mast HedgeIndex Managed Futures Strategy ETF (Systematic Trend)",
+  "src": "rule",
+  "tags": []
+ },
+ "NRR": {
+  "name": "Bitwise NEAR ETF",
+  "cat": "Digital Assets",
+  "fam": "Bitwise Investments",
+  "sum": "The Trust will stake a portion of its NEAR with the NEAR custodian. As consideration for participating in staking activities, the trust will receive a portion of the reward generated from such participation in the form of additional NEAR, which may be treated as income to the trust.",
+  "kr": "Bitwise NEAR ETF (Digital Assets)",
+  "src": "rule",
+  "tags": []
+ },
+ "DULL": {
+  "name": "MicroSectors Gold -3X Inverse Leveraged ETN",
+  "cat": "Trading--Inverse Commodities",
+  "fam": "BMO Capital Markets",
+  "sum": "The notes are designed to reflect a 3x leveraged inverse exposure to the inverse performance of the ETF on a daily basis. The notes are riskier than securities that have intermediate- or long-term investment objectives, and may not be suitable for investors who plan to hold them for a period other t",
+  "kr": "레버리지·인버스·원자재 · MicroSectors Gold -3X Inverse Leveraged ETN (Trading--Inverse Commodities)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스",
+   "원자재"
+  ]
+ },
+ "OILU": {
+  "name": "MicroSectorsTM Oil & Gas Exploration & Production 3X Leveraged ETNs",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "BMO Capital Markets",
+  "kr": "레버리지·원자재 · MicroSectorsTM Oil & Gas Exploration & Production 3X Leveraged ETNs (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "원자재"
+  ]
+ },
+ "CSCL": {
+  "name": "Direxion Daily CSCO Bull 2X Shares",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Direxion Funds",
+  "sum": "The fund, under normal circumstances, invests at least 80% of its net assets (plus any borrowings for investment purposes) in the securities of CSCO and financial instruments, such as swap agreements and options, that, in combination, provide 2X daily leveraged exposure to CSCO, consistent with the ",
+  "kr": "레버리지 · Direxion Daily CSCO Bull 2X Shares (Trading--Leveraged Equity)",
+  "src": "rule",
+  "tags": [
+   "레버리지"
+  ]
+ },
+ "KDEF": {
+  "name": "PLUS Korea Defense Industry Index ETF",
+  "cat": "Industrials",
+  "fam": "PLUS ETF",
+  "sum": "The fund normally invests in securities comprising the index. The index is designed to track the performance of South Korean companies that have demonstrated high relevance to defense (“Korea Defense Companies”). Under normal circumstances, the fund invests at least 80% of its net assets (plus the a",
+  "kr": "업종/테마·해외/글로벌 · PLUS Korea Defense Industry Index ETF (Industrials)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "COMB": {
+  "name": "GraniteShares Bloomberg Commodity Broad Strategy No K-1 ETF",
+  "cat": "Commodities Broad Basket",
+  "fam": "Graniteshares",
+  "sum": "The fund is an actively managed ETF that seeks to provide long-term capital appreciation, primarily through exposure to commodity futures markets. While the fund generally will seek exposure to the commodity futures markets included in the COMB Benchmark, it is not an index tracking ETF and will see",
+  "kr": "원자재 · GraniteShares Bloomberg Commodity Broad Strategy No K-1 ETF (Commodities Broad Basket)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "DWLD": {
+  "name": "Davis Select Worldwide ETF",
+  "cat": "Global Large-Stock Blend",
+  "fam": "Davis ETFs",
+  "sum": "The fund's investment adviser, uses the Davis Investment Discipline to invest the fund's portfolio principally in common stocks issued by both United States and foreign companies, including countries with developed or emerging markets. It will invest significantly in issuers (i) organized or located",
+  "kr": "해외/글로벌 · Davis Select Worldwide ETF (Global Large-Stock Blend)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "BTGD": {
+  "name": "STKd 100% Bitcoin & 100% Gold ETF",
+  "cat": "Digital Assets",
+  "fam": "Quantify Funds",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its net assets, plus borrowings for investment purposes, in securities and instruments that provide exposure to gold and bitcoin. For purposes of compliance with this investment policy, derivative contracts will be valued at their noti",
+  "kr": "암호화폐·원자재 · STKd 100% Bitcoin & 100% Gold ETF (Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐",
+   "원자재"
+  ]
+ },
+ "RSBT": {
+  "name": "Return Stacked Bonds & Managed Futures ETF",
+  "cat": "Multi-Asset Overlay",
+  "fam": "Return stacked ETFs",
+  "sum": "The fund is an actively-managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing in two complimentary investment strategies, a bond strategy and a managed futures strategy. The fund uses leverage to “stack” the total return of holdings in the fund’s bond strat",
+  "kr": "채권 · Return Stacked Bonds & Managed Futures ETF (Multi-Asset Overlay)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "THYP": {
+  "name": "21shares Hyperliquid Staking ETF",
+  "cat": "Digital Assets",
+  "fam": "21Shares US LLC",
+  "sum": "In seeking to achieve its investment objective, the Trust will hold HYPE. HYPE is a digital asset. Like all digital assets, buying, holding and selling HYPE is very different from buying, holding and selling more conventional investments like stocks and bonds. Stocks represent ownership in a company",
+  "kr": "21shares Hyperliquid Staking ETF (Digital Assets)",
+  "src": "rule",
+  "tags": []
+ },
+ "RSST": {
+  "name": "Return Stacked U.S. Stocks & Managed Futures ETF",
+  "cat": "Multi-Asset Overlay",
+  "fam": "Return stacked ETFs",
+  "sum": "The fund is an actively-managed exchange-traded fund (“ETF”) that seeks to achieve its investment objective by investing in two complimentary investment strategies, a U.S. Equity strategy and a Managed Futures strategy. Under normal circumstances, the fund will invest at least 80% of its net assets,",
+  "kr": "Return Stacked U.S. Stocks & Managed Futures ETF (Multi-Asset Overlay)",
+  "src": "rule",
+  "tags": []
+ },
+ "HAKY": {
+  "name": "Amplify HACK Cybersecurity Covered Call ETF",
+  "fam": "Amplify ETFs",
+  "sum": "The fund invests at least 80% of its net assets (plus borrowings for investment purposes) in the equity securities (the “Equity Securities”) held by the Amplify Cybersecurity ETF (the “HACK ETF”), a series of the Amplify ETF Trust advised by Amplify Investments, LLC, the investment adviser to the fu",
+  "kr": "커버드콜/옵션수익 · Amplify HACK Cybersecurity Covered Call ETF",
+  "src": "rule",
+  "tags": [
+   "커버드콜/옵션수익"
+  ]
+ },
+ "EUO": {
+  "name": "ProShares UltraShort Euro",
+  "cat": "Trading--Miscellaneous",
+  "fam": "ProShares",
+  "sum": "The fund seeks to meet its investment objective under normal market conditions by obtaining short exposures to its benchmark through futures contracts on its underlying currency.",
+  "kr": "레버리지·인버스 · ProShares UltraShort Euro (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "YCS": {
+  "name": "ProShares UltraShort Yen",
+  "cat": "Trading--Miscellaneous",
+  "fam": "ProShares",
+  "sum": "The fund seeks to meet its investment objective by investing under normal market conditions in any one of, or combinations of, Financial Instruments based on the fund’s benchmark. It will also hold cash or cash equivalents such as U.S. Treasury securities or other high credit quality, short-term fix",
+  "kr": "레버리지·인버스 · ProShares UltraShort Yen (Trading--Miscellaneous)",
+  "src": "rule",
+  "tags": [
+   "레버리지",
+   "인버스"
+  ]
+ },
+ "QTJA": {
+  "name": "Innovator Growth Accelerated Plus ETF - January",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund will invest at least 80% of its net assets in a portfolio of FLexible EXchange® Options (“FLEX Options”) that reference the Invesco QQQ TrustSM, Series 1 (the “Underlying ETF”). The underlying ETF is a unit investment trust that seeks to track the investment results, before fees and expense",
+  "kr": "Innovator Growth Accelerated Plus ETF - January (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "OPER": {
+  "name": "ClearShares Ultra-Short Maturity ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "ClearShares",
+  "sum": "The fund is an actively-managed exchange-traded fund (\"ETF\") that seeks to achieve its investment objective primarily by investing in repurchase agreements collateralized by U.S. government securities. It is not a money market fund and does not seek to maintain a stable net asset value (\"NAV\") of $1",
+  "kr": "단기채/현금성 · ClearShares Ultra-Short Maturity ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "FCTE": {
+  "name": "SMI 3Fourteen Full-Cycle Trend ETF",
+  "cat": "Large Blend",
+  "fam": "3fourteensmi",
+  "sum": "The fund is actively managed and typically owns 20 domestic stocks that are normally included in the S&P 500 Index (“S&P 500”). The FCT strategy is based on a proprietary model developed by 3Fourteen that selects stocks based on quality stock screens and trend factors such as return on capital and c",
+  "kr": "SMI 3Fourteen Full-Cycle Trend ETF (Large Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "ZJAN": {
+  "name": "Innovator Equity Defined Protec",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in investments that provide exposure to the State Street® SPDR® S&P 500® ETF Trust. The fund is non-diversified.",
+  "kr": "Innovator Equity Defined Protec (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "NCLO": {
+  "name": "Nuveen AA-BBB CLO ETF",
+  "cat": "Securitized Bond - Focused",
+  "fam": "Nuveen",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that seeks to pursue its investment objective by investing, under normal market conditions, at least 80% of the sum of its net assets and the amount of any borrowings for investment purposes in debt tranches of Collateralized Loan Obligati",
+  "kr": "채권 · Nuveen AA-BBB CLO ETF (Securitized Bond - Focused)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "CSPF": {
+  "name": "Cohen & Steers Preferred and Income Opportunities Active ETF",
+  "cat": "Preferred Stock",
+  "fam": "Cohen & Steers",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets (plus any borrowings for investment purposes) in a portfolio of preferred and other income securities issued by U.S. and non-U.S. companies, including traditional preferred securities; hybrid preferred securities that ha",
+  "kr": "배당/인컴 · Cohen & Steers Preferred and Income Opportunities Active ETF (Preferred Stock)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "MFSB": {
+  "name": "MFS Active Core Plus Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "MFS",
+  "sum": "The fund normally invests at least 80% of the fund’s net assets in debt instruments. Debt instruments include corporate debt instruments, U.S. government securities, foreign government securities, securitized instruments (including mortgage-backed securities and other asset-backed securities), munic",
+  "kr": "채권 · MFS Active Core Plus Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "XSVN": {
+  "name": "Bondbloxx Bloomberg Seven Year Target Duration US Treasury ETF",
+  "cat": "Long Government",
+  "fam": "BondBloxx Investment Management",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in a portfolio of U.S. Treasury securities that collectively have an average duration of approximately 7 years, either directly or indirectly (e.g., through der",
+  "kr": "채권 · Bondbloxx Bloomberg Seven Year Target Duration US Treasury ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IPAC": {
+  "name": "iShares Core MSCI Pacific ETF",
+  "cat": "Focused Region",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the MSCI Pacific IMI (the “underlying index”), a free float-adjusted market capitalization-weighted index which consists of securities from the following five countries or regions: Australia, Hong Kong, Japan, New Zealand and Singapore. The underlyin",
+  "kr": "iShares Core MSCI Pacific ETF (Focused Region)",
+  "src": "rule",
+  "tags": []
+ },
+ "GEME": {
+  "name": "Pacific NoS Global EM Equity Active ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "Pacific Capital Partners Limited",
+  "sum": "The fund is an actively managed exchange-traded fund (“ETF”) that invests in a concentrated portfolio of equity and equity-related securities of large and mid-capitalization companies with market capitalization over USD 5 Billion at time of purchase and issued by emerging market companies. The fund ",
+  "kr": "해외/글로벌 · Pacific NoS Global EM Equity Active ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "LQDW": {
+  "name": "iShares Investment Grade Corporate Bond Buywrite Strategy ETF",
+  "cat": "Corporate Bond",
+  "fam": "iShares",
+  "sum": "The fund seeks to track the investment results of the Cboe LQD BuyWrite Index (the “underlying index”). The underlying index is designed to measure the performance of holding the iShares iBoxx $Investment Grade Corporate Bond ETF (“LQD” or the “underlying fund”) while writing (selling) call options ",
+  "kr": "채권·커버드콜/옵션수익 · iShares Investment Grade Corporate Bond Buywrite Strategy ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "커버드콜/옵션수익"
+  ]
+ },
+ "VDV": {
+  "name": "Vanguard Developed Markets ex US Value Index ETF",
+  "cat": "Foreign Large Value",
+  "fam": "Vanguard",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in stocks that make up the Target Index.",
+  "kr": "Vanguard Developed Markets ex US Value Index ETF (Foreign Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "VDG": {
+  "name": "Vanguard Developed Markets ex US Growth Index ETF",
+  "cat": "Foreign Large Growth",
+  "fam": "Vanguard",
+  "sum": "Under normal circumstances, the fund invests at least 80% of its net assets, plus the amount of any borrowings for investment purposes, in stocks that make up the Target Index.",
+  "kr": "Vanguard Developed Markets ex US Growth Index ETF (Foreign Large Growth)",
+  "src": "rule",
+  "tags": []
+ },
+ "TURF": {
+  "name": "T. Rowe Price Natural Resources ETF",
+  "cat": "Natural Resources",
+  "fam": "T. Rowe Price",
+  "sum": "The fund invests in upstream natural resource companies, which are companies that engage in upstream activities, such as exploration, extraction, and development of resources. Specifically, the fund normally invests at least 80% of its net assets (plus any borrowings for investment purposes) in the ",
+  "kr": "T. Rowe Price Natural Resources ETF (Natural Resources)",
+  "src": "rule",
+  "tags": []
+ },
+ "IYZ": {
+  "name": "iShares U.S. Telecommunications ETF",
+  "cat": "Communications",
+  "fam": "iShares",
+  "sum": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The underlying index measures the performance of t",
+  "kr": "iShares U.S. Telecommunications ETF (Communications)",
+  "src": "rule",
+  "tags": []
+ },
+ "GTO": {
+  "name": "Invesco Total Return Bond ETF",
+  "cat": "Intermediate Core-Plus Bond",
+  "fam": "Invesco",
+  "sum": "The fund will normally invest in a portfolio of fixed income instruments of varying maturities and of any credit quality. It will normally invest at least 80% of its net assets (plus any borrowings for investment purposes) in fixed income instruments, which may be represented by certain derivative i",
+  "kr": "채권 · Invesco Total Return Bond ETF (Intermediate Core-Plus Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
