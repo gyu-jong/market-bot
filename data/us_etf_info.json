@@ -12115,5 +12115,65 @@
   "tags": [
    "채권"
   ]
+ },
+ "DTCR": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "IMFL": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "DBMF": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "AIQ": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "IRE": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "QYLD": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "RSMC": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "FTCB": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "FTGS": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "EMLC": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "RMOP": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "PFLD": {
+  "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
  }
 }
