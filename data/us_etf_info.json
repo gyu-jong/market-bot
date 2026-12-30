@@ -12119,7 +12119,14 @@
  "DTCR": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ],
+  "name": "Global X Data Center & Digital Infrastructure ETF",
+  "cat": "Real Estate",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets, plus borrowings for investments purposes, in the securities of the Solactive Data Center REITs & Digital Infrastructure Index and in ADRs and GDRs based on the securities in the index. The index is designed to provide exposure to companies that have"
  },
  "IMFL": {
   "kr": "이름 조회 실패",
@@ -12129,17 +12136,34 @@
  "DBMF": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [],
+  "name": "iMGP DBi Managed Futures Strategy ETF",
+  "cat": "Systematic Trend",
+  "fam": "iM Global Partner Fund Management",
+  "sum": "The fund seeks to achieve its objective by: (i) investing its assets pursuant to a managed futures strategy; (ii) allocating up to 20% of its total assets in its wholly-owned subsidiary and (iii) investing directly in select debt instruments for cash management and other purposes. It is non-diversif"
  },
  "AIQ": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ],
+  "name": "Global X Artificial Intelligence & Technology ETF",
+  "cat": "Technology",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index. The underlying index is designed to track the performance of companies involved in the development and utilization of artificial intelligence (\"AI\") and big data. The fund is non-diversified."
  },
  "IRE": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "레버리지"
+  ],
+  "name": "Defiance Daily Target 2X Long IREN ETF",
+  "cat": "Trading--Leveraged Equity",
+  "fam": "Defiance ETFs LLC",
+  "sum": "The fund is an actively managed exchange traded fund (“ETF”) that attempts to achieve two times (200%) the daily percentage change in the share price of the Underlying Security by employing derivatives, namely swap agreements and/or listed options contracts. The fund aims to achieve this daily perce"
  },
  "QYLD": {
   "kr": "이름 조회 실패",
@@ -12154,17 +12178,34 @@
  "FTCB": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "채권"
+  ],
+  "name": "First Trust Core Investment Grade ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund seeks to invest 100% of its investment portfolio in investment grade securities. Investment grade securities are those securities that are, at the time of purchase, rated as investment grade (i.e., rated Baa3/BBB- or above) by at least one nationally recogniz"
  },
  "FTGS": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [],
+  "name": "First Trust Growth Strength ETF",
+  "cat": "Large Blend",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus any borrowings for investment purposes) in the common stocks and real estate investment trusts (“REITs”) that comprise the index. The index seeks to provide exposure to a mix of domestic equities with filters f"
  },
  "EMLC": {
   "kr": "이름 조회 실패",
   "src": "rule",
-  "tags": []
+  "tags": [
+   "채권",
+   "해외/글로벌"
+  ],
+  "name": "VanEck J.P. Morgan EM Local Currency Bond ETF",
+  "cat": "Emerging-Markets Local-Currency Bond",
+  "fam": "VanEck",
+  "sum": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index is comprised of bonds issued by emerging market governments and denominated in the local currency of the issuer. It may concentrate its investments in a particular industry or"
  },
  "RMOP": {
   "kr": "이름 조회 실패",
@@ -12173,6 +12214,101 @@
  },
  "PFLD": {
   "kr": "이름 조회 실패",
+  "src": "rule",
+  "tags": []
+ },
+ "JSCP": {
+  "name": "JPMorgan Short Duration Core Plus ETF",
+  "cat": "Short-Term Bond",
+  "fam": "JPMorgan",
+  "sum": "Under normal circumstances, the fund will invest at least 80% of its assets in “core plus” debt securities and instruments, defined as U.S. investment grade fixed income (or securities that are unrated but deemed by the adviser to be of comparable quality. The fund will not invest more than 30% of i",
+  "kr": "단기채/현금성 · JPMorgan Short Duration Core Plus ETF (Short-Term Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "BITQ": {
+  "name": "Bitwise Crypto Industry Innovators ETF",
+  "cat": "Equity Digital Assets",
+  "fam": "Bitwise Investments",
+  "sum": "The index was designed by Bitwise Index Services, LLC to measure the performance of companies involved in servicing the cryptocurrency markets, including crypto mining firms, crypto mining equipment suppliers, crypto financial services companies, or other financial institutions servicing primarily c",
+  "kr": "암호화폐 · Bitwise Crypto Industry Innovators ETF (Equity Digital Assets)",
+  "src": "rule",
+  "tags": [
+   "암호화폐"
+  ]
+ },
+ "GCAL": {
+  "name": "Goldman Sachs Dynamic California Municipal Income ETF",
+  "cat": "Muni California Intermediate",
+  "fam": "Goldman Sachs",
+  "sum": "The fund invests, under normal circumstances, at least 80% of its net assets plus any borrowings for investment purposes in fixed income securities issued by or on behalf of the state of California and its political subdivisions, agencies and instrumentalities and other states, territories and posse",
+  "kr": "채권·원자재 · Goldman Sachs Dynamic California Municipal Income ETF (Muni California Intermediate)",
+  "src": "rule",
+  "tags": [
+   "채권",
+   "원자재"
+  ]
+ },
+ "SMMD": {
+  "name": "iShares Russell 2500 ETF",
+  "cat": "Small Blend",
+  "fam": "iShares",
+  "sum": "The underlying index is a float-adjusted capitalization-weighted index of equity securities issued by approximately 2,427 of the smallest issuers in the Russell 3000 Index. BFA uses a representative sampling indexing strategy to manage the fund.",
+  "kr": "iShares Russell 2500 ETF (Small Blend)",
+  "src": "rule",
+  "tags": []
+ },
+ "FIIG": {
+  "name": "First Trust Intermediate Duration Investment Grade Corporate ETF",
+  "cat": "Corporate Bond",
+  "fam": "First Trust",
+  "sum": "Under normal market conditions, the fund seeks to achieve its objectives by investing at least 80% of its net assets in investment grade corporate debt securities. At least 80% of the fund’s net assets will be invested in corporate debt securities that are, at the time of purchase, investment grade ",
+  "kr": "채권 · First Trust Intermediate Duration Investment Grade Corporate ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IBCB": {
+  "name": "iShares iBonds Dec 2036 Term Corporate ETF",
+  "cat": "Target Maturity",
+  "fam": "iShares",
+  "sum": "The fund seeks to meet its investment objective generally by investing in component securities of the underlying index. The underlying index consists of U.S. dollar-denominated, investment-grade securities publicly issued by U.S. and non-U.S. corporate issuers that have $300 million or more of outst",
+  "kr": "채권 · iShares iBonds Dec 2036 Term Corporate ETF (Target Maturity)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "SPYV": {
+  "name": "State Street SPDR Portfolio S&P 500 Value ETF",
+  "cat": "Large Value",
+  "fam": "State Street Investment Management",
+  "sum": "Under normal market conditions, the fund will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track. The index measures the performance of the large-capitalization value segment of the U.S. equity market",
+  "kr": "State Street SPDR Portfolio S&P 500 Value ETF (Large Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "MLPA": {
+  "name": "Global X MLP ETF",
+  "cat": "Energy Limited Partnership",
+  "fam": "Global X Funds",
+  "sum": "The fund invests at least 80% of its total assets in the securities of the underlying index. Moreover, at least 80% of the fund's total assets will be invested in securities that have economic characteristics of the Master Limited Partnership (\"MLP\") asset class. The underlying index is intended to ",
+  "kr": "업종/테마·해외/글로벌 · Global X MLP ETF (Energy Limited Partnership)",
+  "src": "rule",
+  "tags": [
+   "업종/테마",
+   "해외/글로벌"
+  ]
+ },
+ "MSSM": {
+  "name": "Morgan Stanley Pathway Small-Mid Cap Equity ETF",
+  "cat": "Small Blend",
+  "fam": "Morgan Stanley",
+  "sum": "The fund will invest, under normal market conditions, at least 80% of its net assets (plus the amount of any borrowing for investment purposes) in the equity securities of small-mid capitalization (or “cap”) companies or in other investments with similar economic characteristics. The manager defines",
+  "kr": "Morgan Stanley Pathway Small-Mid Cap Equity ETF (Small Blend)",
   "src": "rule",
   "tags": []
  }
