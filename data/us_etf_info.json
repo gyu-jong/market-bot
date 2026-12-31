@@ -12311,5 +12311,38 @@
   "kr": "Morgan Stanley Pathway Small-Mid Cap Equity ETF (Small Blend)",
   "src": "rule",
   "tags": []
+ },
+ "XHLF": {
+  "name": "Bondbloxx Bloomberg Six Month Target Duration US Treasury ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "BondBloxx Investment Management",
+  "sum": "The fund will invest at least 80% of its net assets (plus the amount of any borrowings for investment purposes) in a portfolio of U.S. Treasury securities that collectively have an average duration of approximately 6 months, either directly or indirectly (e.g., through derivatives). The index is com",
+  "kr": "단기채/현금성 · Bondbloxx Bloomberg Six Month Target Duration US Treasury ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "CSHI": {
+  "name": "NEOS Enhanced Income 1-3 Month T-Bill ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Neos Funds",
+  "sum": "The fund is an actively-managed ETF that seeks to achieve its investment objective by investing in 1-3 month T-Bills or in ETFs with substantial exposure to 1-3 month T-Bills and selling and purchasing S&P 500® Index put options to generate income to the fund beyond what is received from the Underly",
+  "kr": "단기채/현금성 · NEOS Enhanced Income 1-3 Month T-Bill ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "EVMO": {
+  "name": "Eaton Vance Mortgage Opportunities ETF",
+  "cat": "Securitized Bond - Diversified",
+  "fam": "Eaton Vance ETFs",
+  "sum": "The fund normally invests at least 80% of its assets in mortgage-related securities. These mortgage-related securities may include mortgage-backed securities such as mortgage pass-through securities, collateralized mortgage obligations (\"CMOs\"), stripped mortgage-backed securities (\"SMBS\"), commerci",
+  "kr": "채권 · Eaton Vance Mortgage Opportunities ETF (Securitized Bond - Diversified)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
