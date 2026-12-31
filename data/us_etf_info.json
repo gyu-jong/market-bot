@@ -12344,5 +12344,131 @@
   "tags": [
    "채권"
   ]
+ },
+ "BUFD": {
+  "name": "FT Vest Laddered Deep Buffer ETF",
+  "cat": "Defined Outcome",
+  "fam": "First Trust",
+  "sum": "The fund seeks to achieve its investment objective by providing investors with U.S. large-cap equity market exposure while attempting to limit downside risk through a laddered portfolio of twelve FT Cboe Vest U.S. Equity Deep Buffer ETFs. The term \"laddered portfolio\" refers to the fund's investment",
+  "kr": "FT Vest Laddered Deep Buffer ETF (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "GOVZ": {
+  "name": "iShares 25+ Year Treasury STRIPS Bond ETF",
+  "cat": "Long Government",
+  "fam": "iShares",
+  "sum": "The fund will invest at least 80% of its assets in the component securities of the index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that BFA believes will help the fund track the index.",
+  "kr": "채권 · iShares 25+ Year Treasury STRIPS Bond ETF (Long Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "OILK": {
+  "name": "ProShares K-1 Free Crude Oil ETF",
+  "cat": "Commodities Focused",
+  "fam": "ProShares",
+  "sum": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should track the performance of the index. The index is designed to measure the performance of three separate contract schedules for West Texas Intermediate (“WTI”) Crude Oil futures.",
+  "kr": "원자재 · ProShares K-1 Free Crude Oil ETF (Commodities Focused)",
+  "src": "rule",
+  "tags": [
+   "원자재"
+  ]
+ },
+ "CAGE": {
+  "name": "Calamos Autocallable Growth ETF",
+  "cat": "Derivative Income",
+  "fam": "Calamos",
+  "sum": "The fund is a non-diversified, actively managed exchange-traded fund (\"ETF\") that, under normal market conditions, seeks to invest at least 80% of its net assets (plus borrowings for investment purposes, if any) in U.S. Treasuries, cash, cash equivalents, box spreads, box spread ETFs and unfunded to",
+  "kr": "배당/인컴 · Calamos Autocallable Growth ETF (Derivative Income)",
+  "src": "rule",
+  "tags": [
+   "배당/인컴"
+  ]
+ },
+ "EMOP": {
+  "name": "AB Emerging Markets Opportunities ETF",
+  "cat": "Diversified Emerging Mkts",
+  "fam": "AllianceBernstein",
+  "sum": "The fund invests at least 80% f its net assets in equity securities of issuers that are economically tied to emerging markets. The fund invests in issuers that are determined by the Adviser to offer compelling profitability prospects, reasonable valuations, and favorable fundamental and quantitative",
+  "kr": "해외/글로벌 · AB Emerging Markets Opportunities ETF (Diversified Emerging Mkts)",
+  "src": "rule",
+  "tags": [
+   "해외/글로벌"
+  ]
+ },
+ "FLUD": {
+  "name": "Franklin Ultra Short Bond ETF",
+  "cat": "Ultrashort Bond",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets in bonds and investments that provide exposure to bonds. It targets an estimated average portfolio duration of one (1) year or less. The fund invests predominantly in U.S. dollar denominated, investment grade debt securi",
+  "kr": "단기채/현금성 · Franklin Ultra Short Bond ETF (Ultrashort Bond)",
+  "src": "rule",
+  "tags": [
+   "단기채/현금성"
+  ]
+ },
+ "PJAN": {
+  "name": "Innovator U.S. Equity Power Buffer ETF - January",
+  "cat": "Defined Outcome",
+  "fam": "Innovator ETFs",
+  "sum": "The fund has adopted a policy pursuant to Rule 35d-1 under the 1940 Act to invest, under normal circumstances, at least 80% of its net assets (plus any borrowings for investment purposes) in investments that provide exposure to the State Street® SPDR® S&P 500® ETF Trust. The fund is non-diversified.",
+  "kr": "Innovator U.S. Equity Power Buffer ETF - January (Defined Outcome)",
+  "src": "rule",
+  "tags": []
+ },
+ "SCHI": {
+  "name": "Schwab 5-10 Year Corporate Bond ETF",
+  "cat": "Corporate Bond",
+  "fam": "Schwab ETFs",
+  "sum": "To pursue its goal, the fund generally invests in securities that are included in the index. The index measures the performance of U.S. investment grade, taxable corporate bonds with maturities greater than or equal to five years and less than ten years that have $300 million or more of outstanding ",
+  "kr": "채권 · Schwab 5-10 Year Corporate Bond ETF (Corporate Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "IWS": {
+  "name": "iShares Russell Mid-Cap Value ETF",
+  "cat": "Mid-Cap Value",
+  "fam": "iShares",
+  "sum": "The index measures the performance of the mid-capitalization value sector of the U.S. equity market, as defined by Russell. BFA uses a representative sampling indexing strategy to manage the fund. It may use derivatives to gain or reduce exposure to the components of the underlying index or exposure",
+  "kr": "iShares Russell Mid-Cap Value ETF (Mid-Cap Value)",
+  "src": "rule",
+  "tags": []
+ },
+ "BKAG": {
+  "name": "BNY Mellon Core Bond ETF",
+  "cat": "Intermediate Core Bond",
+  "fam": "BNY Mellon",
+  "sum": "The fund will invest at least 80% of its net assets, plus any borrowings for investment purposes, in bonds, TBA transactions representing bonds and ETFs providing exposure to such securities. The Bloomberg US Aggregate Total Return Index is designed to measure the investment grade, U.S. dollar-denom",
+  "kr": "채권 · BNY Mellon Core Bond ETF (Intermediate Core Bond)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FLGV": {
+  "name": "Franklin U.S. Treasury Bond ETF",
+  "cat": "Intermediate Government",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "Under normal market conditions, the fund invests at least 80% of its net assets in direct obligations of the U.S. Treasury, including Treasury bonds, bills, notes and Treasury Inflation-Protected Securities (TIPS), and investments that provide exposure to direct obligations of the U.S. Treasury. The",
+  "kr": "채권 · Franklin U.S. Treasury Bond ETF (Intermediate Government)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
+ },
+ "FTMA": {
+  "name": "Franklin Massachusetts Municipal Inc ETF",
+  "cat": "Muni Massachusetts",
+  "fam": "Franklin Templeton, Inc",
+  "sum": "The fund invests mainly in bonds that pay interest that is exempt from federal income tax and Massachusetts personal income tax (but that may be subject to federal alternative minimum tax (AMT)), are investment-grade in quality, and have intermediate- to long-term maturities (i.e., three years or lo",
+  "kr": "채권 · Franklin Massachusetts Municipal Inc ETF (Muni Massachusetts)",
+  "src": "rule",
+  "tags": [
+   "채권"
+  ]
  }
 }
